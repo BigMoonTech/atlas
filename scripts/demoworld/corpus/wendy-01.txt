@@ -1,0 +1,447 @@
+## S00089
+< Hi Morgan, it's Wendy at Open Door! I hope you're well. I'm so sorry to bother you, I know you're busy
+< The security cameras in the front hall stopped recording sometime last week. The little red light is on but the screen says "no signal" for most of them
+> hi wendy. sounds like the recorder. i can come take a look this week
+
+## S00108
+> morning wendy, running about 10 min behind. on my way
+< No rush at all! The coffee is on 😊
+
+## S00110
+> 🔧 quick q: the recorder's hard drive is dead
+> 💾 i can get a replacement from circuit barn, about $70
+> ok to buy it?
+< Oh! Yes please, that's fine, go ahead! I'll put it on the petty cash. Thank you!!
+> 👍
+
+## S00112
+> ✅ drive replaced
+> 📹 all cameras recording again
+> 🕐 left it running, check the playback tomorrow
+< You are a wonderful human!! Thank you!! 🎉
+
+## S00120
+> invoice for the camera job: $150. sending the pdf to your email too
+< Thank you so much, Morgan! I'll get it to our treasurer today
+
+## S00142
+< Hi Morgan! I just wanted to say thank you again for the cameras. The volunteers were thrilled and one of them watched the playback for a whole hour to make sure
+< Apparently the janitor does a little dance when he thinks no one is looking!!
+> haha. glad it's working
+< We're going to leave it as our secret
+> deal
+< Also, the treasurer said to tell you we'll pay the invoice as soon as the grant check clears. I hope that's okay?
+> no problem
+< You're the best. Truly. We couldn't do this without you
+< I know we can't pay what you're worth
+
+## S00145
+< 😊 Morning Morgan!
+< ☕ Did you see the cameras caught a raccoon on the loading dock?
+> 🦝 nice
+< 🎥 it was wearing a plastic bag like a hat!!
+> 😂
+< 🏆 we've decided it's our mascot
+> 🦝🎩
+< Have a lovely weekend!
+> you too
+< 🌻
+
+## S00156
+< Hi Morgan, a quick IT question if you have a minute. No emergency!
+< One of our volunteers, Gerry, can't open a spreadsheet that someone sent him. It says it's "protected" and asks for a password, but nobody knows it
+> who sent it
+< The finance volunteer, Lorna. She's on holiday until Thursday
+> then wait for her. i can't get round a password and wouldn't want to
+< Oh, of course! That makes sense. I didn't think of that
+< Is there a way to make sure it doesn't happen again?
+> ask her to save the file without the password before she sends
+< I'll write that down on a sticky note and put it on her monitor!
+> good plan
+< Thank you, as always!
+< (And sorry for the rambling.)
+
+## S00400
+> hi wendy, i can do the check-up tomorrow
+> tuesday at 1:06 pm, on site
+< Wonderful! The front door will be unlocked, just come in
+< Thank you for fitting us in
+
+## S00401
+< Morgan, I hope this is a good time. It's that time again for the quarterly check-up
+< The old computers in the computer lab are slow and I think some need updates, and the backup drive in my office has been making a clicking sound
+< And I'm embarrassed to say the dust inside them is probably terrible
+< Can you take a look when you have a chance? We'll be in all week
+> yep, can do. i'll message you a time
+
+## S00406
+> check-up is done
+> updates installed on all the lab machines, backups verified (restored a test file from each)
+> dust cleaned out of the towers, there was a lot
+< Thank you so much, Morgan!! I'll tell the volunteers to say thanks
+
+## S00409
+> invoice for the quarterly check-up: $405
+> pdf is in your email
+< Thank you, Morgan. I'll send this to the treasurer tonight!
+
+## S00467
+< Morgan, good news! The treasurer mailed the check for the $405 yesterday, so it should arrive by next week
+< Thank you for being so patient with us!
+
+## S00981
+< Hi Morgan! I hope you're enjoying your Thanksgiving. I'm so sorry to message on a holiday!
+< I saw a Black Friday ad for a printer, and we desperately need a new one for the front office. It's $89 and says it's wireless. Do you think it's a good deal?
+> happy thanksgiving. i'm away till saturday, can look at it monday
+< Oh, of course, I should have waited!
+< I just didn't want to miss it
+> the cheap ones usually have expensive ink. i'd check the cartridge cost first
+< That is such a good point. I'll wait for your advice!
+
+## S01005
+< Morgan, I hope I'm not interrupting anything. This is not urgent at all!
+< The monitor on the front desk keeps flickering
+< Not all the time. Mostly when someone opens the door
+< It's a bit like a disco
+> loose cable maybe. does it do it when the door's closed
+< I don't think so? Hard to tell, we don't close the door much
+< Our volunteer Priti says it's the radiator
+< I think it might be a ghost
+> try pushing the cable in at the back of the monitor
+< Just a moment!
+< Priti says it's now stable
+< She is delighted with herself
+> nice work priti
+< I'll tell her!!
+< Thank you again, you save us every time
+> np
+
+## S01183
+< 😱 Morgan, I think our website has been hacked!
+< 🌐 It shows a page about cheap watches in a language I don't recognise
+< 😭 We have a fundraiser coming up and people are looking at it!
+< 🙏 Can you help?
+> on it. i'll look at it monday
+
+## S01212
+> 👍 tomorrow morning, 9:10, remote from home
+> 🔒 don't log in to the site in the meantime
+< 🙏 Thank you, Morgan! I'll tell everybody not to touch it!
+
+## S01215
+> the site is back
+> i removed the injected files and changed every password (hosting, admin, ftp). new ones are in the shared password manager, i'll walk you through it
+< Thank you, thank you!! I'm so relieved
+< I can't believe I was nervous about it for a whole weekend!
+
+## S01242
+> invoice for the website cleanup: $210
+> sent to your email as a pdf
+< Thank you, Morgan! You're a lifesaver. I'll pass it along today
+
+## S01286
+< 🎉 The treasurer paid the $210 today by bank transfer! Thank you again!!
+
+## S01370
+< Morgan, I got a strange message and I'm not sure what to do
+< It's a text saying our "domain" is about to expire and I need to click a link and pay right away
+< It has a lot of capital letters
+< I haven't clicked it
+> don't click it. it's a scam
+> our domain is fine, i renew it. delete it
+< Phew! I thought so, but it looked so official
+< Thank you!
+
+## S01401
+< Morgan, a small thing. The printer is making a grinding noise whenever someone prints more than two pages
+< I know it's not important
+< I just thought I'd tell you in case it's something terrible
+> sounds like a roller. is it jamming
+< Not jamming, just grinding
+> then it's fine for now. if it starts jamming call me
+< Thank you!! You always know
+
+## S01474
+< Hi Morgan, I'm so sorry to message you again, but I have a favour to ask!
+< Two of our staff, Inés and Pat, are going to work from home a few days a week starting next month. The board approved it this week, which is exciting!
+< They'd need to get to the files and programs on their office computers from home, and I honestly don't know where to start
+< Is that something you can set up?
+< (Sorry, I know it's a lot of words.)
+> yes. remote access to their office machines. i'll look at it
+
+## S01485
+> hi wendy, i'll do the remote access tomorrow, friday at 8:47 am
+> remote from home. ask inés and pat to be at their home computers around then, i'll need a few minutes with each
+< Wonderful!! I'll tell them right now. Thank you so much, Morgan!
+
+## S01492
+> remote access is set up on both office computers
+> tested it from inés's home and from pat's home, both connect and see their files
+< Oh, that's wonderful, thank you!! I'll tell them they can start on Monday!
+
+## S01508
+< 🙏 Morgan! I have a different kind of question
+< 💻 The board wants us to buy new computers and equipment next year
+< 😅 but I don't know what we need
+< 🏢 Could you walk through the office with me and tell me what's worth replacing, before we buy anything?
+> yes, i can do that friday
+< 🎉 Thank you!
+
+## S01522
+> invoice for setting up working from home: $309
+> pdf in your email
+< Thank you, Morgan. I'll pass it to the treasurer tonight!
+
+## S01550
+> done with the walkthrough
+> i looked at every machine, the router and the printer
+> i'll send you a shopping list this afternoon with what to replace first and what can wait
+< Thank you!! That's extremely helpful, the board will love it
+
+## S01553
+< 🎉 Morgan, the $309 was paid today! The treasurer sent a bank transfer. Thank you!!
+
+## S01588
+> invoice for the office walkthrough and shopping list: $164
+> pdf's in your email
+< Thank you, Morgan!
+
+## S01634
+< 🌷 Morgan, the $164 invoice was paid on Friday! The check should be there in a couple of days
+< 💐 Thank you!
+
+## S01807
+< Hi Morgan! I hope the wedding was lovely!
+< I'm sorry to jump right in when you're just back
+< We'd like to add a contact form to the website so people can send us a message without emailing
+< Right now they have to email, and I think some people don't know how
+< Is that something you can do?
+> yes. i can do that this week. remote
+
+## S01822
+> contact form is added
+> i've tested it from three browsers, the messages arrive at the info@ address
+> i made it ask for name, email and a message, nothing else
+> there's also a thank-you page after it's sent
+< Thank you!! I just sent myself a message and it worked!
+< I can't believe how quick that was
+
+## S01835
+> hi wendy, got your message about the guest wifi
+> i'll do it tomorrow, sunday at 4:23 pm, remote from home
+< Thank you! The old password is on a sticky note and I think half the neighbourhood has it
+
+## S01844
+> done. there's a new guest network separate from the staff one
+> i've made a sign with the new password, printed and in your inbox as a pdf
+> you can print it and tape it near the front desk
+> the old guest network is turned off
+< You're wonderful!! I'm printing the sign now
+
+## S01846
+> invoice for the guest wifi: $90
+> pdf in your email
+> thanks wendy
+< Thank you Morgan!
+
+## S01862
+> invoice for the contact form: $294
+> pdf is in your email
+< Thank you, Morgan! I'll get this to the treasurer today
+
+## S01872
+< 😩 Morgan, I think I deleted a folder from the shared drive
+< 📁 It's the "Events" folder, with all of the flyers and the photos
+< 😭 I don't know how I did it, I was trying to move something
+< 🙏 Can it be recovered?
+> probably. the backup runs every night. let me check it
+< 🙌 Thank you so much!!
+
+## S01887
+< 😬 Morgan, sorry to bother you on a Sunday
+< 📶 the guest wifi isn't letting anyone in, a visitor said it asks for a password and doesn't take the one on the sign
+> what does the screen say when they try
+< 😕 "can't join network"
+> go to the router and unplug it for 30 seconds, then plug it back in
+< 🔌 Okay, doing it now!
+< ✅ It works! Thank you!!
+
+## S01901
+> your folder is back
+> i restored it from last night's backup, all the files are there
+> let me know if anything's missing
+< Thank you!! Everything is there, the flyers, the photos, all of it
+< I'll be extra careful!
+
+## S01924
+> invoice for the folder recovery: $45
+> pdf in your email
+< Thank you, Morgan. That's very fair!
+
+## S01945
+< Hi Morgan! I'm so sorry to bother you on a Saturday
+< The wifi keeps dropping in the back rooms, the classroom and the craft room especially. It's fine near the front desk but the volunteers in the back keep losing their connection in the middle of things
+< The kids' reading group is in there on Tuesday and I'm worried
+< Could you come and take a look when you have a moment?
+
+## S01961
+> hi wendy. i can come tomorrow, tuesday at 1:21 pm
+> on site
+< Wonderful, thank you!
+< The door will be unlocked, as usual
+> great. might need new gear, i'll know when i get there
+
+## S01963
+> quick q: the router is too old to reach the back rooms
+> a new router plus an access point for the back hall is about $85 at circuit barn
+> ok to buy?
+< Oh yes please, that's fine, go ahead! I'll put it on the petty cash. Thank you!!
+
+## S01964
+> done. replaced the router and added an access point in the back hall
+> kept the same wifi name and password so nobody has to rejoin. walked the back rooms with my phone, signal's good
+< Thank you, thank you, Morgan! What a relief
+< I'll recycle the old router box right away
+
+## S01979
+> invoice for the wifi fix: $135
+> pdf in your email
+< Thank you, Morgan! I'll get it to the treasurer straight away
+
+## S01981
+< 🎉 The $45 invoice is paid! The treasurer sent a bank transfer yesterday
+
+## S01989
+< Morgan, I'm so sorry, the wifi in the back rooms is dropping again!
+< I know you just fixed it. What should I do?
+> the new access point in the back hall. unplug it for 30 seconds and plug it back in
+< Done! It's connected again, thank you!!
+
+## S02047
+< Good morning Morgan! The treasurer put the check for the $135 in the mail yesterday
+< It should reach you in a few days. Sorry it took so long!
+
+## S02088
+> the site is back up
+> i renewed the certificate and fixed the auto-renewal so it doesn't expire again
+< Oh, thank you so much! I was getting worried
+< I didn't even know sites could expire
+
+## S02123
+> invoice for the certificate job: $174
+> pdf in your email. i'm away for a week from tomorrow but i'll see messages
+< Thank you, Morgan! Enjoy your holiday!
+
+## S02124
+< 🌴 I hope you're having a lovely time!
+< 📧 When you're back, we'd like to move everyone's email to a new provider, the old one is too slow and keeps losing messages
+< 😅 There are 14 mailboxes
+< 🙏 No rush!
+> sounds doable. we'll talk when i'm back
+
+## S02142
+< Morgan, I hope your holiday is going well!
+< We've hired two new people for the autumn programmes and they start soon
+< We bought two laptops, and I'd like them set up with accounts and email
+< Is that something you can do when you're back?
+> yes. i'm back saturday, i can do monday
+
+## S02143
+< 🎊 The $174 invoice has been paid, the treasurer sent a transfer this morning!
+< ☀️ Enjoy the rest of your trip!
+
+## S02156
+> 🙌 hi wendy, i'm back
+> monday at 12:59 pm for the laptops, on site
+< Perfect! Thank you, Morgan! 🎉
+
+## S02159
+> 💻 both laptops are ready
+> 👤 accounts created, email working on both
+> 🔐 passwords are on the sheet i gave you
+> ✨ all set for the new hires
+< Thank you!! 🎉 They'll be so happy
+
+## S02164
+> invoice for the two laptops: $240
+> pdf in your email
+< Thank you, Morgan. I'll send it to the treasurer!
+
+## S02195
+< Morgan, I wanted to say thank you for the laptops
+< The two new people started this week and they were able to log in on the first day, with no problems
+< That never happens here
+< The treasurer wants to pay you faster this time so we've set a reminder
+< I know we are not the easiest client
+> you're fine wendy
+< You're very kind
+< Thank you again!!
+
+## S02259
+< Hi Morgan! I hope your week is going well. I have a small website request
+< Starting in September we're changing our opening hours. Saturday mornings are new, and we're dropping Wednesday evenings
+< The staff page is also out of date, it still lists the coordinator who retired in June, and doesn't have the two new people at all (the ones whose laptops you set up!)
+< I can send the new hours, photos and little bios
+> sure. send them over when you've got them
+< Wonderful!! I'll email everything tonight
+< I'm sorry it's a bit last minute
+
+## S02269
+> hi wendy, i'll do the hours and staff page tomorrow, thursday at 11:06 am
+> remote from home
+< 🙏 Thank you!! I emailed the photos and bios an hour ago 📧
+
+## S02272
+> hours and staff page are updated
+> new opening hours are on the front page and the contact page
+> staff page has both new people with their photos, and the coordinator who retired is off
+< Oh that's wonderful!! Thank you so much!
+< I just looked on my phone and it looks lovely. Everyone looks so friendly!
+
+## S02284
+> invoice for the hours and staff page update: $300
+> pdf in your email. it's higher than usual because the hours were on three pages and the photos needed resizing
+< Thank you, Morgan! That sounds fair
+
+## S02378
+< Hi Morgan, the treasurer sent the $300 this morning, a bank transfer 🎉
+< Sorry it took so long, and thank you!!
+
+## S02408
+< Morgan, a tiny annoyance that doesn't need an answer today. The projector in the meeting room keeps turning itself off after about twenty minutes, in the middle of presentations, and last night during the board meeting it went off during the treasurer's report, which she took very personally. I don't think it's urgent but I wanted to mention it in case it's something you'd want to look at next time you're here
+> sounds like it's overheating. dust in the filter probably. i'll bring a can of air next time
+< Wonderful, thank you! Take your time
+
+## S02469
+< Morgan, I got another strange message and I wanted to check before I did anything. It came by email, it says it's from the "Open Door IT Department," which is you, I suppose, and it says our passwords will expire today and I need to click a button to keep them. It had our logo on it, which is what made me worry. I haven't clicked anything, but one of our volunteers might have.
+> don't click it, it's phishing. forward it to me
+< Done! I'll ask everyone to check with me before clicking anything
+> if anyone clicked, tell me and i'll change their password
+
+## S02500
+< Hi Morgan! I hope you're well.
+< The shared calendar isn't syncing on my phone
+< It shows the old events, not the new ones
+< My laptop is fine, it only happens on the phone
+< Sorry, it's probably me!
+< Can you help?
+> not you. i'll fix it, remote
+
+## S02521
+> hi wendy, i'll do the calendar tomorrow
+> thursday at 4:29 pm, remote from home
+< Thank you, Morgan!
+< I'll keep my phone on the desk and stay near it
+
+## S02526
+> calendar's fixed
+> i removed the account from your phone and added it again, it's syncing now
+< It's working! I can see the new events!
+< You're a wizard
+
+## S02537
+> invoice for the calendar fix: $75
+> pdf in your email
+< Thank you, Morgan!
+< I'll send it today
+> thanks wendy

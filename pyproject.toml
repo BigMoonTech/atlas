@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "personal-data-factory"
+version = "0.1.0"
+description = "Atlas: a local-first map of a life, built from your own phone exports (messages, calls, photos, places)."
+requires-python = ">=3.11"
+dependencies = [
+    "duckdb>=1.1",
+    "phonenumbers>=8.13",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+ios-encrypted = ["iphone_backup_decrypt>=0.11"]
+dashboard = ["pillow>=10", "pillow-heif>=0.16"]
+
+[project.scripts]
+factory = "datafactory.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+datafactory = ["sql/*.sql", "sql/models/*.sql", "dashboard/static/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

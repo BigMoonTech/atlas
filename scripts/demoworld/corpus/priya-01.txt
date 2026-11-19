@@ -1,0 +1,352 @@
+## S00113
+> hi dr nair. invoice for the network cable run to the new desk, $190
+> [pdf] invoice
+< Received. Thanks.
+
+## S00146
+< Check mailed Tuesday for the $190.
+> thanks, i'll watch for it
+
+## S00282
+> hi dr nair, invoice for the security camera fix is attached, $260
+> [pdf] invoice
+< ok
+> thanks
+
+## S00325
+> hi dr nair, here's the invoice for cleaning up after the suspicious email, $209
+> [pdf] invoice
+< Got it.
+
+## S00338
+< $209 paid. Bank transfer this morning.
+> got it, thank you
+
+## S00361
+< Paid the $260 by transfer.
+> received, thanks
+
+## S00469
+< Front desk can't get into the shared drive. The patient forms folder is gone.
+< Deleted by one of the hygienists.
+< Need it back before Monday.
+> hi dr nair. i'm out of town until monday evening
+> i can restore it from the nightly backup, probably wednesday or thursday. does that work
+
+## S00509
+> the forms folder is restored from last night's backup, i did it remotely
+> everything's back with the original dates
+> nothing else on the drive was touched
+< Good.
+
+## S00514
+> hi dr nair, invoice for the folder restore, $199
+> [pdf] invoice
+< Thanks.
+
+## S00522
+< Internet is down. Whole office. Patients waiting.
+< Called the provider. They say it's us.
+< Can you come tomorrow
+< 8am
+> i'm not free at 8 but i can be there first thing tuesday?
+> actually, i can do tomorrow. i'll move something
+
+## S00558
+> on my way, 10 minutes
+< ok
+
+## S00561
+> all done at summit smiles. the modem had died so i swapped it
+> and reset the firewall to its saved settings
+> internet's back, i checked every room
+< Good. Thanks.
+> invoice to follow
+
+## S00574
+> hi dr nair, invoice for the laptop that wouldn't turn on, $335
+> [pdf] invoice
+< Received.
+
+## S00579
+> hi dr nair, invoice for the laptop with the swollen battery, $140
+> [pdf] invoice
+< Got it.
+
+## S00592
+> hi dr nair, invoice for the internet outage, $329
+> [pdf] invoice
+
+## S00600
+< $335 sent by transfer.
+> thanks
+
+## S00639
+< Is it ok to use the same password for the front desk and the x-ray computer?
+< Everyone keeps forgetting.
+> better not to. if one gets out, both are open
+> a password manager would help. one master password, the rest stored
+< Which one
+> i can set one up for the office. it's mostly just my time
+< Fine. Later.
+< Next week.
+> ok
+
+## S00650
+< Check for the $140 went out Friday.
+< Mail.
+> great, thank you
+
+## S00661
+> hi dr nair, invoice for the contact form on the website, $369
+> [pdf] invoice
+< Ok.
+
+## S00742
+< Sent the $369.
+> thanks
+
+## S00830
+> sorry, running about 15 late
+< Ok.
+
+## S00831
+> wifi should hold in the back rooms now. i replaced the router and added an access point
+> walked every room and stayed connected the whole way
+< Thank you.
+> will send the invoice tomorrow
+
+## S00837
+> hi dr nair, invoice for the wifi work, $215
+> [pdf] invoice
+< Received.
+
+## S00921
+> hi dr nair, invoice for the phone system extensions and the voicemail greeting, $360
+> [pdf] invoice
+< Ok.
+
+## S00922
+> and another one for the cracked laptop screen, $269
+> [pdf] invoice
+< Thanks.
+
+## S00927
+< $215 paid today.
+< Bank transfer.
+> received, thank you
+
+## S00945
+< Got a text from my bank. Says my account is locked.
+< I don't have an account at that bank.
+< Link in it.
+> don't click it. it's a phishing text
+> delete it and block the number
+< Done.
+< My receptionist got one too.
+> same advice, ignore it
+
+## S00961
+< Sent the $269.
+> received, thanks
+
+## S00980
+< Another one. Different number.
+
+## S00984
+< Check for $360 mailed today.
+> thanks. i'll look for it
+
+## S00991
+< Printer offline again.
+< The one at the front.
+< Same as last time.
+< Tomorrow?
+> hi dr nair, i'm just back from my parents' today
+> can it wait until monday
+< Yes
+
+## S00996
+< Never mind about the printer.
+< Hygienist unplugged something. Fixed itself.
+
+## S01101
+< Third one. Says my office account is suspended.
+< Ignoring. Right?
+> right. ignore it. i'm away till tonight, i'll check your mail settings monday if you like
+
+## S01108
+< My calendar isn't updating on my phone.
+< Appointments from the front desk don't show up.
+< Missed one yesterday.
+< Can you fix it
+
+## S01139
+> hi dr nair, i'll look at the phone calendar tomorrow (sunday) at 8:10 PM, remotely
+> i'll need your phone for a few minutes. can you keep it nearby
+< Ok.
+< I'll be home.
+> thanks
+
+## S01144
+> calendar is syncing now. i re-added the account on your phone
+> new test appointment shows up on both
+< Good. Thanks.
+
+## S01154
+> hi dr nair, invoice for the calendar fix, $70
+> [pdf] invoice
+
+## S01190
+< $70 paid.
+< Transfer.
+< Thanks.
+
+## S01259
+> hi dr nair, invoice for setting up working from home for two staff, $240
+> [pdf] invoice
+< Received.
+
+## S01308
+< Transfer sent for the $240.
+> got it, thank you
+
+## S01337
+> hi dr nair, invoice for the website hours and staff page update, $140
+> [pdf] invoice
+< Noted.
+
+## S01349
+> hi dr nair, invoice for the website problem, $570
+> [pdf] invoice
+< Ok.
+
+## S01350
+< Check in the mail for the $140.
+> thanks
+
+## S01431
+> hi dr nair, confirming tomorrow (thursday) at 10:20 AM at the office
+> see you then
+< Ok.
+
+## S01433
+< Before I buy anything new.
+< Want you to walk through the office.
+< Tell me what's worth replacing.
+< And what's not.
+< Can you
+> yes. i'm already there at 10:20 tomorrow. i can do it then
+
+## S01437
+> dr nair, quick question. the old server closet has a lock, who has the key
+> and are you ok with me opening the old router box
+< Front desk has the key.
+< Yes.
+
+## S01438
+> finished the walkthrough
+> the old switch and two workstations are worth replacing, the rest is fine for another year or two
+> i'll email you a shopping list tonight
+< Good. Thanks.
+
+## S01448
+> hi dr nair, invoice for the walkthrough, $294
+> [pdf] invoice
+< Ok.
+
+## S01450
+< $570 paid today.
+< Transfer.
+> got it, thank you
+
+## S01558
+> hi dr nair, invoice for the backup drive and the full backup rerun, $215
+> [pdf] invoice
+< Got it.
+
+## S01566
+> invoice for setting up the two new laptops, $215
+> [pdf] invoice
+
+## S01579
+< Paid the $215 by transfer.
+> thanks
+
+## S01596
+< $294 paid.
+
+## S01697
+> hi dr nair, invoice for getting you back into your email, $95
+> [pdf] invoice
+< Thanks.
+
+## S01726
+< Our email is a mess.
+< Storage full again. Third time this year.
+< Paying too much for it as well.
+< Want everyone moved to a different provider.
+< Can you do that
+> yes. how many mailboxes, and do you want the old mail kept
+< Eight. Keep everything.
+> ok. probably this weekend. i'll send you the provider and the cost first
+
+## S01741
+> all eight mailboxes are moved to the new provider. old mail came with them
+> did it over the weekend, checked each one sends and receives
+< Ok. Thanks.
+
+## S01775
+> hi dr nair, invoice for the email migration, $285
+> [pdf] invoice
+
+## S01787
+< $95 paid.
+< Transfer.
+
+## S01792
+< Email works on my phone now.
+
+## S01841
+< Check mailed for the $285.
+> thanks
+
+## S02009
+> hi dr nair, invoice for the new front desk pc and moving the files over, $285
+> [pdf] invoice
+
+## S02241
+> hi dr nair, invoice for the card reader setup, $190
+> [pdf] invoice
+< Thanks.
+
+## S02322
+< $190 sent.
+
+## S02391
+> hi dr nair, invoice for the domain renewal, $139
+> [pdf] invoice
+
+## S02396
+< The map listing shows the wrong phone number.
+< Patient called an old number. Disconnected years ago.
+< Can you fix it
+> yes. they'll send a code to the office to verify the listing. which day works
+< Soon.
+> ok, i'll find a time
+
+## S02442
+< Paid the $139 today.
+> thanks
+
+## S02490
+> hi dr nair, invoice for the label printer install, $120
+> [pdf] invoice
+
+## S02551
+> hi dr nair, invoice for the new network switch in the back room, $405
+> [pdf] invoice
+
+## S02593
+> hi dr nair, invoice for the spam filter work, $159
+> [pdf] invoice

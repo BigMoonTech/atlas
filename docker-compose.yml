@@ -1,0 +1,48 @@
+# Atlas (the Personal Data Factory dashboard). Start with:  docker compose up -d --build
+# Open http://127.0.0.1:8765  (or use scripts/launch-dashboard.sh / the app-menu icon).
+#
+# Privacy posture:
+#   - the port is published on 127.0.0.1 only, so nothing on the network can reach it
+#   - the data folder is mounted read-only; only the cache and settings folders are writable
+#   - the container runs as your own user, with no extra privileges
+#   - the only other container it can talk to is the local model server
+#
+# Settings (all optional) go in a .env file next to this one:
+#   FACTORY_HOME       host folder holding the vault and warehouse
+#   FACTORY_UID/GID    the user that owns that folder (defaults to 1000:1000)
+#   FACTORY_BIND       127.0.0.1 by default; do not change unless you mean to expose your data
+#   FACTORY_PORT       8765 by default
+
+services:
+  dashboard:
+    build: .
+    image: personal-data-factory:latest
+    container_name: personal-data-factory
+    restart: unless-stopped
+    user: "${FACTORY_UID:-1000}:${FACTORY_GID:-1000}"
+    environment:
+      FACTORY_HOME: /data
+      # The optional local model server (scripts/local-ai.sh), reached over the shared `local-ai` network.
+      FACTORY_LOCAL_AI_URL: "http://chat:8000/v1"
+      FACTORY_LOCAL_AI_TRUSTED_HOSTS: "chat"
+    ports:
+      - "${FACTORY_BIND:-127.0.0.1}:${FACTORY_PORT:-8765}:8765"
+    volumes:
+      - "${FACTORY_HOME:-${HOME}/.local/share/personal-data-factory}:/data:ro"
+      - "${FACTORY_HOME:-${HOME}/.local/share/personal-data-factory}/cache:/data/cache:rw"
+      - "${FACTORY_HOME:-${HOME}/.local/share/personal-data-factory}/settings:/data/settings:rw"
+      # Storylines are derived and rewritable; the app rewrites them when you reshuffle or regrade.
+      - "${FACTORY_HOME:-${HOME}/.local/share/personal-data-factory}/analysis:/data/analysis:rw"
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    networks:
+      - local-ai
+
+networks:
+  local-ai:
+    name: local-ai

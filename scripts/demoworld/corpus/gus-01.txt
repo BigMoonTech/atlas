@@ -1,0 +1,405 @@
+## S00039
+< MORGAN ITS GUS AT THE PRINT SHOP
+< THE CAMERAS STOPPED RECORDING
+< I THINK ITS BEEN A FEW DAYS BUT
+< NOBODY LOOKED AT THE SCREEN TILL TODAY
+< CAN YOU COME LOOK AT IT
+> hi gus. sorry to hear that. i can't get up there before tuesday morning
+> is the little light on the box still on or is it off
+< ITS ON BUT BLINKING RED
+< GUS
+
+## S00058
+> morning gus, leaving now. there in about an hour
+
+## S00060
+> hi gus. all done at the shop
+> the drive in the recorder had died so i swapped it for a new one
+> cameras are recording again, i checked all four
+< ALL FOUR
+< THANK YOU MORGAN YOU ARE A LIFESAVER GUS
+
+## S00067
+> hi gus, invoice for the camera job is attached. $210
+> [pdf] invoice
+< GOT IT THANK YOU
+< ILL GET A CHECK OUT THIS WEEK GUS
+
+## S00137
+< morgan its gus
+< the new card reader came yesterday
+< the little white one
+< i cant get it to talk to the register
+< the girl from the bank said
+< bluetooth
+< whatever that is
+< can you help
+> sure. i can do next week, wed or thu
+> don't try to pair it any more, it can get stuck
+
+## S00166
+> hi gus, i can come tomorrow around 2 to do the card reader
+< THURSDAY OK
+< BRING NO COFFEE I HAVE PLENTY GUS
+> ok see you then
+
+## S00169
+< on my way gus, there by 2
+
+## S00171
+> all finished gus
+> reader is paired with the register
+> i ran a test sale and refunded it so you can see it works
+< ITS ON THE SCREEN
+< I SEE THE SALE
+< THANK YOU
+
+## S00186
+> hi gus. invoice for the card reader job, $269
+> [pdf] invoice
+< got it thanks morgan
+< will pay it friday
+
+## S00752
+< morgan
+< gus here
+< someone deleted the whole customer artwork folder
+< off the shared drive
+< i dont know who
+< the girls say it wasnt them
+< can you get it back
+> hi gus. don't save anything into that drive in the meantime, ok
+> i'll see what the backup has. what's the folder called
+< ARTWORK 2025
+< GUS
+
+## S00754
+> got it back gus
+> it's the copy from last night
+> anything saved yesterday afternoon might be mising
+< i seee it
+< all there i think
+< thank u
+
+## S00768
+> hi gus, invoice for the folder recovery, $159
+> [pdf] invoice
+< ok morgan
+< ill send it
+< thank you
+
+## S00801
+< chek went in the mail on thursday
+< 159
+< lemme know when u get it
+< GUS
+
+## S01230
+< morgan
+< its gus
+< the guest wifi password is all over town i think
+< somebody told me the mailman has it
+< can we change it
+> sure gus. i can do it remotely this afternoon
+
+## S01232
+> hi gus, guest wifi is chnaged
+> new network and a new pasword
+> i made a sign with the code, print it on your big machine lol
+> [pdf] sign
+< PRINTING IT NOW
+
+## S01247
+> [pdf] hi gus, invoice for the guest wifi, $115
+< OK MORGAN THANK YOU ILL PAY IT THIS WEEK
+
+## S01366
+< is the printer supposed to ask for update
+< every day
+> that's normal for the new one. say not now
+
+## S01396
+< the screen in the back flickers a little
+< no rush
+
+## S01399
+< morgan
+< we need a new computer for the front counter
+< the old one is slow as molasses
+< what should we buy
+< dont tell me apple
+> hi gus. not apple, no. what does the front counter do mostly
+< the register
+< email
+< and the girl looks at the order forms
+< and the print program
+< the design program is on the other one
+> then you don't need anything fancy
+> a small desktop with 16gb memory and a solid state drive
+> something around $600-700
+< thats not bad
+< the old one was 1200 and look at it
+> it was probably the wrong kind
+< where would i buy it
+> circuit barn has a couple
+> or i can order one and set it up for you. i'd charge the setup separate
+< order it
+< dont go to circuit barn
+< they are rude to me
+< they said my receipt was "legible but optimistic"
+> ok. i'll order one next week and tell you the total first
+< ok good
+< GUS
+
+## S01406
+< MORGAN
+< THE WEBSITE IS DOWN
+< A RED PAGE SAYS NOT SAFE
+< CUSTOMERS ARE CALLING
+< ONE LADY SAID WE WERE HACKED
+< IS IT HACKED
+> hi gus. i don't think so. that red page sounds like the website certificate ran out
+> i can look at it remotely, tomorrow or friday probably. i'll confirm
+> don't click advanced or continue on that page
+
+## S01432
+> hi gus, i can do the website thing tomorrow around 4:30
+> remotely, you don't need to do anything
+< ok
+< THANK YOU MORGAN
+< GUS
+
+## S01440
+> website's fixed gus
+> i renewed the certificate
+> it was set to renew itself and it wasn't working, so i fixed that too. it shouldn't happen again
+< I SEE IT
+< NO RED PAGE
+< thank u morgan
+
+## S01473
+> hi gus, invoice for the website certificate job, $95
+> [pdf] invoice
+< ok thanks
+< will pay
+
+## S01490
+< sent a check in the mail fri
+< 95
+
+## S01647
+< MORGAN
+< THE PHONE SYSTEM IS WRONG
+< THE EXTENSIONS ARE ALL MIXED
+< MY PHONE RINGS FOR THE FRONT
+< AND THE FRONT RINGS FOR THE BACK
+< AND THE VOICEMAIL SAYS SOMETHING ABOUT
+< A HOLIDAY WE DONT HAVE
+> hi gus. i can take a look. i'm free thurs afternoon
+> do you have the login for the phone company
+
+## S01654
+< morgan dont come
+< nevermind about the phone thing
+< i dont know what happened
+< somebody must of fixed it
+< or it fixed itself
+> ok good to hear gus
+> let me know if it comes back
+
+## S01734
+< morgan this is gus
+< the website is showing a strange page
+< some foreign language and a picture of a casino
+< i think we got hacked
+< somebody call me 3 times about it
+< what do i do
+< PLEASE
+> hi gus. don't change anything and don't log in to it yet
+> i'll look at it this week. tomorrow or the day after
+
+## S01742
+> gus, i'll do the website tomorrow afternoon around 4:15, remotely
+< ok
+< thanks
+
+## S01751
+> website's back gus
+> the bad pages were in a couple of folders, i removed them
+> and i changed every password, i'll send you the new ones in a way that isn't text
+< i see the right page now
+< no casino
+< THANK YOU MORGAN
+
+## S01762
+< MORGAN ITS BACK
+< THE CASINO PAGE
+< I SEE IT ON MY PHONE
+< please help
+< GUS
+> ok gus, stay calm. i'm in the middle of something but i can talk you through it by text
+> open the hosting site. the one i set up, with the new password
+< ok im there
+> there should be a button that says restore
+> pick the copy from friday
+< i see friday
+< which
+< ok i clicked
+< ITS BACK
+> great. i'll check the rest tonight and make sure it doesn't come back
+
+## S01770
+> hi gus, invoice for the website hack job, $414
+> [pdf] invoice
+< ok morgan
+< ill send it
+< thank you for sunday
+
+## S01786
+< the wifi keeps dropping in the back rooms
+< the two in the back
+< the girl who does the posters cant get on
+< she says it goes away at 2
+< every day at 2
+< and comes back at 4
+< its been like this two weeks
+< i bought a booster thing at the store but its worse
+> hi gus. i can come take a look
+> i'm away from thursday through next monday though, so earliest is the week after
+
+## S01812
+> hi gus. i'm back from the trip
+> i can come tomorrow around 1:45 to sort out the wifi
+< ok
+< SEE YOU THEN
+< bring your lunch i have no sandwiches
+
+## S01817
+> leaving now gus
+> there around 1:45
+
+## S01818
+> all done gus. i swaped the router for a newer one
+> and put in an extra access point for the back rooms
+< i got 5 bars in the back
+< the poster girl says she is "in heaven"
+< THANK YOU
+
+## S01829
+< check in the mail for 414 sent it thursday
+
+## S01853
+> hi gus. invoice for the wifi job, $210
+> [pdf] invoice
+< ok morgan
+< thank you
+< ill send it
+
+## S01885
+< 210 sent
+< bank transfer this time
+
+## S01925
+< MORGAN
+< the second front desk computer is dying
+< takes 10 min to start and the mouse freezes
+< i bought a new one at the big store its in the box
+< can u set it up and move the old files over
+< GUS
+
+## S01931
+< NEVERMIND ABOUT THE COMPUTER morgan my nefew came by last nite and set it up for me, he is 19 and thinks he knows evrything GUS
+
+## S01975
+< the new counter machine is great morgan thanks again
+
+## S02172
+< morgan
+< gus
+< the emial is full of junk
+< 300 today at least
+< all about pills and a prince
+< i cant find the real orders
+> hi gus. i'll look at it tomorrow, sunday
+
+## S02175
+> junk is delt with gus
+> i tightened the spam filter and blocked the worst senders
+> real orders should show up normal now
+< its quiet
+< thank u morgan sorry for sunday
+
+## S02178
+< morgan also
+< the hours on the website are wrong
+< we are closed mondays now not sundays
+< and the new girl isnt on the staff page
+< and the one that left is
+< can you fix that
+< she is named priya i think
+< no wait thats your dentist
+< her name is dee
+> hi gus. yes i can. i'll get to it this evening if you send the new hours and a photo for dee
+< ok i will
+< GUS
+
+## S02180
+> website updated gus
+> hours are right and dee is on the staff page
+> the one who left is off
+< i see her
+< she looks good
+< thank u
+
+## S02189
+> hi gus, invoice for the spam filter work, $70
+> [pdf] invoice
+< ok morgan will send
+
+## S02212
+> hi gus, invoice for the website update, $179
+> [pdf] invoice
+< ok
+< thanks
+
+## S02221
+< morgan sorry
+< the junk is back, 80 since last night
+> ok gus. select them all and hit the junk button at the top, it teaches the filter
+< done they are gone. thats it?
+
+## S02239
+< 70 went in the mail wednesday
+< a check
+< GUS
+
+## S02305
+< morgan im on your street
+< left the laptop on the porch
+< the one with the crack
+< under the mat
+< GUS
+> thanks gus. got it
+
+## S02308
+> gus your laptop is fixed
+> i replaced the screen
+> it can be picked up
+< THAT WAS QUICK
+< ILL COME TOMORROW MORNING
+
+## S02310
+< sent 179 bank transfer this morning
+< thank u
+
+## S02313
+< picking it up now
+< thanks again morgan
+< GUS
+
+## S02333
+> hi gus. invoice for the laptop screen, $120
+> [pdf] invoice
+< ok
+< thanks morgan
+< will pay it

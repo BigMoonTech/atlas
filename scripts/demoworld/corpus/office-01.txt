@@ -1,0 +1,490 @@
+## S00026
+< kai: morgan quick q
+< kai: how do i scan to my email from the big copier
+< kai: it keeps asking for something called a smtp
+< kai: [img] this
+> that's the copier asking for mail server details. it was never set up
+< kai: omg ok
+< kai: can u set it up
+> yeah. i'll need the admin code for the copier
+< dana: Good afternoon both. The admin code is on the sticker inside the paper tray, I believe.
+< kai: omg found it
+< kai: its 1234
+> ha. ok
+> that's not great but it works
+< dana: Morgan, is that something we should change?
+> yes, i'll change it when i set up scan to email
+> pick something and text me
+< dana: Will do, thank you!
+< kai: how long will it take
+> 20 min
+< kai: [img] i took a pic of the code just in case
+< dana: Kai, please do not keep photos of the code on your phone.
+< kai: omg ok deleting
+< kai: sorry
+< dana: Thank you.
+
+## S00476
+< dana: Good morning Morgan. I'm sorry to bother you on a Saturday. The wifi has been dropping in the back rooms all week and it's affecting the staff.
+< dana: Kai says it's worst in the file room and the conference room.
+> hi dana. i'm away till monday, can come tuesday
+< dana: That would be fine. We will manage until then.
+< dana: Is there anything we should do in the meantime?
+> try moving closer to the front, or use the cable in the conference room
+< dana: Understood. Thank you.
+
+## S00484
+> tomorrow tue 8:50 am for the wifi
+> i'll bring a router and an access point
+< dana: Wonderful, we will have the door open.
+
+## S00490
+> on my way, 10 min
+
+## S00493
+> router replaced 📡
+> access point added in the back ✅
+> try it, tell me if the file room still drops 🙏
+
+## S00641
+< kai: omg
+< kai: u guys
+< kai: i just got a text that says its from dana
+< kai: asking for gift cards
+< dana: I did not send that.
+< kai: i KNOW
+< kai: [img]
+> that's a scam. don't reply, block the number
+< dana: Thank you Morgan.
+< kai: i blocked it
+< kai: it even had her name right
+< kai: how do they know
+< dana: It is likely taken from our website.
+> yeah the staff page. it's public
+< kai: omg
+
+## S00669
+< dana: Morgan, we need to buy a new monitor for our new hire. Do you have a recommendation?
+> 24 inch is fine. nothing fancy
+< dana: Should it be from the same brand as the others?
+> doesn't matter. just get one with an hdmi port
+< dana: Thank you, I will order today.
+
+## S00702
+< dana: Morgan, one of the staff clicked on a link in an email.
+< dana: It looked like an invoice.
+< dana: She says the screen flickered after.
+< kai: omg
+< kai: its the one at the front desk
+< kai: i didnt touch it i swear
+> ok. unplug the network cable, leave it on
+> i'll look when i'm back, monday latest
+
+## S00728
+> checked the machine
+> reset the password
+> nothing was taken
+> all good
+
+## S00773
+< dana: Morgan, I received an unusual message this morning.
+< dana: It claims to be from the bank and says my account will be closed.
+< dana: The link looks odd.
+> don't click it. forward it to me
+< dana: Done.
+< kai: omg i got one too
+< kai: [img]
+> same sender
+> it's fake. delete both
+< dana: Thank you. I have deleted mine.
+< kai: me too
+< kai: what happens if you click it
+> they steal your login. probably wouldn't have worked on you but better not to find out
+
+## S00840
+< dana: Morgan, the website is showing a security warning.
+< dana: A client called to say their browser blocked it.
+< dana: Can you take a look?
+< kai: [img] this is what i see
+> certificate expired. i'll fix it tonight
+
+## S00845
+> cert's renewed
+> set auto-renewal so it won't expire again
+> site is loading fine
+> check tomorrow
+
+## S00884
+< kai: morgan!!
+< kai: the copier just printed a page that says "ERROR 7B"
+< kai: and then it printed 40 more
+< kai: [img]
+< dana: Please stop the printer, Kai.
+< kai: i cant stop it
+< kai: i tried the red button
+< dana: Please unplug it.
+< kai: ok unplugging
+< kai: ok its stopped
+< kai: omg theres a stack
+> sounds like a stuck job. don't plug it back in yet
+> i'll look in the morning
+
+## S00894
+< kai: hey
+< kai: just wanted to say thx
+< kai: for last weekend
+< kai: i know u were on a saturday
+< kai: with the website
+< kai: dana was freaking out
+< kai: she said it was the worst timing
+< kai: like clients were calling
+< kai: and u fixed it so fast
+< kai: ok that sounds dramatic
+< kai: but it was kinda scary
+< kai: also the copier
+< kai: it actually stopped printing
+< kai: so thanks for that too
+< dana: I second this. Thank you, Morgan, for always being available on short notice.
+< dana: It is greatly appreciated.
+< kai: yes
+< kai: ok going back to work
+< kai: ❤️
+> np. glad it's sorted
+< kai: u are the best
+< dana: Agreed.
+
+## S00908
+< dana: Morgan, I apologise for the interruption. The main inbox is filling with junk mail.
+< dana: Over three hundred since this morning, and client messages are getting buried.
+< kai: [img]
+< kai: omg its 400 now
+< dana: Could you please look at it when you have time?
+> yep. i'll find out where it's all coming from
+
+## S00918
+> sat 2:18 pm for the junk mail 🛡️📬
+> all remote 💻
+< dana: Thank you. We will not be in on Saturday.
+> 👍 you don't need to be
+
+## S00929
+> spam filter's tightened
+> blocked the worst senders, about a dozen domains were behind most of it
+> inbox should be quiet now. tell me if anything real gets caught
+< dana: Thank you very much, Morgan. It is already calm.
+
+## S00940
+< kai: morgan how do i get my outlook to stop saying disconnected
+< kai: [img]
+< kai: it does it every few mins
+< kai: but only on mondays
+> weird. is it the same time each monday
+< kai: idk like 10ish
+< kai: maybe when the backup runs
+> could be. i'll look at the backup schedule
+< kai: ok
+< kai: its so annoying
+< kai: i just click reconnect
+< kai: but still
+> yeah. i'll sort it
+
+## S01052
+< dana: Good afternoon, Morgan. I'm sorry to message on a Sunday.
+< dana: We would like to start taking card payments at the front desk. Clients keep asking.
+< dana: The card reader arrived on Friday.
+< kai: its tiny!!
+< kai: it has a little screen and a stand
+> nice. is the payment account set up already
+< dana: Robin finished that last week.
+> ok. i'll pair the reader and test it
+> thursday work
+
+## S01065
+> confirming tomorrow thu 1:11 pm at the office for the card reader
+> please leave the box out
+< dana: I'll put it on Kai's desk. He will let you in.
+
+## S01068
+< kai: thx again for the headset btw
+< kai: the loaner
+< kai: the one with the foam
+< kai: my ears dont hurt anymore
+< kai: also the thing on monday
+< kai: that fix worked
+< kai: no more disconnected
+< kai: i didnt say anything
+< kai: bc i didnt want to jinx it
+< kai: but its been 3 mondays
+> good to hear
+< kai: ok
+< kai: back to the dark side of taxes
+
+## S01069
+> card reader's paired to the account
+> made a test sale and refunded it, went through both ways
+< dana: Excellent. Thank you!
+
+## S01074
+< dana: Good afternoon Morgan. Thank you for yesterday.
+< dana: Our first card payment came through at ten this morning.
+< kai: omg yes
+< kai: a client tapped his phone and it just beeped
+< kai: he said "wow"
+< dana: He did.
+< kai: sorry i typpd soo fast
+< dana: Have a good holiday, Morgan.
+> you too both
+
+## S01178
+< kai: morgan what should we buy for the thing that holds the power when it goes out
+< kai: the battery thing
+< kai: ours keeps beeping
+< kai: its been beeping since tuesday
+< kai: [img]
+< dana: Morgan, could you recommend one?
+> a ups. 750 va is enough for a few computers
+< kai: omg ok
+< dana: Thank you, I'll have Kai order.
+
+## S01248
+< dana: Morgan, the video calls are echoing again.
+< dana: Clients are complaining.
+< kai: its not us its them
+< dana: Kai.
+< kai: ok maybe us
+> try headphones for the calls
+> i'll look at the room mic
+
+## S01289
+< kai: morgan!!
+< kai: the scanner
+< kai: it says its out of memory
+< kai: [img]
+< kai: i only scanned 5 things
+< kai: and its tax season
+< kai: please
+> sounds like the scan folder is full
+> is it the one on the shared drive
+< kai: i think so
+< kai: what do i do
+> don't delete anything. i'll clear space
+< kai: ok
+< kai: do u want me to scan again
+> hold off
+< kai: i have 80 w2s
+> ok. wait 10 min
+< kai: omg
+< kai: ok
+< kai: [img] this is the pile
+> that's a lot of w2s
+< dana: Morgan, thank you. We have a deadline on Friday.
+> understood. almost done
+< kai: yes
+< kai: ok
+
+## S01325
+< dana: Morgan, we would like to buy two new scanners before the end of tax season.
+< dana: What should we look at?
+< kai: the fast ones
+< kai: the ones that do both sides
+< kai: i want one that doesnt jam
+> double sided, sheet fed
+> 40 pages a minute is plenty
+< dana: What is a reasonable price?
+> $400-500 each
+< kai: omg thats a lot
+< dana: It is within budget.
+< kai: ok
+< kai: do they come with a stand
+> no
+< kai: sad
+< dana: We will purchase two.
+< kai: can we get a pink one
+< dana: No, Kai.
+< kai: ok
+> i can help set them up
+< dana: Thank you.
+
+## S01552
+< dana: Morgan, thank you again for the new scanners, they are wonderful.
+< kai: they are so fast
+< kai: i scanned 200 pages in 6 mins
+< dana: We have much less stress this week.
+> great
+> are you through the rush
+< dana: Almost! April fifteenth is still coming.
+< kai: dont say it
+> i'm away tuesday to thursday, back by friday
+
+## S01602
+< kai: omg
+< kai: the new scanner
+< kai: it jams
+< kai: [img]
+< kai: i said it wouldnt
+< kai: i said no jam
+< kai: and it jammed
+< kai: on a saturday
+< kai: im here by myself
+< kai: dana is at her kids game
+< kai: what do i do
+> open the top cover, pull the page out slowly
+> don't pull from the other side
+< kai: ok
+< kai: got it
+< kai: ok its out
+< kai: phew
+
+## S01703
+< kai: the printer is making that noise again, the grinding one
+
+## S01876
+< dana: Good afternoon Morgan. I'm afraid I dropped my laptop and the screen is cracked.
+< dana: It still turns on but I can only see half.
+< dana: Can you repair it?
+> probably. bring it by monday morning
+
+## S01889
+< dana: dropping it on ur porch now
+< dana: in a bag
+< dana: sorry for early
+
+## S01890
+> screen's replaced 🔧
+> tested, works fine ✅
+> it can be picked up any time
+
+## S01895
+< dana: picked up, thx
+< dana: works great
+
+## S01956
+< kai: morgan how do i get the company calendar on my phone
+< kai: dana says u know
+< kai: [img]
+> tap add account, choose the work one
+> sign in with your office email
+< kai: ok
+< kai: done
+< kai: omg theres a meeting at 8
+< kai: nobody told me
+
+## S02014
+< kai: morgan are you there
+< kai: the wifi password changed? mine doesnt work
+< kai: hello
+
+## S02038
+< dana: Morgan, the video call camera in the conference room is blurry.
+< dana: We had a client call this morning and they said it looked like a painting.
+< dana: Is it the camera or the lighting?
+> could be the lens. clean it with a soft cloth
+< dana: I'll try that.
+< dana: Kai says there is a smudge.
+< dana: A large smudge.
+< dana: I think it was a thumb.
+
+## S02179
+< dana: Morgan, which toner should I order for the copier? The old one is nearly empty.
+
+## S02200
+< dana: Morgan, the online map listing for our office shows the wrong phone number.
+< kai: [img]
+< kai: its the old one!!
+< kai: a client called it and got a pizza place
+> ugh. ok. i'll look at the listing next week
+
+## S02204
+< dana: nvm, kai got into the listing and fixed it
+
+## S02223
+< dana: Morgan, I received an email this morning from "Dana Whitlock."
+< dana: It was addressed to a client and asked for a wire transfer.
+< dana: It did not come from me.
+< kai: omg someone is pretending to be dana
+> don't reply. tell the client it's fake
+> forward me the email
+
+## S02240
+< kai: morgan my pc is SO slow
+< kai: it takes like 10 min to open excel
+< kai: i press the button
+< kai: i make coffee
+
+## S02265
+< kai: dropped the pc on ur porch, its in a grey box
+< kai: ok bye
+
+## S02268
+> swapped the hard drive for an ssd 💾
+> cloned everything over
+> boots in 20 seconds now ⚡
+> can pick up any time
+
+## S02270
+< kai: got it from the porch earlier, thx!!! its sooo fast
+
+## S02291
+< dana: Good afternoon Morgan. I'm sorry to say the battery in my laptop has swollen.
+< dana: It is lifting the case and the trackpad will not click.
+< kai: omg
+< kai: it looks pregnant
+< dana: Kai, please.
+< dana: Is it dangerous?
+> it can be. stop charging it, unplug it and don't use it. i can replace the battery next week
+
+## S02330
+> tomorrow tue 9:46 am for the laptop battery
+> at my place, drop it off before. keep it off the charger
+< dana: Thank you. I will bring it first thing, in the tote.
+
+## S02332
+< dana: on the porch
+< dana: in the tote, not plugged in
+< dana: its bulgy, careful
+< dana: thx
+
+## S02334
+> battery replaced
+> case sits flat again
+> charges fine
+> can pick up any time
+
+## S02343
+< dana: sorry for the hour
+< dana: grabbed it on my way home
+< dana: thx, all good
+
+## S02365
+< dana: Morgan, the old network switch in the back room has started to buzz.
+< dana: It is very warm to the touch.
+< kai: omg it smells like toast
+< kai: [img]
+< kai: all the lights blink at once
+> leave it for now. i'll plan to replace it, tomorrow probably
+
+## S02368
+> tomorrow wed 9:21 am to replace the switch in the back room
+> network will be off about 20 min, tell everyone
+< dana: Thank you.
+< dana: We will be open from 8:30.
+> k
+
+## S02370
+> new switch in
+> tested every port
+> all green
+
+## S02509
+< dana: Morgan, I'd like to replace the old conference room speaker. What should we buy?
+< kai: the one that sounds like a tin can
+< kai: omg its so bad
+> a usb speakerphone is fine
+> $100-150
+< dana: Thank you, will order
+
+## S02523
+< dana: Morgan, everything has been steady since the new switch went in.
+< kai: omg yes
+< kai: no dropouts at all
+< kai: scans land on the shared drive instantly now

@@ -1,0 +1,244 @@
+## S00070
+> hi robin, invoice attached for the laptop that wouldn't turn on. $120
+> [pdf] invoice
+< Received. Logged under 5/16. Thanks.
+
+## S00122
+> morning robin. invoice for the cable run to the new desk, $294
+> [pdf] invoice
+< Received.
+< Is that $294 total or before the cable?
+> total. cable and labour
+< OK. Entered as $294.
+
+## S00134
+< Check #4471 for $120 mailed today.
+< It should arrive Friday.
+
+## S00165
+< $294 sent.
+< Bank transfer.
+< Ref 0604.
+
+## S00219
+> hi robin, invoice for the printer offline job. $50
+> [pdf] invoice
+< Got it.
+< Will pay with the Thursday run.
+
+## S00228
+< paid $50
+< transfer, today
+
+## S00260
+> hi robin. invoice for renewing the domain name, 3 years. $139
+> [pdf] invoice
+< Received. $139. Next renewal 2028?
+
+## S00265
+< Mailed check #4502 yesterday.
+< $139, domain.
+
+## S00498
+< Morgan
+< got a text
+< unknown number
+< says my payroll account is locked
+< "verify within 24h"
+< link attached
+< did NOT click
+< should I
+> don't click it
+> don't reply either
+< ok
+< not replying
+< should I tell Dana
+> yes. also if the link was on the office computer let me know
+< it was my phone
+< ok good
+< deleted
+
+## S00524
+> hi robin, invoice for the wifi dropping in the back rooms. $140
+> [pdf] invoice
+< Received.
+< Thanks.
+
+## S00602
+< Paid $140.
+< Transfer sent 9/8.
+
+## S00720
+> hi robin, invoice for the coffee spill on your laptop. new keyboard and board clean. $269
+> [pdf] invoice
+< Received. $269.
+
+## S00722
+> and a second one, for the label printer install. $380
+> [pdf] invoice
+< Received.
+< $380. Logged.
+
+## S00746
+> robin, invoice for the suspicious email cleanup. $95
+> [pdf] invoice
+< Received. $95.
+< Thank you for catching it so fast.
+
+## S00769
+< $380 sent
+< transfer, 10/15
+
+## S00775
+< Paid $95.
+< Check #4560 in the mail today.
+
+## S00796
+< Q
+< the accounting program asks to update
+< says "restart required"
+< safe?
+> yes. do it after 5pm though
+> it can take 15 min
+< ok
+< do I back up first
+> it does its own backup
+> but i'd do a manual one if you're worried
+< how
+< file > backup
+> right
+< did it
+< 4.2 GB
+> good
+< ok
+< thanks
+
+## S00823
+> hi robin, invoice for the phone system extensions and voicemail greeting. $120
+> [pdf] invoice
+< Received. $120.
+
+## S00829
+> hi robin, invoice for recovering the deleted folder from the shared drive. $139
+> [pdf] invoice
+< Received. $139?
+> yes. 139
+< OK. Logged.
+
+## S00847
+> hi robin. invoice for the website certificate warning. $165
+> [pdf] invoice
+< Received.
+< Is this the same as last month's?
+> no, new problem. last month was the folder one
+< OK.
+
+## S00880
+< Paid $165.
+< Transfer, today.
+
+## S00917
+> robin, invoice for the full shared drive. $224
+> [pdf] invoice
+< Received. $224.
+< More than the $95 last time?
+> yes, the old backups took a few passes to clear safely
+< OK. Understood.
+
+## S00930
+< 💸 $120 sent
+< 🏦 transfer
+< ✔️ done
+
+## S00936
+> hi robin, invoice for the spam filter job on the main inbox. $310
+> [pdf] invoice
+< Received. $310. Entered 11/17.
+
+## S00952
+< Paid $139.
+< Check #4611, mailed 11/19.
+
+## S00982
+< $310 sent
+< transfer 11/27, holiday so late
+
+## S01073
+> [pdf] invoice for the card reader setup. $165
+< Received. $165. Thanks.
+
+## S01116
+< 💸 $165 sent, transfer today
+< 🎉 see you in 2026
+
+## S01443
+> hi robin. invoice for the email lockout after the password change. $115
+> [pdf] invoice
+> thanks
+< Received. $115.
+< Noted for March.
+
+## S01512
+> hi robin, invoice for the security camera job. $369
+> [pdf] invoice
+< Received.
+< Is it $369 or $396?
+> $369
+
+## S01578
+< Paid $115. Transfer today.
+
+## S01893
+> hi robin. invoice for the cracked laptop screen. $335
+> [pdf] invoice
+< Received. $335. Thanks.
+
+## S01905
+< Paid $335.
+< Transfer 5/27.
+
+## S02110
+> hi robin, invoice for updating the hours and staff page on the website. $184
+> [pdf] invoice
+< Received.
+< Is this the new hours from Dana's email?
+> yes, that's the one
+< Thanks.
+
+## S02118
+< paid $184 transfer fri
+
+## S02209
+> hi robin, invoice for the office walk-through. $140
+> [pdf] invoice
+< Received. $140. Logged 8/2.
+
+## S02250
+< $140 paid
+< check #4780, mailed today
+< arrives tue
+
+## S02274
+> hi robin. invoice for the PC that was painfully slow. $305
+> [pdf] invoice
+< Received.
+< $305?
+> yes
+< OK. Logged.
+
+## S02360
+> hi robin, invoice for the swollen laptop battery. $360
+> [pdf] invoice
+< Received. $360. Thanks.
+
+## S02384
+> hi robin, invoice for the new network switch in the back room. $254
+> [pdf] invoice
+< Received. $254.
+
+## S02406
+< Paid $254.
+< Transfer sent 9/9.
+
+## S02444
+< $360 payed, tranfser thurs*

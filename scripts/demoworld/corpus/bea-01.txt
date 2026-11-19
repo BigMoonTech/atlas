@@ -1,0 +1,610 @@
+## S00059
+< morgan quick q, anders wants a scanner for the front. what should we buy
+> what do you scan mostly
+< contracts, client IDs, everything. stacks of 30+ pages. he hates the flatbed we have, says it takes forever
+> get a sheet-fed one with a feeder. duplex so it does both sides in one pass
+< how much
+> decent ones are 250-400
+< anders said "under 300" but anders says a lot of things
+> there's a good one at circuit barn around 280. i can check stock
+< pls
++25m
+> they have 2. one is a floor model
+< floor model ok if cheaper?
+> usually 10% off. ask them
+< will do. thx, i'll tell him you picked it
+> ha ok
+
+## S00109
+< hi morgan, bea at lindqvist. anders finally approved moving everyone's email to the new provider. can you do it
+> yep. how many mailboxes
+< 7 + the shared one for intake
+> ok. i'll need admin access to the old one. can do it over a weekend so nobody's down
+< fine by me. when can you start
+> i'll look at my week and get back to you monday
+
+## S00111
+> invoice for the internet outage visit: $140. emailing it now
+< rec'd, thx
+
+## S00125
+> bea, doing the email move tomorrow, tue 4:25 pm. from home, no need to be there
+< ok. anders is out all afternoon so perfect
+> i'll text when it's started
+
+## S00130
+> done. mailboxes finished moving, the copy ran thru the weekend
+< all 7?
+> yep + intake
+< phones too?
+> sent each person a short how-to, anders's is on his desk
+< thx morgan. will tell u if someone yells
+
+## S00136
+> invoice for the email move: $310
+< got it, thx. will get to accounting
+
+## S00180
+< check for the 310 went out sat in the mial. shuold be there tue or wed
+> thanks bea
+
+## S00182
+> sorry bea, as we said on the phone: the shared calendar isn't syncing on your phone. i'll fix it remotely and need your phone on wifi and the office pc left on. i'll text the time
+< ok got that. dont wnat to be a bother
+> not a bother
+
+## S00200
+< morgan sent the 140 via bank transfer this am, pls confirm it landed
+< thx!
+
+## S00208
+> bea
+> sun 1:58pm
+> doing the calendar thing tomorrow
+> from home, remote
+< ok. phone's on wifi, pc stays on
+
+## S00212
+> done. re-added the account on your phone, calendar syncs now
+< just tested. anders's appointment showed up. thx!!
+> np
+
+## S00230
+< hey. anders needs a headset for calls. what should we buy
+> wired usb
+< not bluetooth?
+> he'll leave it in the car
+< lol true. any brand?
+> i'll send 2 links. under 60
+
+## S00235
+> invoice for the calendar sync fix: $50. heading to the lake today, signal bad, so email is better for anything urgent
+< thx. have fun!
+
+## S00296
+> invoice for the quarterly check-up (updates, backups, dust): $310
+< thx got it. the dust, i can't believe that was a thing
+> there was a lot
+< lol
+
+## S00399
+> invoice for the laptop that wouldn't turn on: $95
+< thx
+
+## S00403
+> as we said on the phone: bring the laptop to my place thursday and i'll look at the keyboard. i'll text when it's done
+< ok. sorry again about the coffee lol
+
+## S00410
+< here
+< laptop's on the porch, charger's in the bag
+> got it, thanks
+
+## S00412
+> keyboard's replaced
+> there was coffee under it so i cleaned the board too
+> works now
+> you can pick it up
+
+## S00413
+< morgn another thign. teh front desk PC has gotten painfulyl slow. like 5 min to open outlook
+> ugh. do you want me to take a look
+< yes pls. can it come to you?
+> yes
+
+## S00414
+> bea, i'll do the slow pc tomorrow, fri 2:17pm at my place. bring it by before then
+< ok will drop it at lunch
+> thx
+
+## S00417
+< heading to ur place w/ the pc
+< sorry the box is hevy
+< ok put it by teh door, rang the bell nobody home?
+> sorry, in the garage. thanks, got it
+
+## S00418
+< here for the laptop
+< typing on it as we speak. thx morgan
+> np
+
+## S00419
+> pc is done. swapped the hard drive for an ssd and cloned it so everything's the same
+> boots in about 20 seconds now
+> you can pick it up
+< wow ok
+
+## S00420
+< got teh pc. thnks agian, will test it monady
+> sure
+
+## S00434
+> invoice for the laptop keyboard (the coffee one): $229
+< ok thx
+> thanks
+
+## S00438
+> invoice for the slow pc: $304
+< thx, to accounting
+
+## S00451
+< 304 sent. check's in the mail
+
+## S00503
+< random: got a text saying my "lindqvist law payroll" is on hold and to click something. is that fake?
+< it has a link: example.com/payroll-hold
+
+## S00525
+< check for the 229 went in the mail sat
+< should be there midweek
+> thanks bea
+
+## S00643
+< morgan, got a new hire starting oct 6. need a network cable to her desk, there's no jack
+> where's the desk
+< back corner by the copier. the wall's about 12 ft from it
+> ok. i can run it along the baseboard and put in a jack. need to see the wall first
+< no problem anders says do whatever's neat
+> ok. i'll plan a time next week
+
+## S00670
+> bea, doing the cable tomorrow, thu 10:22am. on site
+< ok
+< dont park in the red zone, tickets
+> ha ok
+
+## S00675
+> cable's in. ran and terminated, tested the port
+< its green? the light?
+> yes. tested it, works
+< thx!!
+
+## S00681
+> invoice for the cable job: $304
+< got it. thx again
+> np
+
+## S00704
+< sent the 304, check in the mail. should be there by fri
+> thanks
+
+## S00774
+< the office printer is asking for a "driver update" - is it safe to say yes?
+
+## S00816
+< you around
+< quick thing, not a job
+> yeah
+< is it normal to get a halloween candy tax
+> a what
+< anders put a huge bowl of candy at the front and now he's eating it
+< all of it
+< lol
+> as is his right
+< he got a mini crown by accident and called it a "retainer"
+> ha
+< i swear he thinks the joke was original
+> was it
+< no
+< the receptionist upstairs said it first. in 2019
+> he stole it from someone upstairs
+< ofc
+< anyway thx for the cable btw it's perfect
+> glad
+< the new girl said it's the fastest desk in the office lol
+> it's just a cable
+< dont ruin it
+
+## S00974
+> invoice for recovering the deleted folder from the shared drive: $159. i'm off the grid at my parents' till saturday, but i'll see email
+< thx morgan. safe travels
+
+## S01044
+< sent the 159 via bank transfer
+< should be there
+
+## S01095
+< got a text from an unknown # that just says "did you do it" and nothing else lol. who does that
+
+## S01134
+> invoice for the label printer job: $249
+< thx. anders says "finally"
+> ?
+< he's been waiting. nvm
+
+## S01221
+< check for the 249 is in the mail
+> thx
+< sorry it took a while
+
+## S01241
+< morgan can you update the hours and staff page on the website
+< anders is cutting fridays to half day starting feb, and we have a new associate
+> what are the new hours
+< mon-thu 9-5, fri 9-12
+< and the new associate is dana's cousin? no. wait. i'll send a name and a photo
+> ok. send the bio too
+< bio is "attorney." lol he didn't write one
+> i'll make one up. you approve it
+< pls
+
+## S01257
+< and also: the phones. some of the extensions ring the wrong desk and the voicemail greeting is still the old one
+> ok. i'll need to be at the office for it. when are you in
+< all week. let me know
+
+## S01260
+> sit is updated. hrs and the new staff page up
+< lookng now. the pic is mismatched? it cut off his head
+> fixed the crop, check again
+< perfect, no head crime
+
+## S01264
+> invoice for the hours and staff page update: $310
+< ok thx
+> thanks
+
+## S01280
+> bea, doing the phone extensions and the greeting tomorrow, mon 10:04am. on site
+< great. i'll let you in
+> ok
+
+## S01285
+> done. extns re-mapped, greeting recorded
+< called the main line. thats the new greeting? sounds good
+> yep
+< tested 3 extns, all ring right. thx
+
+## S01302
+> invoice for the phone extensions and voicemail greeting: $380
+< thx
+
+## S01364
+< thx for the quick help last week!
+
+## S01367
+< paid the 310 this am, bank tfr
+> got it, thanks
+
+## S01389
+< morgan, the battery backup under the front desk has been beeping since friday
+< every 30 sec or so, all day. we're losing our minds
+> is there a red light on it
+< yes red. and the beep
+> ok. i can come look. tues morning?
+< tues is good. i'll be in by 9
+
+## S01392
+> leaving now, there in 15
+< ok. still beeping lol
+
+## S01394
+> swapped the battery in the backup and tested a power cut. everything stayed up
+< the beeping stopped!!
+> it beeps once when it starts up, that's normal
+< ok thx morgan
+
+## S01404
+< it's beeping again. same spot under the front desk
+> anything new plugged into it
++10m
+< hm. a space heater. the intern's feet are cold
+> that'll do it. unplug the heater and run it straight to the wall. then hold the mute button on the front for 3 sec
+< ok unplugged
+< quiet!!
+> good. let me know if it keeps going
+
+## S01423
+> invoice for the battery backup: $360
+< thx
+> thanks
+
+## S01442
+< 🙏 morgan
+< 🌐 website is down
+< ⚠️ big red warning page, says connection not private
+< 😬 clients keep calling asking if we closed
+> ok, don't click through it. i'll look
+
+## S01458
+< morgan not good. angie in intake clicked a link in an email, said it looked like a courier thing. she thinks nothing happened but i'm worried
+> did she type a password
+< i think she did. then it asked again
+> ok. have her change her password now and don't open anything else
+< ok. she's changing it
+> don't let anyone use her pc till i look
+< ok. anders is freaking
+> tell him it's probably fine. i'll check tomorrow
+
+## S01460
+> bea, doing the website certificate tomorrow, mon 11:01am, from home. and i'll look at angie's email problem right after
+< ok thx.
+< angie is nervous
+> she should be fine
+
+## S01463
+> websit fixed. renwed teh certificate and fixd the auto renewal so it wont lapse agian
+> didnt get to angies email yet, lunch ran long. will do tmrw
+< ok no rush. site loads, no more red warning
+> good
+
+## S01467
+< morgan never mind about angie's email. the landlord's it guy came in & reset all the passwords and said it was nothing
+< sorry for the fuss
+> no problem
+
+## S01479
+< morgan
+< new card reader came
+< for taking payments
+< we need it set up
+< anders says by friday
+> ok. i'll see when i can come by
+
+## S01500
+> invoice for the website certificate: $224
+< thx morgan
+> thanks
+
+## S01520
+> bea, doing the card reader tomorrow, wed 12:40pm. on site
+< ok. lunch is at 1 so be quick
+> ok lol
+
+## S01536
+> card reader done. paired it, test sale made and refunded
+< ok its in the system. i saw the $1 go thru and back
+> that's the test
+< clever
+> ok
+
+## S01546
+< sent the 360 via bank transfer this am
+< pls confirm
+> got it, thanks
+
+## S01556
+> invoice for the card reader setup: $254
+< ok thx for fast work
+> np
+
+## S01607
+< paid the 224 today, bank tfr
+> thanks
+
+## S01615
+< morgan r u sitting down
+> yes?
+< anders just did an april fools on me. he put a note on my chair that said "you're fired"
+< i was like ok
+> ha
+< then i read the back. "...from the coffee club"
+> so not fired
+< no. i've been kicked out of the coffee club. which i run
+> that's a good one
+< i'm making him pay for his own coffe for a month
+
+## S01637
+< so, i need to complain about my sister
+> ok
+< she's staying w/ me for the week. brought 4 suitcases
+> for a week
+< for a WEEK
+< also she brought her dog, who hates my cat
+> that sounds loud
+< my cat sits on top of the fridge and hisses
+< dog sits underneath and barks. all night
+> do they get along at any point
+< during meals, both are asleep
+< so thats something
+> they're both in on it
+< lol. ok. back to work. just needed to say it out loud
+
+## S01664
+< 254 sent
+< bank tfr, check pls
+
+## S01683
+< is the "windows is almost out of space" pop-up bad? just keep seeing it
+< on my pc
+
+## S01852
+< 💻 morgan! new person starts next monday
+< 📦 we bought a refurbished laptop for her, it came yesterday
+< 😬 it's got some other persons login on it, i think
+> ok. is it set up at all or just as it came
+< 🤷 just as it came
+< 🔌 charger came w/ it
+> ok. bring it by and i'll look
+< 🙏 can it be ready by friday?
+> should be. i'll look tomorrow
+
+## S01857
+> bea, i'll do the new laptop tomorrow, wed 9:17am, at my place
+< ok. what do u need from me
+> her name and what she'll be using. email, the case software, printers
+< noor. i'll email you the list tonight
+> thx. drop the laptop off before 9, bell or porch is fine
+
+## S01861
+< 🚗 dropping it now
+< 📦 on the porch, grey bag
+< 🔌 charger's in it
+< 🐕 ur dog barked at me lol
+> got it, thx
+
+## S01863
+> laptop is wiped, updted and set up w/ noor's accounts
+> ready for pickup
+< great
+
+## S01869
+< got the laptop, thx!
+< noor will be thrilled
+> np
+
+## S01888
+> invoice for the refurbished laptop setup: $190
+< thx, to accounting
+> thanks
+
+## S01912
+< 190 sent this am, bank tfr
+< pls confirm
+
+## S01958
+< missed ur call. hi
+< sry, in a meeting
+> what's up
+< nothing urgent. call you tmrw
+
+## S01969
+< morgan hi
+< we need a new password for the guest wifi
+< someone's former client has been using it
+> lol who
+< don't know. the sign still has the old code
+> ok. i'll set up a new network and a new sign. i'll let you know when
+
+## S02005
+> bea, doing the guest wifi tomorrow, thu 10:52am. from home
+< great, thx
+
+## S02011
+> done
+> new guest network is up
+> sent a sign w/ the code to the front printer
+< got it!
+< printed
+< it's on the desk
+> ok
+> old one is off
+
+## S02027
+< ok you wouldn't believe
+< i'm at the market
+< and the flower guy
+< tried to sell me a cactus
+< for 40
+< i said no
+< he said "its a rare one"
+< i said so is my budget
+< he laughed
+< i bought it
+> ha
+< i know
+< i'm weak
+< it has a tiny hat
+< like a flower thing
+< now i have a cactus
+< and a cat
+< the cat has shown interest
+< pls pray for the cactus
+> put it up high
+< it's on the fridge
+< that's the cat's spot
+< oh no
+
+## S02032
+> invoice for the guest wifi: $159
+< thx got it
+> thanks
+
+## S02068
+< morgan hi. can u add a contact form to the website? anders wants clients to be able to message us
+> sure. where should it go
+< on the contact page
+> do you want it to go to intake or to a shared inbox
+< hmm, ask u later
+
+## S02091
+< morgan forget the contact form
+< anders changed his mind
+
+## S02127
+> invoice for the cracked laptop screen: $165. sorry, on holiday this week, so email is better
+< thx! enjoy
+
+## S02206
+< bank tfr for the 165 sent
+
+## S02211
+> bea, doing the printer thing tomorrow, mon 8:18pm. from home
+< ok
+< after hours? good
+> less disruptive
+
+## S02226
+> prnter service restrtd and its adress pinned
+> shoul be fine now
+
+## S02233
+> invoice for the printer showing offline again: $50
+< thx morgan
+> np
+
+## S02249
+< $50 paid. check in the mail
+> thanks
+
+## S02253
+< morgan new thing
+< anders wants to replace stuff before the year's out
+< pcs, printers, phone system
+< can u come look at the office and tell us what to buy
+> yes. i'll walk through and write up a list
+< and what NOT to buy pls
+> that too
+< how long does it take
+> couple hours
+
+## S02260
+> bea, i'm in the server closet. what's the router admin password, or is it written somewhere
+< top drawer of my desk, left side, a red notebook
+< pls don't take the notebook out of the building
+> ok. also ok to buy 1 cable tester to leave on site? $25
+< yes
+< ok thx
+
+## S02262
+> walk-thru done
+> sent the shopping list
+< got it
+< thx morgan
+
+## S02283
+> invoice for the walk-through: $140
+< thx
+> thanks
+
+## S02320
+< morgan teh domian name is abuot to expier
+< got an emial form teh registar, says 9 days
+< i dotn want teh site to vanihs
+< cna u look at it tmrw
+< i didnt clikc teh link
+> ok i'll check in the morning
+
+## S02325
+< morgan never mind abt the domain. anders renewed it himself last week & forgot to tell me
+> ok, good

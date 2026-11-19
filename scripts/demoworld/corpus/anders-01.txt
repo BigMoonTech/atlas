@@ -1,0 +1,135 @@
+## S00072
+< Good afternoon, Morgan. The internet has been down across the entire office since about noon. Bea has tried restarting the router twice without success.
+< We have a filing deadline at the end of the day, so I would be grateful for any help you can offer.
+> hi anders. sorry to hear that. i'm tied up at another client until monday
+> can you tell me what lights are on the modem
+< Only the power light is lit. The others are dark. - AL
+
+## S00099
+> hi anders, confirming i'll be at your office tomorrow (wed) at 1:09 PM to sort the internet
+< Thank you, Morgan. Bea will let you in and show you to the server closet.
+> perfect. see you then
+
+## S00101
+> quick question anders. i'm in the closet and the firewall wants an admin password. is it written down somewhere in the office
+< It is kept in the locked cabinet in my office, in an envelope marked "network". Bea has the key and will bring it to you now.
+> got it, thanks
+
+## S00102
+> all done at your office. the modem had died, so i swapped in a new one
+> i also reset the firewall to its saved settings, everything's back online
+< Excellent. The connection is working at my desk, and Bea confirms the same.
+< Please send the invoice to the usual address. Thank you for coming on short notice.
+> will do. np
+
+## S00283
+< Good afternoon, Morgan. It is time again for the quarterly maintenance on the office computers.
+< Specifically, I would like the updates installed on all five workstations, the backup confirmed as working, and the dust cleared from the server closet. Bea tells me the closet fan has been loud.
+< Is there a day this week that would suit you?
+> hi anders. yes, this week is fine. let me check my schedule
+< Thank you. Tomorrow or Friday would be ideal, as I have a deposition next Tuesday and would prefer that everything is in order beforehand.
+> tomorrow works i think. i'll confirm in a bit
+< Very good. - AL
+< P.S. Please do not take anything from the client file room, even to reach an outlet. Bea can move whatever you need.
+
+## S00285
+> confirming tomorrow (thursday) at 10:23 AM for the check-up
+> updates on the five machines, backup check, and cleaning the closet
+< Thank you, Morgan. I will tell Bea to expect you.
+> great
+< I will be in court that morning, but Bea has full authority to let you in. - AL
+
+## S00288
+> finished. all five workstations are updated and rebooted
+> the backup ran clean, i restored a test file to check it and it matched
+> closet is dusted, the fan is quiet now
+< Thank you, Morgan. That is a relief.
+< I will have Bea settle the invoice by the end of the week. - AL
+
+## S00367
+< Good evening, Morgan. I apologise for writing after hours.
+< My laptop will not turn on this evening. I tried a different outlet and the charging light does not come on at all.
+< It holds the files for my deposition preparation, so I would like to have it back as soon as is practical.
+> hi anders. not a problem. don't keep trying to charge it, you'll just wear yourself out
+> bring it by my place tomorrow or wednesday and i'll take a look
+< Thank you. I will plan on Wednesday morning. - AL
+
+## S00375
+> anders, i'll look at the laptop tomorrow (wed) at 12:41 PM at my place
+> drop it on the porch before then, i'll leave the lid of the bin up so you know where to put it
+< Understood. I will bring it first thing and leave it where you describe. - AL
+
+## S00379
+< Good morning, Morgan. I have left the laptop in its case on your porch, on the left side of the door, together with the charger. A neighbour's dog took a considerable interest in it.
+< I did not ring the bell as I did not wish to disturb you.
+> got it, thanks anders. that'll be hank's dog
+
+## S00380
+> laptop is done. the charging board had failed so i replaced it
+> it powers on and holds a charge. your files are all intact
+> it's on the porch, ready to pick up whenever
+< Wonderful news. Thank you, Morgan.
+
+## S00384
+< I have collected the laptop from your porch and it is working perfectly. Thank you very much for the quick turnaround. - AL
+
+## S00953
+< Good afternoon, Morgan. A matter has come up that I hope you can resolve.
+< One of my paralegals, in tidying the shared drive, deleted the entire folder for the Pellam estate matter. It was there on Monday and is not there now.
+< I understand there is a nightly backup. Is it possible to restore the folder from it, and without it overwriting the work done on other matters in the meantime?
+< This is somewhat urgent, as the folder contains privileged documents that must be restored as they were.
+> hi anders. yes, restoring from the nightly backup is straightforward and it only touches that one folder
+> i'll do it remotely tomorrow morning. nothing else on the drive will be changed
+
+## S00956
+> the pellam folder is restored from last night's backup. i did it remotely from home
+> all the files and subfolders are back with their original dates
+> i also turned on a recycle bin for the shared drive so deleted things can be recovered for 30 days
+< Thank you, Morgan. I have checked the folder and everything appears to be in order.
+< I will speak to the staff about the matter. I am grateful for the speed and discretion. - AL
+
+## S01112
+> hi anders, confirming tomorrow (tue) at 1:01 PM at your office for the label printer
+> i'll bring the cables and the driver already downloaded
+< Thank you, Morgan. Bea will be at the front desk and can let you in. Happy new year in advance. - AL
+
+## S01113
+> anders, quick question. the label printer is up and running but to add it to the office server i need the admin login
+> is it still the envelope in the locked cabinet
+< Yes, it is. However I changed the envelope's contents in October after a conversation with Bea about password practices. The new password is in a second envelope marked "network 2".
+< Bea will bring it to you. Please do not leave the envelope open on the desk.
+> understood
+
+## S01114
+> label printer is installed on the server and all five workstations can print to it
+> i printed a few test labels, they came out clean
+< Thank you, Morgan. Bea has already started using it and is pleased. - AL
+
+## S02071
+< Good afternoon, Morgan. I wanted to write separately to say how much I appreciate the care you have taken with our systems over the past year. The matter of the Pellam folder in particular could have been a serious setback, and your composure and speed made it a minor episode instead.
+< Several colleagues in the building have asked for your details, and I have taken the liberty of giving them out. I hope that is acceptable to you.
+< With thanks, Anders
+> that's very kind, anders, thank you. and giving out my number is fine
+
+## S02090
+< Good afternoon, Morgan. I apologise for writing on a Sunday.
+< I dropped my laptop on the courthouse steps on Friday. The screen is cracked across the middle, and although the machine still runs, a line of the display no longer lights up. I can read about two thirds of it.
+< I have a hearing on the sixteenth and will need it by then.
+< Is a repair possible, and approximately how long would it take?
+> hi anders. a cracked screen is a replacement job, usually doable in a day if i can get the part
+> bring it by wednesday morning and i'll order the screen once i've seen the model
+
+## S02103
+< Good morning, Morgan. The laptop is on your porch, in its case, with the charger. The crack runs from the upper left corner to the hinge.
+< I took the liberty of closing the lid gently. I have not been told that I should.
+< Thank you for your help. - AL
+> thanks, got it. i'll get started shortly
+
+## S02104
+> screen is replaced and the laptop checks out fine, no damage to the rest of it
+> it's on the porch for pickup whenever you want
+< Thank you, Morgan. I will collect it this evening.
+
+## S02109
+< Apologies for the early hour, I could not sleep. I collected the laptop from your porch last evening and the new screen is excellent. Thank you again.
+< - AL

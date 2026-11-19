@@ -1,0 +1,191 @@
+/* Day replay (replay.js): a time-animated map of one day, a timeline and a contact log.
+   Everything is namespaced under .replay. Like the rest of the app it loads nothing from
+   anywhere: the scanlines and vignette of the sensor looks are plain CSS gradients. */
+
+/* ------------------------------------------------------------------ tokens -- */
+/* Read by the canvases through getComputedStyle. Dark first; light follows the same
+   selectors app.css uses for its own tokens. */
+.replay {
+  --rp-bg: #050a14;
+  --rp-grid: rgba(150, 172, 222, 0.13);
+  --rp-ink: #e9eefb;
+  --rp-dim: #8794b4;
+  --rp-track: #2dd4bf;
+  --rp-faint: rgba(45, 212, 191, 0.30);
+  --rp-guess: rgba(170, 182, 210, 0.78);
+  --rp-glow: rgba(45, 212, 191, 0.22);
+  --rp-now: #fff3d6;
+  --rp-home: #7c8cf8;
+  --rp-stop: #f5b33c;
+  --rp-label: rgba(5, 10, 20, 0.80);
+  --rp-panel: rgba(5, 10, 20, 0.68);
+  --rp-panel-line: rgba(150, 172, 222, 0.24);
+  --rp-band: rgba(255, 255, 255, 0.035);
+  --rp-in: #2dd4bf;
+  --rp-out: #7c8cf8;
+  --rp-call: #f5b33c;
+  --rp-miss: #ff9a9a;
+  --rp-vm: #f472b6;
+  --rp-photo: #aab6d2;
+  --rp-scan: transparent;
+  --rp-vignette: transparent;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) .replay {
+    --rp-bg: #f7f9fd; --rp-grid: rgba(20, 40, 90, 0.11); --rp-ink: #0b1323; --rp-dim: #5d6984;
+    --rp-track: #0b8377; --rp-faint: rgba(11, 131, 119, 0.30); --rp-guess: rgba(65, 77, 104, 0.72);
+    --rp-glow: rgba(11, 131, 119, 0.18); --rp-now: #0b1323; --rp-home: #5b6be8; --rp-stop: #b46b00;
+    --rp-label: rgba(255, 255, 255, 0.86); --rp-panel: rgba(255, 255, 255, 0.82); --rp-panel-line: rgba(20, 40, 90, 0.18);
+    --rp-band: rgba(11, 19, 35, 0.035); --rp-in: #0f9f8f; --rp-out: #5b6be8; --rp-call: #b46b00; --rp-miss: #b42318;
+    --rp-vm: #d6457f; --rp-photo: #5d6984;
+  }
+}
+:root[data-theme="light"] .replay {
+  --rp-bg: #f7f9fd; --rp-grid: rgba(20, 40, 90, 0.11); --rp-ink: #0b1323; --rp-dim: #5d6984;
+  --rp-track: #0b8377; --rp-faint: rgba(11, 131, 119, 0.30); --rp-guess: rgba(65, 77, 104, 0.72);
+  --rp-glow: rgba(11, 131, 119, 0.18); --rp-now: #0b1323; --rp-home: #5b6be8; --rp-stop: #b46b00;
+  --rp-label: rgba(255, 255, 255, 0.86); --rp-panel: rgba(255, 255, 255, 0.82); --rp-panel-line: rgba(20, 40, 90, 0.18);
+  --rp-band: rgba(11, 19, 35, 0.035); --rp-in: #0f9f8f; --rp-out: #5b6be8; --rp-call: #b46b00; --rp-miss: #b42318;
+  --rp-vm: #d6457f; --rp-photo: #5d6984;
+}
+
+/* The sensor looks restyle the map only, and are dark in either theme. They are set on the
+   stage itself, so they win over the theme tokens the stage would otherwise inherit. */
+.replay.look-nv .replay-stage {
+  color-scheme: dark;
+  --rp-bg: #020a05; --rp-grid: rgba(96, 255, 140, 0.13); --rp-ink: #c9ffd6; --rp-dim: #58b874;
+  --rp-track: #5dff8a; --rp-faint: rgba(93, 255, 138, 0.28); --rp-guess: rgba(93, 255, 138, 0.62);
+  --rp-glow: rgba(93, 255, 138, 0.22); --rp-now: #f0fff2; --rp-home: #a8ffbf; --rp-stop: #5dff8a;
+  --rp-label: rgba(2, 12, 6, 0.82); --rp-panel: rgba(2, 12, 6, 0.72); --rp-panel-line: rgba(93, 255, 138, 0.30);
+  --rp-photo: #8fdca4; --rp-scan: rgba(0, 0, 0, 0.30); --rp-vignette: rgba(0, 0, 0, 0.50);
+}
+.replay.look-amber .replay-stage {
+  color-scheme: dark;
+  --rp-bg: #0c0700; --rp-grid: rgba(255, 176, 64, 0.14); --rp-ink: #ffe2b0; --rp-dim: #c08a3c;
+  --rp-track: #ffb340; --rp-faint: rgba(255, 179, 64, 0.28); --rp-guess: rgba(255, 179, 64, 0.62);
+  --rp-glow: rgba(255, 179, 64, 0.22); --rp-now: #fff6e0; --rp-home: #ffd27a; --rp-stop: #ffb340;
+  --rp-label: rgba(12, 7, 0, 0.82); --rp-panel: rgba(12, 7, 0, 0.72); --rp-panel-line: rgba(255, 179, 64, 0.32);
+  --rp-photo: #e0a85a; --rp-scan: rgba(0, 0, 0, 0.30); --rp-vignette: rgba(0, 0, 0, 0.50);
+}
+
+/* ------------------------------------------------------------------- stage -- */
+.replay .replay-stage {
+  position: relative; overflow: hidden; margin-bottom: 12px; border: 1px solid var(--rp-panel-line); border-radius: 12px;
+  background: var(--rp-bg); color: var(--rp-ink); font-family: var(--mono);
+}
+.replay .replay-map {
+  display: block; width: 100%; height: 56vh; min-height: 360px; max-height: 760px; touch-action: pan-y; cursor: grab;
+  outline-offset: -3px;
+}
+/* The map sits at the top of a page that scrolls. A swipe up or down that starts on it scrolls the
+   page until the map has been tapped (replay.js gives it the focus); from then on every drag is its own. */
+.replay .replay-map:focus { touch-action: none; }
+.replay .replay-map.dragging { cursor: grabbing; }
+.replay .replay-scan {
+  position: absolute; inset: 0; pointer-events: none;
+  background:
+    repeating-linear-gradient(to bottom, var(--rp-scan) 0, var(--rp-scan) 1px, transparent 1px, transparent 3px),
+    radial-gradient(120% 95% at 50% 50%, transparent 55%, var(--rp-vignette) 100%);
+}
+.replay .replay-bracket { position: absolute; width: 16px; height: 16px; border: 2px solid var(--rp-track); opacity: 0.85; pointer-events: none; }
+.replay .replay-bracket.tl { top: 7px; left: 7px; border-right: none; border-bottom: none; }
+.replay .replay-bracket.tr { top: 7px; right: 7px; border-left: none; border-bottom: none; }
+.replay .replay-bracket.bl { bottom: 7px; left: 7px; border-right: none; border-top: none; }
+.replay .replay-bracket.br { bottom: 7px; right: 7px; border-left: none; border-top: none; }
+
+.replay .replay-hud {
+  position: absolute; display: flex; flex-direction: column; gap: 1px; max-width: 46%; padding: 6px 10px; pointer-events: none;
+  background: var(--rp-panel); border: 1px solid var(--rp-panel-line); border-radius: 6px; color: var(--rp-ink);
+  font: 0.74rem/1.4 var(--mono); font-variant-numeric: tabular-nums; overflow-wrap: anywhere;
+}
+.replay .replay-hud.tl { top: 18px; left: 18px; }
+.replay .replay-hud.tr { top: 18px; right: 18px; align-items: flex-end; text-align: right; }
+.replay .replay-hud.bl { bottom: 18px; left: 18px; }
+.replay .replay-hud.br { bottom: 18px; right: 18px; flex-direction: row; gap: 16px; max-width: 54%; }
+.replay .replay-hud b { font-size: 0.86rem; font-weight: 700; }
+.replay .replay-hud b.replay-clock { font-size: 1.3rem; line-height: 1.15; letter-spacing: 0.03em; }
+.replay .replay-tag { font-size: 0.64rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--rp-dim); }
+.replay .replay-dim { color: var(--rp-dim); }
+.replay .replay-hud.br span, .replay .replay-facts span { display: flex; flex-direction: column; white-space: nowrap; font-weight: 700; }
+.replay .replay-hud.br i, .replay .replay-facts i {
+  font-style: normal; font-weight: 400; font-size: 0.64rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--rp-dim);
+}
+.replay .replay-hud.br small, .replay .replay-facts small {
+  max-width: 19ch; font-weight: 400; font-size: 0.64rem; line-height: 1.3; white-space: normal; color: var(--rp-dim);
+}
+.replay .replay-facts { display: none; flex-wrap: wrap; gap: 6px 18px; margin: -4px 2px 12px; font: 0.78rem/1.4 var(--mono); }
+
+.replay .replay-tools { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 5px; }
+.replay .replay-tools button {
+  width: 34px; min-height: 34px; padding: 0; justify-content: center; font: 600 1.05rem var(--mono);
+  background: var(--rp-panel); border-color: var(--rp-panel-line); color: var(--rp-ink);
+}
+.replay .replay-tools button:hover { border-color: var(--rp-track); }
+
+/* The pulse round the "now" marker. The marker itself is drawn on the canvas; this ring is
+   moved to it by the script and animated here, so nothing has to redraw while paused. */
+.replay .replay-pulse { position: absolute; left: 0; top: 0; width: 0; height: 0; pointer-events: none; }
+.replay .replay-pulse::before {
+  content: ""; position: absolute; left: -9px; top: -9px; width: 18px; height: 18px; border-radius: 50%;
+  border: 1.5px solid var(--rp-now); animation: replay-ping 1.8s ease-out infinite;
+}
+@keyframes replay-ping { from { transform: scale(1); opacity: 0.9; } to { transform: scale(3.2); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .replay .replay-pulse { display: none; } }
+
+/* --------------------------------------------------------------- transport -- */
+.replay .replay-transport { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 12px; }
+.replay .replay-transport select { width: auto; }
+.replay .replay-transport .ic { width: 16px; height: 16px; }
+.replay .replay-transport button[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-strong); }
+.replay .replay-readout { min-width: 8.5ch; padding: 0 4px; font: 700 1.05rem var(--mono); font-variant-numeric: tabular-nums; }
+.replay .replay-looks { margin-left: auto; display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.replay .replay-looks button { min-height: 32px; padding: 3px 10px; font-size: 0.82rem; }
+
+/* ------------------------------------------------- timeline and contact log -- */
+.replay .replay-lower { display: grid; grid-template-columns: minmax(0, 1fr) minmax(250px, 330px); gap: 14px 20px; align-items: start; }
+.replay .replay-timeline { min-width: 0; }
+.replay .replay-lanes {
+  display: block; width: 100%; height: 150px; border-radius: 8px; background: var(--surface-2); touch-action: pan-y; cursor: col-resize;
+}
+.replay .replay-status { min-height: 1.5em; margin-top: 6px; font-size: 0.8rem; color: var(--ink-2); overflow-wrap: anywhere; }
+.replay .replay-contacts { min-width: 0; }
+.replay .replay-contacts .card-head { margin-bottom: 6px; }
+.replay .replay-log { list-style: none; margin: 0; padding: 0; max-height: 176px; overflow-y: auto; scrollbar-width: thin; font-size: 0.84rem; }
+.replay .replay-row { display: flex; align-items: baseline; gap: 7px; padding: 3px 2px; }
+/* The list always ends with its note (hidden when it has nothing to say), so the rule is drawn above a row, not below. */
+.replay .replay-row + .replay-row, .replay .replay-row + .replay-none { border-top: 1px solid var(--line); }
+.replay .replay-row .ic { width: 14px; height: 14px; align-self: center; color: var(--rp-in); }
+.replay .replay-row.lane-2 .ic { color: var(--rp-out); }
+.replay .replay-row.lane-3 .ic { color: var(--rp-call); }
+.replay .replay-row.lane-3.miss .ic { color: var(--rp-miss); }
+.replay .replay-row.lane-3.vm .ic { color: var(--rp-vm); }
+.replay .replay-row.lane-4 .ic { color: var(--rp-photo); }
+.replay .replay-jump { min-height: 0; padding: 1px 6px; border-radius: 6px; font: 0.78rem var(--mono); }
+.replay .replay-what { color: var(--ink-3); white-space: nowrap; }
+.replay .replay-who { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.replay .replay-n { color: var(--ink-3); font-size: 0.78rem; white-space: nowrap; }
+.replay .replay-none { padding: 6px 2px; }
+
+/* -------------------------------------------------------------- responsive -- */
+@media (max-width: 900px) {
+  .replay .replay-lower { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 640px) {
+  .replay.card { padding: 14px 12px; }
+  .replay .replay-map { height: 52vh; }
+  .replay .replay-hud { padding: 4px 7px; font-size: 0.66rem; }
+  .replay .replay-hud.tl, .replay .replay-hud.tr { top: 12px; }
+  .replay .replay-hud.tl, .replay .replay-hud.bl { left: 12px; }
+  .replay .replay-hud.tr { right: 12px; }
+  .replay .replay-hud.bl { bottom: 12px; max-width: 60%; }
+  .replay .replay-hud b { font-size: 0.74rem; }
+  .replay .replay-hud b.replay-clock { font-size: 1.02rem; }
+  .replay .replay-extra, .replay .replay-hud.br { display: none; }
+  .replay .replay-facts { display: flex; }
+  .replay .replay-tools { right: 8px; }
+  .replay .replay-looks { margin-left: 0; }
+  .replay .replay-lanes { height: 138px; }
+}
+@media print {
+  .replay .replay-transport, .replay .replay-tools { display: none; }
+}

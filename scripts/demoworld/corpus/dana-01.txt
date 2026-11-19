@@ -1,0 +1,380 @@
+## S00023
+< Hi Morgan, its Dana. My laptp wont turn on this morning
+< I plugged it in and nothing hapens. No lights at all
+< I have a client at 2 so I need it by tommorow if at all posible
+> morning dana. no lights at all, not even the charger light?
+< Not on the laptop. The charger has a little green one
+> ok. sounds like the board that takes the power in
+> id need to look at it properly. cant say yet if its a quick one
+< Thank you!! Can I bring it by
+> yeah. let me check my week and ill tell you when
+
+## S00046
+< Hi Morgan, just checking on my laptop. Are we still on?
+> yep. ill do it tomorrow morning at 9
+> at my place so drop it off before then
+
+## S00049
+< im outside
+< on ur porch
+< left it with the charger
+> thanks. grab a coffee ill start at 9
+
+## S00050
+> laptop's done. it was the charging board, replaced it
+> boots fine and holds a charge
+> you can pick it up whenever. porch is fine
+< Wonderful, thank you so much!
+
+## S00057
+< Up early, tax deadline. Will grab the laptop from your porch on my way in. Thank you!
+< Truly a lifesaver.
+
+## S00074
+< Hey Morgan, new hire starts next wk
+< need a network cable run to her desk
+< its by the back window, no jack there
+< can u do this week or next?
+> next week more likely. whats the distance from the switch
+< not sure, 30ft? will measure
+
+## S00082
+< Hi Morgan, just confirming for the cable
+> yep. ill be there tomorrow at 9:45
+> is the back window desk clear
+< Yes, I moved the filing cabinet. Thank you!
+> great. see you then
+
+## S00085
+> on my way. 5 mins late
+
+## S00087
+> quick one. the wall plate in the drawer is the wrong size
+> hardware store has one for about 6 bucks. ok to grab it?
+< Yes please, go ahead. Keep the receipt and I'll reimburse you.
+> will do
+< Kai says there's coffee in the back if you want some.
+
+## S00088
+> cable's run and terminated 🔌
+> tested the port, all good ✅
+> new desk is live
+< Thank you Morgan!! 🙌
+
+## S00227
+< Morgan! 😊
+< The new hire loves her desk 🪑
+< She says it's the fastest internet she's ever had 🚀
+> 😄 glad it works
+< Also thank you for the coffee recommendation ☕
+< We tried the cardamom latte at Second Draft 🙌
+> good right
+< 10/10 💯
+< Are you doing anything fun this weekend? 🌞
+> camping at aspen lake 🏕️
+< Lucky!! 🌲🌲
+< Bring bug spray 🦟😂
+
+## S00254
+> domain was about to expire. renewed it for 3 years, all remote
+> also set it to renew itself so it cant lapse again
+< Thank you! That is a real relief.
+
+## S00313
+< Hi Morgan, when you have a moment, could we add a contact form to the website? Visitors have been asking how to reach us.
+> sure. when do you need it by?
+< Let me check with Robin and get back to you.
+> ok
+
+## S00404
+< Hi Morgan, this is odd. I got a text from "Samplebrook Tolls" saying I owe $4.20 and there's a link
+< I haven't clicked it. Is it real?
+> dont click it. its a scam, they send those to everyone
+< Thank you, I'll delete it.
+> good. block the number too
+
+## S00658
+< Good morning Morgan, there has been a coffee accident
+< Robin's laptop, the older one she uses at her desk
+< A full mug went over the keyboard yesterday afternoon
+< Half the keys do nothing now and the space bar is sticky
+> morning dana. is it still on
+< No, Robin shut it down straight away and turned it upside down on a towel
+> good instinct. dont charge it. i'd need to open it up and see how far it got
+< Wonderful. When could you do it?
+> let me check my week and ill get back to you
+
+## S00673
+< Morgan, one more thing. We bought a new label printer for the filing room
+< It arrived yesterday and it's still in the box
+< Could you set it up when you're next here?
+> yep. ill come by
+> do you know the model
+< I'll send you a photo of the box.
+
+## S00695
+> heading over now
+> a few min late, traffic on 6th
+
+## S00696
+> label printer's in 🖨️
+> installed + on the network
+> printed 3 test labels, all straight
+> robin has the driver on her pc
+< great thanks!! looks good
+
+## S00703
+> confirming tomorrow wed 8:42 am for robin's laptop
+> at my place. drop it off before then
+< Perfect, thank you. I'll leave it on your way in.
+
+## S00707
+< hi
+< on ur porch
+< left robin's laptop in a ziplock
+< sorry it smells like hazelnut
+> got it. thanks dana
+
+## S00709
+> laptop's done. new keyboard in and i cleaned the board underneath
+> every key tested, all typing
+> pick it up whenever. porch is fine
+
+## S00712
+< Up well before the sun
+< Taking the laptop off your porch now. Thank you!
+
+## S00745
+< Morgan, hwo was Mesa Vista?
+< My neice went there last year adn raved abuot the hot springs
+> it was good. we sat in a hot spring and ate a lot of pie
+< Oh thaat sounds wonderful!!
+< Robin says the laptop is working great
+< She's even stopped sighing at it
+> 😄 good
+< Thank you agian, we apprecaite you
+
+## S00790
+< Hi Morgan, sorry for the evening text
+< The phones at the front desk are a mess
+< Kai's extension rings Robin's desk
+< And our voicemail greeting still has the old hours
+< Could you fix when you can?
+> no worries. i can do it on site, ill check my week
+
+## S00797
+< Morgan, a second problem, sorry!
+< Robin deleted the Clients 2024 folder from the shared drive by accident
+< She's very upset
+< Can it come back?
+> probably. depends how long ago
+> when did it happen
+< This afternoon around 4
+
+## S00809
+> phones tomorrow
+> 9:55
+> on site
+> kai's extension and the greeting
+< Thank you!
+
+## S00812
+> extensions re-maped. kai rings kai now
+> new greeting recorded with the new hours
+> test called, works
+
+## S00815
+> robin's folder is back. restored from last nights backup
+> all the 2024 files are there
+> done remotely
+< Oh thank goodness! Thank you so much Morgan.
+
+## S00861
+< Hi Morgan
+< shared drive says its full
+< red bar at the top
+< kai cant save the scans
+< how bad is this
+> not great. dont delete anything yet, ill take a look
+
+## S00878
+> shared drive is sorted. it was at 97 percent, mostly old backups piled up
+> cleared those out, you have plenty of room now
+> and set a warning to email you at 80 percent so it wont creep up again
+
+## S01063
+< Hi Morgan, a strange one. Our front desk got a voicemail this morning from someone claiming to be from "the state accounting board" saying our license has lapsed and we must call back at once. Kai said the caller sounded rushed and gave a number I didn't recognise. I believe it is a scam but I wanted your opinion before I decide whether to call anyone about it.
+> sounds like a scam. a real board writes a letter, doesn't ask you to call a cell number
+> dont call it back. if youre worried, call the board directly on the number from their site
+< Thank you, that is exactly what I'll do.
+
+## S01385
+< Hello Morgan, I'm locked out of my email
+< I changed my password this morning as the system prompted
+< Now it says my account is not recognised
+< I have a meeting with a client tomorrow and everything is in there
+> ok. is it showing an error code
+< It says "authentication failed"
+< Is it okay to wait until tomorrow? I'd rather not interrupt your weekend
+
+## S01424
+> sorry for the delay dana. i fixed it
+> reset your password and set up the authenticator app again
+> new password is in the usual place
+< Thank you Morgan! That's much better. I was worried.
+
+## S01475
+< Morgan, it's happened again. I changed my password and now I'm locked out
+> same thing as before. open the authenticator app and look for the old entry
+> delete it and add the account again with the new code from the email
+< Done. It worked!
+< Thank you!
+
+## S01489
+< morning. nvm about working from home for the two of them
+< decided to keep everyone in the office after all
+
+## S01527
+< hbd morgan
+< hope its a good one
+
+## S01565
+> per our call. ill get the refurb laptop ready for the new starter, wipe, updates, her accounts
+> will text you a day
+< yep thats the plan, thx
+
+## S01581
+< Hi Morgan, never mind about the laptop for the new starter
+< She has asked to bring her own, so we will not need the refurbished one after all
+< Thank you for your time though!
+> no problem. glad its sorted
+
+## S01669
+< Good morning Morgan! Just a quick note.
+< Filing season is over and I wanted to say thank you
+< You've been on call for us for months
+< Nothing went down on a deadline and I know that wasn't luck
+> thanks dana. appreciate that
+< Enjoy your Sunday!
+
+## S01744
+< Morning Morgan, is it normal for the scanner to make a clicking noise?
+< It's still working but Kai says it sounds unwell
+
+## S01780
+< Morgan, a strange message came in: an email saying our "accounting software subscription has been cancelled" with a button to renew
+< Forwarding it to you now
+
+## S01854
+< Morgan, quick question
+< we need to buy something
+< the front desk pc is dying
+< Kai says it takes 5 min to open a spreadsheet
+< should we get a new tower or a laptop
+> how many people use it
+< just kai
+< all day
+> how much do you want to spend
+< under 900?
+> tower then
+> more power for the money
+> add a decent monitor
+< what monitor
+> 24 inch is plenty
+> 27 if kai complains
+< he will
+< a laptop would be portable though
+> kai doesn't move
+< true
+< ha
+> i'd get a business model with a 3 year warranty
+< which brand?
+> let me send you 2 options
+> brand a is 780. brand b is 850
+< b?
+> b has a better warranty
+< ok
+< I will talk to Robin and let you know
+> sounds good
+
+## S01941
+< Morning Morgan! Quick one: the new hire says thank you for the headset
+< She actually hugged it
+> 😄 glad it fits
+< Have a lovely weekend!
+
+## S02006
+< Hi Morgan, I got an email from "Dana Whitlock" asking me to buy gift cards. I'm Dana Whitlock.
+> that's a scam. someone spoofing your name
+> dont reply. delete it
+< Thank you, deleted!
+
+## S02070
+< Hi Morgan
+< website update, please
+< the hours changed
+< we're closing at 4 on Fridays now
+< and we have a new staff member
+< Priya, tax associate
+< photo coming
+
+## S02099
+> ill do the website tomorrow
+> 1:40pm, remote
+< Thank you!
+
+## S02106
+> hours are updated. fridays now close at 4
+> staff page has priya on it
+> used the photo you sent
+< Oh thats lovely thank you!!
+< the picture looks nice
+> glad it worked. enjoy ur week
+
+## S02177
+< Good morning Morgan! We have some budget to spend before the year end 😊
+< Before we buy any new equipment, would you walk through the office with us?
+< Kai thinks everything is dying
+< I would rather know what we actually need
+< Do you have time this week?
+> probably. let me check
+> ill let you know a day
+
+## S02193
+> doing the walkthrough tomorrow
+> 9:39
+> on site
+< Thank you!
+
+## S02196
+> dana, the old tower in the supply closet is asking for a login
+> do you know it
+< I'm afraid not. Robin may. One moment.
+< She says it's written in the green binder on the shelf in the closet.
+> found it. thanks
+
+## S02198
+> walkthrough done
+> counted desks, ports, the copier, the sad monitors
+> emailed you the shopping list
+< Thank you Morgan!
+
+## S02446
+< thx for the quick turn on the invoice thing
+< robin says all matched
+< you're the best
+> np
+< also kai wants to know if you do home wifi
+> not really. but if its a mess ill take a look
+< ha
+< ill tell him
+
+## S02507
+< Morgan, my laptop has no sound in video meetings
+< I can see the clients talking but they say they cannot hear me at all
+< I have a call with one of them at 2
+< Could you look at it this afternoon?
+
+## S02518
+< Hi Morgan, never mind. Kai fiddled with the settings and it works now.
+< Sorry for the false alarm!

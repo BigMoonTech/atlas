@@ -1,0 +1,163 @@
+/* The story view: a storyline as a journey along one filament of light. See story.js. */
+
+body.in-story { overflow: hidden; }
+.story {
+  position: fixed; right: 0; bottom: 0; z-index: 5; overflow: hidden; outline: none; touch-action: none; user-select: none;
+  --b0: #7d7a86; --b1: #9b8f96; --b2: #b7a79a; --b3: #d9b98f; --b4: #f0cd94; --b5: #ffd89a; --b6: #fff0d2;
+  animation: story-arrive 1400ms cubic-bezier(0.2, 0.7, 0.1, 1) both;
+}
+@keyframes story-arrive { from { opacity: 0; filter: blur(14px); transform: scale(1.06); } to { opacity: 1; filter: none; transform: none; } }
+.story-scene, .story-thread { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.story.near-thread { cursor: grab; }
+.story::after {   /* the dark at the edges of sight */
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(ellipse at 50% 55%, transparent 46%, rgba(0, 0, 0, 0.62) 100%), linear-gradient(rgba(0, 0, 0, 0.5), transparent 26%);
+}
+
+/* ------------------------------------------------------------------ cards -- */
+.story-world { position: absolute; inset: 0; perspective: 1500px; perspective-origin: 50% 54%; pointer-events: none; z-index: 2; }
+.scard {
+  position: absolute; left: 0; top: 0; width: 268px; transform-style: preserve-3d; transform-origin: 50% 50%; will-change: transform, opacity;
+  cursor: pointer; pointer-events: auto; outline: none; --fold: 0; --dir: 1; --band: var(--b4);
+}
+.scard.lik-b0 { --band: var(--b0); } .scard.lik-b1 { --band: var(--b1); } .scard.lik-b2 { --band: var(--b2); } .scard.lik-b3 { --band: var(--b3); }
+.scard.lik-b4 { --band: var(--b4); } .scard.lik-b5 { --band: var(--b5); } .scard.lik-b6 { --band: var(--b6); }
+.scard-face {
+  position: relative; border-radius: 14px; overflow: hidden; color: var(--ink);
+  background: linear-gradient(160deg, rgba(20, 22, 32, 0.78), rgba(6, 7, 12, 0.86)); border: 1px solid rgba(255, 255, 255, 0.11);
+  -webkit-backdrop-filter: blur(9px); backdrop-filter: blur(9px);
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  transition: border-color 260ms, box-shadow 260ms, transform 260ms;
+  opacity: var(--face, 1);
+}
+.scard-face::before {   /* a seam of light along the edge that faces the thread */
+  content: ""; position: absolute; left: 14px; right: 14px; top: 0; height: 1px; z-index: 2;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--band) 85%, transparent), transparent); opacity: 0.75;
+}
+.scard:hover .scard-face, .scard:focus-visible .scard-face { border-color: color-mix(in srgb, var(--band) 55%, transparent); }
+.scard.is-focus .scard-face {
+  border-color: color-mix(in srgb, var(--band) 70%, transparent); transform: scale(1.035);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--band) 22%, transparent), 0 30px 80px -26px color-mix(in srgb, var(--band) 60%, transparent), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+/* What a card is made of before it arrives and after it leaves: the same frame, repeated into depth. */
+.scard-slices { position: absolute; inset: 0; transform-style: preserve-3d; pointer-events: none; }
+.scard-slices i {
+  position: absolute; inset: 0; border-radius: 14px; border: 1px solid color-mix(in srgb, var(--band) 75%, transparent);
+  background: linear-gradient(color-mix(in srgb, var(--band) 14%, transparent), transparent 70%);
+  box-shadow: 0 0 22px -4px color-mix(in srgb, var(--band) 55%, transparent), inset 0 0 18px -8px color-mix(in srgb, var(--band) 60%, transparent);
+  transform: translate3d(calc(var(--dir) * var(--i) * var(--fold) * 38px), calc(var(--i) * var(--fold) * -9px), calc(var(--i) * var(--fold) * -150px));
+  opacity: calc(var(--fold) * (0.95 - var(--i) * 0.13));
+}
+.scard-cover { position: relative; height: 0; background: #05070c; transition: height 420ms cubic-bezier(0.2, 0.7, 0.1, 1); }
+.scard-cover.has-cover { height: 104px; }
+.scard-cover.has-cover ~ .scard-body .scard-sum { -webkit-line-clamp: 2; }
+.scard-cover img { width: 100%; height: 100%; object-fit: cover; display: block; opacity: 0.94; }
+.scard-cover::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 45%, rgba(6, 7, 12, 0.9)); }
+.scard-more { position: absolute; right: 8px; top: 8px; z-index: 1; display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 999px; font-size: 0.7rem; color: var(--ink); background: rgba(0, 0, 0, 0.55); }
+.scard-more svg { width: 12px; height: 12px; }
+.scard-body { padding: 12px 14px 12px; }
+.scard-date { font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: color-mix(in srgb, var(--band) 80%, var(--ink-2)); }
+.scard-date span { color: var(--ink-3); }
+.scard h3 { margin: 5px 0 0; font: 400 1.08rem/1.22 var(--display); letter-spacing: -0.005em; color: var(--ink); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.scard-sum { margin: 6px 0 0; font-size: 0.8rem; line-height: 1.42; color: var(--ink-2); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.scard-foot { display: flex; align-items: center; gap: 7px; margin-top: 9px; font-size: 0.72rem; color: var(--ink-3); }
+.scard-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--band); box-shadow: 0 0 10px var(--band); flex: none; }
+.scard-own { margin-left: auto; color: var(--ink-2); }
+.scard.own-no .scard-face { opacity: 0.6; } .scard.own-no h3 { text-decoration: line-through; text-decoration-color: var(--ink-3); }
+.scard.own-yes .scard-own { color: var(--accent-strong); }
+
+/* People: the same events, as small as they can be and still be told apart. */
+.scard.is-tile { width: 150px; }
+.scard.is-tile .scard-cover { height: 0; }
+.scard.is-tile .scard-cover.has-cover { height: 84px; }
+.scard.is-tile .scard-body { padding: 8px 10px 9px; }
+.scard.is-tile h3 { font-size: 0.86rem; line-height: 1.2; margin-top: 3px; }
+.scard.is-tile .scard-date { font-size: 0.64rem; }
+.story-lanes span {
+  position: absolute; left: 22px; z-index: 3; transform: translateY(-150%); font: 400 1.02rem var(--display); color: var(--ink-2);
+  text-shadow: 0 1px 12px #000; text-transform: capitalize; pointer-events: none;
+}
+
+/* -------------------------------------------------------------------- hud -- */
+.story-hud { position: absolute; left: 0; right: 0; top: 0; z-index: 4; padding: 20px 26px 0; pointer-events: none; text-shadow: 0 1px 18px #000; }
+.story-hud > * { pointer-events: auto; }
+.story-crumbs { font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-3); }
+.story-crumbs a { color: var(--ink-2); }
+.story-hud h1 { margin: 6px 0 2px; font-size: clamp(1.5rem, 2.4vw, 2.2rem); max-width: 26ch; pointer-events: none; }
+.story-count { display: block; font: 400 0.98rem var(--display); color: var(--ink-2); pointer-events: none; }
+.story-controls { display: flex; flex-wrap: wrap; gap: 8px 12px; margin-top: 12px; }
+.story-seg { display: inline-flex; padding: 3px; border-radius: 999px; background: rgba(8, 9, 14, 0.62); border: 1px solid var(--line); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+.story-seg button { min-height: 26px; padding: 2px 12px; border: 0; border-radius: 999px; background: transparent; color: var(--ink-3); font-size: 0.78rem; cursor: pointer; }
+.story-seg button:hover { color: var(--ink); }
+.story-seg button[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent-strong); box-shadow: inset 0 0 0 1px var(--bubble-out-line); }
+
+.story-scenes { position: absolute; left: 26px; bottom: 18px; z-index: 4; display: flex; gap: 14px; margin: 0; padding: 0; list-style: none; font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255, 255, 255, 0.26); pointer-events: none; }
+.story-scenes li { transition: color 900ms; }
+.story-scenes li.on { color: var(--accent-strong); text-shadow: 0 0 14px var(--accent-glow); }
+.story-rail { position: absolute; left: 50%; bottom: 34px; z-index: 4; width: min(46%, 520px); height: 28px; transform: translateX(-50%); cursor: pointer; outline: none; }
+.story-rail-line { position: absolute; left: 0; right: 0; top: 13px; height: 1px; background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.34) 12%, rgba(255, 255, 255, 0.34) 88%, transparent); }
+.story-rail-dot { position: absolute; top: 9px; width: 9px; height: 9px; margin-left: -4px; border-radius: 50%; background: var(--accent-strong); box-shadow: 0 0 14px 3px var(--accent-glow); }
+.story-rail:focus-visible .story-rail-dot { box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.5), 0 0 14px 3px var(--accent-glow); }
+.story-rail-label { position: absolute; top: 24px; transform: translateX(-50%); white-space: nowrap; font: 400 0.84rem var(--display); color: var(--ink-2); text-shadow: 0 1px 10px #000; }
+.story-hint { position: absolute; right: 26px; bottom: 20px; z-index: 4; margin: 0; font-size: 0.74rem; color: var(--ink-3); pointer-events: none; animation: story-hint 14s both; }
+@keyframes story-hint { 0%, 70% { opacity: 1; } 100% { opacity: 0; } }
+
+/* ----------------------------------------------------------- an open card -- */
+.story-detail { position: absolute; inset: 0; z-index: 8; display: grid; place-items: center; padding: 24px; background: rgba(0, 0, 0, 0); transition: background 320ms; perspective: 1400px; }
+.story-detail[hidden] { display: none; }
+.story-detail.on { background: rgba(0, 0, 2, 0.62); -webkit-backdrop-filter: blur(5px); backdrop-filter: blur(5px); }
+.sdetail {
+  position: relative; width: min(640px, 100%); max-height: min(82vh, 100%); overflow: auto; padding: 22px 26px 22px; border-radius: 18px; user-select: text; --band: var(--b4);
+  background: linear-gradient(165deg, rgba(22, 24, 36, 0.94), rgba(6, 7, 12, 0.97)); border: 1px solid color-mix(in srgb, var(--band) 45%, transparent);
+  box-shadow: 0 40px 120px -30px color-mix(in srgb, var(--band) 45%, transparent), 0 0 0 1px rgba(255, 255, 255, 0.04);
+  opacity: 0; transform: translateZ(-420px) rotateY(-38deg) scale(0.86); transition: opacity 360ms, transform 520ms cubic-bezier(0.2, 0.8, 0.1, 1);
+}
+.sdetail.lik-b0 { --band: var(--b0); } .sdetail.lik-b1 { --band: var(--b1); } .sdetail.lik-b2 { --band: var(--b2); } .sdetail.lik-b3 { --band: var(--b3); }
+.sdetail.lik-b5 { --band: var(--b5); } .sdetail.lik-b6 { --band: var(--b6); }
+.story-detail.on .sdetail { opacity: 1; transform: none; }
+.sdetail-close { position: sticky; top: 0; float: right; width: 30px; height: 30px; margin: -6px -10px 0 8px; border-radius: 50%; border: 1px solid var(--line); background: rgba(0, 0, 0, 0.5); color: var(--ink-2); font-size: 1.1rem; line-height: 1; cursor: pointer; z-index: 2; }
+.sdetail-close:hover { color: var(--ink); border-color: var(--line-strong); }
+.sdetail-photos { display: flex; gap: 8px; margin: 0 0 14px; overflow-x: auto; padding-bottom: 4px; }
+.sdetail-photos img { height: 150px; width: auto; border-radius: 10px; display: block; }
+.sdetail-date { font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: color-mix(in srgb, var(--band) 80%, var(--ink-2)); }
+.sdetail h2 { margin: 6px 0 10px; font: 400 1.7rem/1.15 var(--display); letter-spacing: -0.01em; text-transform: none; color: var(--ink); }
+.sdetail-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.sdetail-chips .chip { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px; font-size: 0.76rem; color: var(--ink-2); background: var(--surface-2); border: 1px solid var(--line); }
+.sdetail-chips .chip.own-yes { color: var(--accent-strong); border-color: var(--bubble-out-line); }
+.sdetail p { margin: 0 0 10px; font: 400 1.04rem/1.6 var(--display); color: var(--ink); }
+.sdetail p.sdetail-rests { font: inherit; font-size: 0.82rem; color: var(--ink-3); }
+.sdetail-go { display: inline-block; margin-top: 4px; padding: 7px 14px; border-radius: 999px; font-size: 0.84rem; color: var(--accent-strong); background: var(--accent-soft); border: 1px solid var(--bubble-out-line); }
+.sdetail-go:hover { text-decoration: none; border-color: var(--accent); }
+
+/* The way in, from the storyline's own page and from the list. */
+.story-enter { display: inline-flex; align-items: center; gap: 8px; margin-top: 12px; padding: 8px 16px; border-radius: 999px; font: 400 1rem var(--display); color: var(--accent-strong); background: var(--accent-soft); border: 1px solid var(--bubble-out-line); box-shadow: 0 0 30px -8px var(--accent-glow); }
+.story-enter:hover { text-decoration: none; border-color: var(--accent); box-shadow: 0 0 40px -6px var(--accent-glow); }
+
+@media (max-height: 800px) { .scard-cover.has-cover ~ .scard-body .scard-sum { display: none; } }
+@media (max-width: 760px) {
+  .story-hint, .story-scenes { display: none; }
+  .story-rail { width: 70%; bottom: 30px; }
+  .story-hud { padding: 14px 16px 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .story, .story-hint { animation: none; }
+  .sdetail { transition: opacity 200ms; transform: none; }
+}
+
+/* The app-wide horizon would sit under every scene; the story has its own Earth. */
+body.in-story::after { opacity: 0; transition: opacity 600ms; }
+
+/* Chapters: several events tied together by the records. A chapter's card is a little wider and carries its words. */
+.scard.is-chapter .scard-face { border-style: double; border-width: 3px; }
+.scard-words { display: flex; flex-wrap: wrap; gap: 4px 6px; margin: 8px 0 0; }
+.scard-words span { font-size: 0.7rem; letter-spacing: 0.02em; padding: 1px 8px; border-radius: 999px; color: var(--ink-2); background: var(--surface-2); border: 1px solid var(--line); }
+.scard-words.is-open { margin: 0 0 12px; }
+.scard-words.is-open span { font-size: 0.78rem; padding: 2px 10px; }
+.sdetail-chips .chip.is-strong { color: var(--accent-strong); border-color: var(--bubble-out-line); background: var(--accent-soft); }
+.sdetail-members { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 6px; }
+.sdetail-members button { width: 100%; display: grid; grid-template-columns: 96px 1fr auto; gap: 12px; align-items: baseline; text-align: left; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface-2); color: var(--ink); }
+.sdetail-members button:hover { border-color: var(--line-strong); }
+.sdetail-members time { font-size: 0.76rem; color: var(--ink-3); font-family: var(--mono); }
+.sdetail-members strong { font: 400 1rem/1.25 var(--display); }
+.sdetail-members span { display: inline-flex; align-items: center; gap: 6px; font-size: 0.74rem; color: var(--ink-3); white-space: nowrap; }
+.story-seg[hidden] { display: none; }

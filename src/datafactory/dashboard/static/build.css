@@ -1,0 +1,201 @@
+/* Starting a story and watching it being read. See build.js. Stands on the story view's stage (story.css). */
+
+.story.build { touch-action: auto; user-select: auto; --tint: #ffd89a; }
+.story.build::after { background: radial-gradient(ellipse at 50% 50%, rgba(0, 0, 4, 0.34) 0%, rgba(0, 0, 4, 0.1) 46%, rgba(0, 0, 0, 0.66) 100%), linear-gradient(rgba(0, 0, 0, 0.5), transparent 26%); }
+.build-hud { z-index: 6; }
+.build-trail { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 0; padding: 0; list-style: none; min-height: 30px; }
+.build-trail button {
+  min-height: 28px; padding: 2px 12px; border-radius: 999px; font: 400 0.9rem var(--display); color: var(--ink-2); white-space: nowrap;
+  background: rgba(8, 9, 14, 0.6); border: 1px solid var(--line); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  animation: trail-in 500ms var(--ease) both;
+}
+.build-trail button:hover { color: var(--ink); border-color: var(--line-strong); background: rgba(8, 9, 14, 0.6); }
+.build-trail button[aria-current="step"] { color: var(--accent-strong); border-color: var(--bubble-out-line); }
+@keyframes trail-in { from { opacity: 0; transform: translateY(-6px); } }
+
+/* ------------------------------------------------------------ the question -- */
+.build-flow {
+  position: absolute; inset: 0; z-index: 5; display: grid; place-items: safe center; overflow-y: auto; overscroll-behavior: contain;
+  padding: 118px 24px 34px; perspective: 1500px; perspective-origin: 50% 46%;
+}
+.build-panel {
+  width: min(900px, 100%); transform-style: preserve-3d;
+  transition: opacity 300ms ease, transform 460ms cubic-bezier(0.2, 0.8, 0.1, 1), filter 300ms ease;
+}
+.build-panel.is-leaving { opacity: 0; transform: translateZ(-420px) rotateY(-28deg) scale(0.9); filter: blur(7px); pointer-events: none; }
+.build-panel.is-arriving { opacity: 0; transform: translateZ(-520px) rotateY(26deg) scale(0.88); filter: blur(9px); transition: none; }
+.build-ask { margin: 0 0 8px; text-align: center; font: 400 clamp(1.8rem, 3.3vw, 2.9rem)/1.12 var(--display); letter-spacing: -0.012em; color: var(--ink); text-shadow: 0 2px 30px #000, 0 0 60px rgba(0, 0, 0, 0.7); text-wrap: balance; }
+.build-hint { margin: 0 auto 4px; max-width: 64ch; text-align: center; font: 400 1.04rem/1.5 var(--display); color: var(--ink-2); text-shadow: 0 1px 14px #000; }
+.build-trouble { margin: 14px auto 0; max-width: 60ch; padding: 8px 14px; border-radius: 10px; text-align: center; color: var(--danger); background: var(--danger-bg); border: 1px solid color-mix(in srgb, var(--danger) 30%, transparent); }
+.build-trouble[hidden] { display: none; }
+.build-trouble.is-note { color: var(--ink-2); background: color-mix(in srgb, var(--accent-soft) 70%, transparent); border-color: var(--bubble-out-line); }
+.build-actions { display: flex; align-items: center; gap: 10px; margin-top: 26px; }
+.build-gap { flex: 1; }
+.build-go, .build-skip, .build-back { border-radius: 999px; min-height: 40px; }
+.build-go {
+  padding: 8px 22px; font: 400 1.08rem var(--display); color: var(--accent-strong); background: var(--accent-soft); border: 1px solid var(--bubble-out-line);
+  box-shadow: 0 0 34px -8px var(--accent-glow);
+}
+.build-go:hover { background: var(--accent-soft); border-color: var(--accent); box-shadow: 0 0 44px -6px var(--accent-glow); }
+.build-skip, .build-back { padding: 6px 16px; color: var(--ink-2); background: rgba(8, 9, 14, 0.5); border: 1px solid var(--line); font-weight: 400; }
+a.build-skip { display: inline-flex; align-items: center; }
+.build-skip:hover, .build-back:hover { color: var(--ink); background: rgba(8, 9, 14, 0.5); border-color: var(--line-strong); text-decoration: none; }
+.build .build-input {
+  display: block; width: min(560px, 100%); margin: 22px auto 0; padding: 12px 18px; border-radius: 14px; font: 400 1.1rem var(--display); color: var(--ink);
+  background: rgba(8, 10, 18, 0.72); border: 1px solid var(--line-strong); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); outline: none;
+  box-shadow: 0 24px 60px -30px #000;
+}
+.build .build-input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft), 0 24px 60px -30px #000; }
+.build .build-input::placeholder { color: var(--ink-3); }
+.build .build-lines { resize: vertical; min-height: 130px; line-height: 1.5; }
+.build .build-title { text-align: center; font-size: 1.5rem; }
+
+/* A glass card that can be pressed: kinds, options, periods, people. */
+.kind-card, .want-card, .when-card, .who-tile, .who-solo {
+  position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; min-height: 0; white-space: normal; text-align: left; font-weight: 400;
+  border-radius: 16px; color: var(--ink); overflow: hidden;
+  background: linear-gradient(160deg, rgba(22, 24, 36, 0.74), rgba(6, 7, 12, 0.84)); border: 1px solid rgba(255, 255, 255, 0.11);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  box-shadow: 0 26px 60px -28px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  transition: transform 320ms cubic-bezier(0.2, 0.8, 0.1, 1), border-color 240ms, box-shadow 320ms, opacity 380ms, filter 380ms;
+  animation: card-in 760ms cubic-bezier(0.16, 0.8, 0.2, 1) backwards; animation-delay: calc(var(--n, 0) * 150ms + 380ms);
+}
+.kind-card::before, .want-card::before, .when-card::before {   /* the seam of light every card of this place has */
+  content: ""; position: absolute; left: 16px; right: 16px; top: 0; height: 1px;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--tint) 85%, transparent), transparent); opacity: 0.8;
+}
+.kind-card:hover, .want-card:hover, .when-card:hover, .who-tile:hover, .who-solo:hover {
+  background: linear-gradient(160deg, rgba(26, 28, 42, 0.8), rgba(8, 9, 16, 0.88)); border-color: color-mix(in srgb, var(--tint) 55%, transparent);
+  transform: translateY(-4px) scale(1.02); box-shadow: 0 34px 80px -30px color-mix(in srgb, var(--tint) 50%, transparent), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+.kind-card:active, .want-card:active, .when-card:active, .who-tile:active, .who-solo:active { transform: translateY(-1px) scale(1); }
+.kind-card:focus-visible, .want-card:focus-visible, .when-card:focus-visible, .who-tile:focus-visible, .who-solo:focus-visible { outline: 2px solid color-mix(in srgb, var(--tint) 80%, #fff); outline-offset: 3px; }
+@keyframes card-in { from { opacity: 0; filter: blur(10px); transform: translate3d(0, 26px, -520px) rotateY(34deg); } }
+
+/* ---------------------------------------------------------------- the kinds -- */
+.kind-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 30px; transform-style: preserve-3d; }
+.kind-card { flex: 0 1 calc((100% - 48px) / 4); padding: 18px 18px 16px; min-height: 150px; }
+.kind-glyph { fill: none; stroke: var(--tint); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(0 0 10px color-mix(in srgb, var(--tint) 70%, transparent)); margin-bottom: 8px; }
+.kind-card strong { font: 400 1.5rem/1.1 var(--display); letter-spacing: -0.01em; }
+.kind-card span { font-size: 0.9rem; line-height: 1.42; color: var(--ink-2); }
+.kind-card.is-on { border-color: color-mix(in srgb, var(--tint) 60%, transparent); }
+.kind-card.is-chosen, .kind-card.is-gone { animation: none; }
+.kind-card.is-chosen { transform: translateZ(60px) scale(1.06); border-color: var(--tint); box-shadow: 0 0 0 1px color-mix(in srgb, var(--tint) 40%, transparent), 0 40px 110px -30px var(--tint); }
+.kind-card.is-gone { opacity: 0; filter: blur(8px); transform: translateZ(-420px) scale(0.86); }
+
+/* ------------------------------------------------------------------ people -- */
+.who-picked { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 16px 0 0; padding: 0; list-style: none; min-height: 0; }
+.who-picked li { display: inline-flex; align-items: center; gap: 4px; padding: 3px 4px 3px 13px; border-radius: 999px; font: 400 1rem var(--display); color: var(--accent-strong); background: var(--accent-soft); border: 1px solid var(--bubble-out-line); }
+.who-picked button { min-height: 24px; width: 24px; padding: 0; justify-content: center; border-radius: 50%; border: 0; background: transparent; color: inherit; font-size: 1rem; }
+.build .who-picked + .build-input { margin-top: 14px; }
+.who-list { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 16px; min-height: 76px; }
+.who-list > p { grid-column: 1 / -1; align-self: center; }
+.who-tile { display: grid; grid-template-columns: 38px 1fr; grid-template-rows: auto auto; column-gap: 10px; row-gap: 0; align-items: center; padding: 10px 12px; animation-delay: 0ms; animation-duration: 420ms; --tint: var(--accent-strong); }
+.who-tile i { grid-row: 1 / 3; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; font: 400 0.92rem var(--display); font-style: normal; color: var(--ink); background: radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.04)); border: 1px solid var(--line-strong); }
+.who-tile strong { font: 400 1rem/1.2 var(--display); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.who-tile span { font-size: 0.74rem; color: var(--ink-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.who-tile[aria-pressed="true"] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--bubble-out-line), 0 20px 60px -26px var(--accent-glow); }
+.who-tile.is-you { cursor: default; border-style: dashed; background: transparent; --tint: var(--ink-3); }
+.who-tile.is-you:hover { transform: none; }
+.who-tile.is-you i { opacity: 0.75; }
+.who-tile.is-you strong { display: flex; align-items: center; gap: 8px; color: var(--ink-2); }
+.who-tile.is-you strong b { font-weight: inherit; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.who-tile.is-you strong em { flex: none; font: 600 0.62rem/1 var(--font); font-style: normal; letter-spacing: 0.1em; text-transform: uppercase; padding: 3px 7px; border-radius: 999px; color: var(--accent-strong); background: var(--accent-soft); border: 1px solid var(--bubble-out-line); }
+.who-tile[aria-pressed="true"] i { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-strong); }
+.who-solo { display: grid; grid-template-columns: 34px 1fr; column-gap: 12px; align-items: center; width: min(430px, 100%); margin: 16px auto 0; padding: 12px 16px; --tint: #8fc5ff; animation-delay: 300ms; }
+.who-solo .kind-glyph { grid-row: 1 / 3; margin: 0; }
+.who-solo strong { font: 400 1.14rem/1.2 var(--display); }
+.who-solo span { font-size: 0.84rem; color: var(--ink-2); }
+
+/* ----------------------------------------------------------------- options -- */
+.want-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin-top: 28px; }
+.want-grid.is-one { grid-template-columns: repeat(3, 1fr); }
+.want-card { padding: 16px 18px; min-height: 104px; }
+.want-card strong { font: 400 1.22rem/1.15 var(--display); }
+.want-card span { font-size: 0.86rem; line-height: 1.4; color: var(--ink-2); }
+.want-card[aria-pressed="true"] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--bubble-out-line), 0 24px 70px -28px var(--accent-glow); --tint: var(--accent-strong); }
+.want-card[aria-pressed="true"] strong { color: var(--accent-strong); }
+.want-grid:not(.is-one) .want-card[aria-pressed="false"] { opacity: 0.62; }
+
+/* ------------------------------------------------------------------ period -- */
+.when-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-top: 26px; }
+.when-card { padding: 15px 16px 18px; --tint: #b9f3d4; }
+.when-card.w1 { --tint: #ffd089; } .when-card.w2 { --tint: #ff9d7a; }
+.when-card strong { font: 400 1.18rem/1.15 var(--display); }
+.when-span { font-size: 0.76rem; color: var(--ink-3); }
+.when-days { margin-top: 8px; font-size: 0.86rem; color: var(--ink-2); }
+.when-takes { font: 400 1.26rem/1.1 var(--display); color: var(--tint); text-shadow: 0 0 18px color-mix(in srgb, var(--tint) 45%, transparent); }
+.when-bar { position: absolute; left: 0; bottom: 0; height: 3px; width: var(--w, 6%); background: linear-gradient(90deg, color-mix(in srgb, var(--tint) 30%, transparent), var(--tint)); box-shadow: 0 0 14px var(--tint); border-radius: 0 3px 3px 0; }
+.when-card[aria-pressed="true"] { border-color: var(--tint); box-shadow: 0 0 0 1px color-mix(in srgb, var(--tint) 35%, transparent), 0 26px 80px -28px var(--tint); transform: translateY(-3px); }
+.when-card:disabled { opacity: 0.4; }
+.when-own { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; margin-top: 16px; font-size: 0.88rem; color: var(--ink-2); text-shadow: 0 1px 10px #000; }
+.build .when-own .build-input { width: auto; margin: 0; padding: 6px 10px; font: inherit; border-radius: 10px; }
+.when-note { max-width: 70ch; margin: 18px auto 0; min-height: 104px; padding: 12px 18px 6px; text-align: center; border-radius: 14px; }
+.when-note:not(:empty) { background: rgba(4, 6, 12, 0.62); border: 1px solid var(--line); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+.when-note p { margin: 0 0 8px; font: 400 1.06rem/1.5 var(--display); color: var(--ink); }
+.when-note p.is-long strong { color: #ffd089; } .when-note p.is-heavy strong { color: #ff9d7a; }
+.when-note p.when-small { font: inherit; font-size: 0.84rem; line-height: 1.5; color: var(--ink-2); }
+
+/* ------------------------------------------------------------------ review -- */
+.review-card {
+  position: relative; width: min(560px, 100%); margin: 26px auto 14px; padding: 22px 26px 18px; border-radius: 18px;
+  background: linear-gradient(165deg, rgba(22, 24, 36, 0.86), rgba(6, 7, 12, 0.92)); border: 1px solid color-mix(in srgb, var(--tint) 45%, transparent);
+  box-shadow: 0 40px 120px -34px color-mix(in srgb, var(--tint) 50%, transparent), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+}
+.review-kind { display: flex; align-items: center; gap: 8px; font-size: 0.74rem; letter-spacing: 0.14em; text-transform: uppercase; color: color-mix(in srgb, var(--tint) 85%, var(--ink-2)); }
+.review-kind .kind-glyph { width: 20px; height: 20px; margin: 0; }
+.review-card h2 { margin: 8px 0 12px; font: 400 1.9rem/1.12 var(--display); letter-spacing: -0.012em; text-transform: none; color: var(--ink); }
+.review-card dl { margin: 0; display: grid; gap: 7px; }
+.review-card dl > div { display: grid; grid-template-columns: 96px 1fr; gap: 12px; align-items: baseline; }
+.review-card dt { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-3); }
+.review-card dd { margin: 0; font: 400 1.02rem/1.4 var(--display); color: var(--ink); }
+.step-review .build-actions { position: relative; justify-content: center; margin-top: 20px; }
+.step-review .build-back { position: absolute; left: 0; }
+.step-review .build-gap { display: none; }
+.step-review .build-go { padding: 11px 30px; font-size: 1.22rem; }
+
+/* ----------------------------------------------------------------- reading -- */
+.story.is-reading { user-select: none; }
+.read-lights { z-index: 2; }
+.read-words { position: absolute; left: 0; right: 0; top: 23%; z-index: 4; padding: 0 24px; text-align: center; pointer-events: none; }
+.read-words > * { pointer-events: auto; }
+.read-status { margin: 0; font: 400 clamp(1.6rem, 3vw, 2.6rem)/1.15 var(--display); letter-spacing: -0.012em; color: var(--ink); text-shadow: 0 2px 30px #000, 0 0 60px rgba(0, 0, 0, 0.8); text-wrap: balance; }
+.read-sub { margin: 10px auto 0; max-width: 70ch; font: 400 1.08rem/1.5 var(--display); color: var(--ink-2); text-shadow: 0 1px 14px #000; min-height: 1.5em; }
+.read-sub i { font-style: normal; color: var(--ink-3); }
+.read-note { display: block; margin-top: 8px; color: var(--warm); }
+.read-actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; margin-top: 20px; }
+.read-actions .story-enter { margin-top: 0; font-size: 1.14rem; padding: 10px 22px; }
+.read-ends { position: absolute; left: 9%; right: 9%; top: calc(60% + 40px); z-index: 3; display: flex; justify-content: space-between; font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3); text-shadow: 0 1px 10px #000; pointer-events: none; }
+.story.is-reading[data-state="working"] .read-status { animation: read-breathe 3.6s ease-in-out infinite; }
+@keyframes read-breathe { 50% { opacity: 0.72; } }
+
+/* The way in, on the Storylines page. */
+.story-new { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin: 0 0 20px; }
+.story-new .story-enter { margin-top: 0; }
+.case-reading { display: inline-flex; align-items: center; gap: 8px; color: var(--accent-strong); }
+.case-reading::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--accent-strong); box-shadow: 0 0 12px var(--accent-glow); animation: read-breathe 1.6s ease-in-out infinite; }
+
+@media (max-width: 860px) {
+  .want-grid.is-one { grid-template-columns: repeat(2, 1fr); }
+  .kind-card { flex-basis: calc((100% - 16px) / 2); }
+  .who-list { grid-template-columns: repeat(2, 1fr); }
+  .build-flow { padding: 128px 16px 24px; place-items: start center; }
+  .kind-card { min-height: 0; padding: 14px; }
+}
+@media (max-height: 760px) {
+  .build-flow { place-items: start center; padding-top: 104px; padding-bottom: 20px; }
+  .when-grid { margin-top: 16px; }
+  .when-note { min-height: 0; margin-top: 12px; }
+  .build-actions { margin-top: 16px; }
+  .build-ask { font-size: clamp(1.6rem, 2.8vw, 2.3rem); }
+  .kind-card { min-height: 118px; padding: 13px 15px 12px; flex-basis: calc((100% - 36px) / 4); }
+  .kind-grid { margin-top: 18px; gap: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .build-panel, .kind-card, .want-card, .when-card, .who-tile, .who-solo, .build-trail button { transition: none; animation: none; }
+  .story.is-reading[data-state="working"] .read-status { animation: none; }
+}
+
+/* Everyone, offered above the search in a Moments story. */
+.who-solo + .who-picked { margin-top: 12px; }

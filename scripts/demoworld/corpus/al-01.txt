@@ -1,0 +1,29 @@
+## S00372
+< alternator
+< dead
+< 385 with the part
+< labor included
+< ready tomorrow
+> ok go ahead
+## S00381
+< car's ready. 385
+< we close at 6
+## S00786
+< oil change done. 68
+< rear pads at 30 percent. couple months
+< coolant is brown. flush sometime this winter
+## S01208
+> hi al, new number. same morgan
+> this is my personal one now
+> old number is for work only
+< ok
+## S01739
+< oil change done. 72
+< front tires wearing on the inside edges. needs alignment
+< rear pads at 15 percent now. do them by summer
+< cabin filter is filthy. 25 if you want it
+## S02581
+< oil change done. 75
+< battery tested weak. 4 years old. replace before it snows
+< right wiper is torn. 14
+< timing belt around 90k. youre at 84

@@ -1,0 +1,66 @@
+## S00038
+< Storms tonight. Stay off the pass.
+## S00443
+< Heat wave Thursday.
+< Check your coolant before the drive.
+> morning dad. al looked at it last month
+< Al is good.
+< Tires?
+> good
+> i rotated them in june
+< Ok.
+< Call your mother.
+> will do tonight
+## S00603
+< Printer says offline. Why.
+## S00619
+< Wifi is out again.
+< Light on the box is red.
+## S00719
+< Call your mother.
+## S00783
+< How do I make the words bigger on this thing.
+## S00968
+< Your mother wants to know what time Wednesday.
+> probably around noon. jules is off school from tuesday
+< Ok.
+< She says bring the dog.
+> he'll come
+> he'll eat the pie if you leave it out
+< He will not get the pie.
+## S01159
+< Cold up here.
+> snowing here too
+## S01198
+> hey dad. it's morgan. new phone, new number
+> save this one for family and friends. old number is work only now
++4h
+< Ok. Saved.
+< Your mother already texted you.
+> i saw. i'm calling her tonight
+## S01348
+< Your mother wants the soup recipe. The one with the beans.
+## S01419
+< Moving soon.
+< Need a hand.
+## S01529
+< Happy birthday. Call your mother.
+## S01715
+< My phone says storage full.
+> morning. go to settings, then general, then storage
+< Settings is the gear.
+> yes the gear
+< Now what.
+> it'll list apps by size. what's at the top
++10m
+< Photos. 11 gig.
+> are they all from mom?
+< Most are of the dog.
+> not my dog?
+< Your mother's dog. The neighbor's.
+> ok. don't delete those. we'll move them to the cloud thing next time i'm up
+< Ok.
+## S02321
+< Fine. Stop asking.
+## S02452
+< Found your old toolbox. Your name is on it in marker.

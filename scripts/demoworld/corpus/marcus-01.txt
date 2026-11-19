@@ -1,0 +1,463 @@
+## S00037
+< Label printer
+< Never mind
+> ok. did it start working?
+< Yes. Maintenance guy kicked it
+
+## S00159
+> marcus, doing the office walk-through tomorrow, wed 2:01pm. on site
+< OK
+
+## S00167
+> walk-through done. sent you the shopping list by email
+< Got it
+> main thing is the switch in the back room, it's the old one
+< Call me
+
+## S00184
+> invoice for the walk-through: $95. emailing it
+< Got it. Thx
+
+## S00239
+< Shared drive
+< Deleted folder
+< Tenants 2024
+> that's the whole folder?
+< Yes. By accident
+> ok. i'm camping till sunday night, signal is bad. i can look at it monday morning
+< Fine
+> i'll restore it from the backup. should be there by noon
+
+## S00246
+> folder is back. restored from last night's backup
+< Tenants 2024?
+> yes, all of it
+< Great
+
+## S00263
+> marcus, doing the calendar thing tomorrow, sat 7:31pm. from home
+< OK
+
+## S00266
+> calendar's fixed. re-added the account on the phone, it syncs
+< Checking
+< Yes
+> good
+
+## S00269
+> invoice for the deleted folder: $70
+< Got it
+> thanks
+
+## S00284
+< Old switch
+< Back room
+< Half the ports dead
+< Replace it
+< New one arrives Friday
+< Mon or Tue
+> yeah. monday works. i'll text the time
+
+## S00293
+> invoice for the calendar sync job: $50
+< Got it
+> thanks
+< Pay Monday
+
+## S00297
+< Check mailed
+< For 70
+
+## S00306
+> marcus, doing the new switch tomorrow, mon 12:45pm. on site
+< OK
+< Network down long?
+> 20 min or so while i swap it. tell the office
+
+## S00308
+> leaving now, there by 12:45
+< OK
+
+## S00309
+> new switch is in. tested every port
+< Internet works
+< Printer too
+> good. the old one's by the door, bin it whenever
+
+## S00312
+> invoice for the switch in the back room: $185
+< Got it
+> thanks
+
+## S00335
+< 50 paid
+
+## S00336
+< 185 paid
+< Check mailed Friday
+
+## S00449
+> sorry missed your call, what's up
+< Call me
+> calling now
+< Nvm
+> ok
+
+## S00502
+< Card reader
+< New
+< For rent payments at the office
+< Need it set up
+< Soon
+> ok. i'll check my week and text you a time
+
+## S00531
+> marcus, doing the card reader tomorrow, wed 1:59pm. on site
+< OK
+< Parking in back
+
+## S00535
+> running 10 min late, sorry
+< OK
+
+## S00536
+> card reader done. paired and a test sale made and refunded
+< I saw
+> works with the office wifi, no cable
+< Good
+< Thx
+
+## S00548
+> invoice for the card reader: $240
+< Got it. Thx
+
+## S00617
+> marcus, doing the guest wifi tomorrow, mon 8:04pm. from home, after hours
+< Staff wifi down?
+> no, staff stays up. only the guest one changes
+
+## S00621
+> printer done. restarted the print service remotely and pinned its address
+< OK
+< Printing
+< Works
+> good
+
+## S00625
+> guest wifi is done
+> new guest network is up, the old one is off
+> sign with the new code is printed. it's in the printer tray
+< OK
+< Will tape up
+
+## S00629
+> invoice for the printer showing offline again: $50
+< Got it
+> thanks
+
+## S00645
+< 240 sent
+< Bank
+> got it, thanks
+
+## S00649
+> invoice for the guest wifi: $199
+< Bigger than last
+> last one was the printer restart. this is the new network and the sign
+< OK
+
+## S00694
+< 50 paid
+
+## S00750
+> sorry missed your call. what's up
+< Cameras down again
+> the office cameras?
+< Yes
+> they came back on?
+< Yes now. Nvm
+> ok
+
+## S00893
+> marcus, doing the laptop tomorrow, wed 9:06am at my place. drop it off any time before that
+< OK
+< Porch?
+> porch is fine or knock
+
+## S00898
+< Dropping off
+< On porch
+< Charger inside
+< Bag is blue
+> got it. thanks
+
+## S00899
+> looked at the laptop
+> charging board was dead. replaced it
+> it works
+> you can pick it up
+< Today?
+> yes. any time, i'm home
+
+## S00909
+< Picked up
+< Thx
+
+## S00939
+> invoice for the laptop that wouldn't turn on: $254
+< Got it
+> thanks
+
+## S01048
+< Website
+< Down
+< Red warning
+< Call me
+> i can't call right now, text me. what does the warning say
+< Not secure
+> ok. i'll look at it tomorrow, from home
+
+## S01054
+> website is back. renewed the certificate
+> and fixed the auto-renewal so it doesn't expire again
+< Checking
+< Loads
+< Thx
+
+## S01058
+> invoice for the website certificate: $224
+< Got it
+> thanks
+
+## S01090
+> merry christmas marcus. thanks for the work this year
+> back on the 27th
+
+## S01099
+< 224 paid
+< Bank transfer
+> thanks
+
+## S01519
+> sorry i missed your call, what's up
+< Call me
+> in a call til 2, then i'll call
+< U coming today?
+> not today, nothing booked. is something wrong
+< Nvm
+
+## S01537
+< Lobby TV off. Again
+
+## S01567
+> sorry missed your call. sunday, what's up
+< Call me
+> is it urgent? i'm out till the evening
+< No
+> ok. monday then
+< OK
+
+## S01720
+< Thx for the printer
+
+## S01777
+< Backups
+< Failing
+< A week
+< Red light on drive
+< Call me
+> text is better. is the drive making noise
+< Yes
+
+## S01793
+> as we said on the phone: i'll come on site next friday morning and run a network cable to the new desk. i'm away for a wedding till monday
+< OK
+
+## S01810
+> backup drive replaced. reran the full backup
+> it took 4 hours, completed ok
+< Good
+< No red light
+> good. i'll check it remotely thurs
+
+## S01826
+> on my way, 20 min
+< OK
+
+## S01828
+> cable's in. run along the wall and terminated at the new desk
+> tested the port, light is green
+< OK
+
+## S01834
+> invoice for the backup job: $285
+< Got it
+> thanks
+
+## S01836
+> invoice for the cable to the new desk: $430
+< Another one?
+> different job. the backup one was separate
+
+## S01842
+< Backup
+< Failed again
+< Last night
+> sunday morning, ok. open the backup app and tell me what the error says
+< Disk not found
+> unplug the drive, plug it back in a different usb port, then press "retry"
+< Done
+< Running
+
+## S01856
+< New desk
+< No internet
+> is the cable pushed in all the way at the pc? it should click
+< Loose
+< Pushed in. Works
+
+## S01919
+< 285 paid
+< Check
+
+## S01935
+< Need monitors
+< Which one
+< Cheap
+
+## S01976
+< Website
+< Hours wrong
+< New person. Staff page
+> got it. send the new hours and her name and a photo. i'll find a time
+
+## S02010
+< Suspicious email
+< Dale clicked it
+< Yesterday
+< Typed his password
+< Pc seems fine
+> ok. don't let him use it. i'll look at it, give me a few days
+
+## S02016
+> marcus, doing the website hours and staff page tomorrow, sat 8:41am. from home
+< OK
+< Photo in email
+
+## S02018
+> hours and staff page are updated
+> new hours are live and she's on the staff page
+< Yes
+< Good
+
+## S02021
+> marcus, doing dale's pc tomorrow, sun 7:37pm. from home. keep it off till then
+< OK
+< It's off
+
+## S02028
+> checked dale's pc. nothing was taken
+> reset his password, he'll need the new one tomorrow
+< Good
+< Thx
+
+## S02031
+> invoice for the suspicious email check: $95
+< Got it
+> thanks
+
+## S02041
+> invoice for the website hours and staff page: $224
+< Got it
+> thanks
+
+## S02043
+< UPS
+< Or surge strip
+< For server
+
+## S02085
+< Got a text
+< From a number
+< Says "your tenant moved out. confirm"
+< No tenant moved
+< Scam?
+> yes. don't reply, don't click anything
+< OK
+
+## S02199
+< Quarterly check
+< Do it
+< Updates and backup
+> yes. when works for you
+< Soon
+> next week?
+< Call me
+> text me a day
+< Soon
+
+## S02386
+< Phones
+< Extension 3 rings wrong
+< Greeting is old
+< Fix
+> ok. i'm away till monday night. tuesday work?
+< OK
+
+## S02400
+> phones done. extensions re-mapped and the greeting recorded
+> call extension 3 to test
+< Rings right
+< Greeting good
+< Thx
+
+## S02413
+< Extension 3 again
+< Rings in the back
+< Sam answers
+> restart the phone box: unplug it for 10 seconds, plug it back in
+< Done
+< Rings fine
+> wait 5 min, then call 3
+< OK
+< Fine
+> good
+
+## S02416
+> invoice for the phone fix: $405
+< Got it
+> thanks
+< Pay soon
+> ok
+
+## S02480
+< Phones paid
+
+## S02497
+> as we said on the phone: i'll fix the website on sunday, from home. take the site down for now
+< OK
+< Sunday
+
+## S02503
+> website's fixed. removed the injected files, changed every password. site is back
+> i'll text you the new logins
+< OK
+
+## S02528
+> invoice for the website job: $329
+< Got it
+> thanks
+
+## S02544
+< Website
+< Weird page
+< Again
+> take a screenshot and send it
+< Sent
+> ok, clear your browser cache and reload
+< Done
+< Fine now
+
+## S02596
+< 329 paid
+< Bank

@@ -1,0 +1,575 @@
+## S00031
+< Good morning Morgan!! 😅 Quick one, the website is showing some scary red warning about a certificate?? Patients are calling asking if we got hacked haha
+> morning. can you send a screenshot of the warning
+< [img] sorry its a bit blurry, I took it with my phone 😬
+> that's the cert expired. i can fix it, when are you open till today
+< Whenever works!! Dr Nair is in all day, do you think it can be today? 🙏
+> will see what i can do, let me know if anyone can't get in
+
+## S00090
+> sorry i missed your call. what's up
+< Oh hey!! No worries 😊 Just wanted to see when you could stop by about the cable for the new desk
+> ok. let me look at tmrw
+< Perfect!! Thanks Morgan 🙌
+
+## S00092
+> hey tomás. confirming tmrw 1:57pm on site for the cable
+< Perfect!! 👍 I'll make sure the desk is cleared and Dr Nair knows you're coming
+> great. i'll bring the crimper and a few meters of cable
+
+## S00094
+< Morning Morgan haha, tiny annoying thing, the label printer jams every time we print more than 3 at once 🙄
+> that's the rollers. try wiping them with a damp cloth
+< Ohh ok I'll try that!!
+> don't use anything with alcohol
+< Got it 😅👍
+
+## S00098
+> all done at the front. cable run to the new desk and terminated
+> tested the port, link is good and speeds are fine
+< Amazing!!! Thank you so much 🙌🙌 Mateo's team won 3-1 last night so I'm in a great mood haha
+> nice. congrats to them
+
+## S00141
+< Morgan 😭 the new desk port is dead again!! Maybe it's the cable you put in?? 🤔
+> probably not the cable. is the patch cable at the desk fully clicked in
+< hang on...
+< Ok so it was unplugged on the wall end haha!! 🤦 the cleaning lady must have kicked it
+< Works now!! Sorry!! 🙈🙈
+
+## S00236
+< Morgan
+< the security cameras
+< stopped recording
+< the red light is blinking
+< dr nair is nervous 😬
+> blinking red on the recorder box?
+< yes!!
+
+## S00255
+> morning tomás. on my way
+> few mins late, traffic at the bridge
+
+## S00256
+> quick q, the recorder is asking for admin password
+< Oh hmm I think it's on a sticky note by the router??
+> found it, thanks
+> also the drive is dead. ok to order a replacement, around 90
+< yes go ahead!!
+
+## S00257
+> done. replaced the recorder drive and cameras are recording again
+> checked all four feeds
+< You're the best!! 🙌
+
+## S00276
+< Hi Morgan! So Robin..no wait that's Whitlock lol. One of our hygienists clicked a link in a weird email, "package waiting" or something 😬 Should we be worried??
+> don't click anything else. which computer is it
+< the one in room 2
+< she says she didn't type her password into anything
+< but I'm not sure 😅
+> ok. leave it on, i'll look at it remotely
+
+## S00311
+> finished with the room 2 machine
+> reset her password, checked it and nothing was taken
+< Thank you thank you!!! 😭🙏
+> if she gets another weird email, forward it to me
+
+## S00444
+< Morgan sorry to bug you haha!! Quick Q
+< our wifi names, there are two of them? the same name but one has 5 after it?
+< do patients need to use one over the other
+< or does it matter
+> no, either works
+> the 5 one is faster but shorter range
+< aha!!!
+< thats what I thought haha I was going to rename one
+< is that a bad idea
+> don't, you'll break the printers
+< lolll ok!!! 😅
+< thanks!!
+
+## S00533
+< Mornin Morgan, the front deks laptop wont turn on 😭
+< nothing happens when i press the button
+< green light on the charger though
+> try holding the power button for 30 sec
+< doing that now
+
+## S00554
+< Hi Morgan! So I tried everything you said, held the button, different outlet haha 😅
+< Then I flipped it over and the bottom of the laptop is all puffed up?? like the case is bulging 😳
+< Is that bad
+> yes. don't plug it in again, that's a swollen battery
+> bring it to me and i'll swap it, at my place
+< Oh no!! ok it's unplugged and sitting on the tile counter. We have a big schedule tomorrow but I can drop it off in the morning or later in the day
+> let me check my day
+
+## S00556
+> tomás, i can do it tmrw at 1:06pm at my place
+> drop it on the porch if i'm out
+< Perfect!! I'll bring it over around lunchtime
+< Thank you so much 🙏
+
+## S00562
+< omw to your place now
+< left it on the porch by the plant 🌱
+< please keep the dog away from it haha, swollen battery and all 😬
+
+## S00564
+> laptop done
+> replaced the batery, the old one was swolen bad
+> boots fine and holds a charge, charger is in the bag
+> you can pick it up
+< wowwww fast!!!
+< I'll grab it after work ❤️
+
+## S00566
+> also, the second desk laptop dr nair mentioned, the one that won't power on
+> i can look at it tmrw at 9:20am, at my place again
+< Oh yes the one in the back!! Thanks for remembering 🙌
+
+## S00567
+< Picked up the laptop from your porch!! Thank you thank you 🙏
+
+## S00569
+< Back again lol 😅 dropped the second one on your porch
+< It has a sticker on it with a smiley face so we can tell which is which 😊
+< Thanks Morgan!!
+
+## S00570
+> second laptop done
+> this one was the charging board, replaced it
+> tested, it's good. pick up whenever
+< Perfect!!! 🙌
+
+## S00572
+< grabbed it!! thx!! 🙏
+
+## S00631
+< Hi Morgan! Dr Nair wants a "contact us" form on the website 📝 for appointment requests, is that something you do?
+> yes. what do you want it to ask for
+< name, phone, preferred day maybe
+< and a message box
+> ok. i'll send you a test when it's in
+
+## S00634
+> contact form is on the site now, tested it
+> messages come to the front desk email
+< Nice!!! I got the test one 🎉
+
+## S00668
+< Morgan!!
+< question
+< our patient check in tablet
+< it keeps logging out
+< after 10 mins
+< is that normal
+< haha
+< it is annoying the patients
+< some of them think its broken
+> that's a timeout setting
+< can you change it?
+< or is it the app
+< sorry I know this is a lot of questions 😅
+< the lady with the cane was SO confused
+< she tapped it 6 times
+> it's the app
+> it's set to 10 by default
+> i can make it 30
+< yes please!!
+< and also tell her it's fine
+< jk
+< thanks!! 😂
+
+## S00679
+< Morning Morgan! Tiny annoyance, the front desk phone is crackly again when someone calls from a cell
+> is it only cell calls
+< yeah I think so
+> probably the carrier. note which numbers
+
+## S00811
+< Morgan did the shop close early today
+< oh wrong person haha sorry
+
+## S00864
+< Hi Morgan!! bad news, the sterilization room laptop took a tumble off the cart 😭
+< screen is cracked all across, still turns on tho
+< there are lines in the picture lol
+< we can use the spare one till you can look, no rush
+> ok. can you bring it by sometime, i'll check the model and the screen
+
+## S00879
+< hi
+< sorry for the weekend text
+< our phones
+< the extension for the back office goes to the wrong desk
+< and the voicemail greeting still says the old office hours 😬
+< can you fix that
+< monday maybe?
+
+## S00892
+> hey tomás, confirming tmrw 1:51pm on site for the phone system
+< great thanks Morgan!! 🙌
+
+## S00902
+> phone admin page wants a pin
+> do you have it
+< ohh yes it's 0000 haha, I know, I know 😅
+< Dr Nair says change it but not today
+
+## S00903
+> done with the phone system
+> extensions re-mapped, back office rings the right desk now
+> recorded the new greeting with the correct hours
+< You are a lifesaver!!! 🙏
+
+## S00912
+< morning!! dropped the sterilization laptop on ur porch
+< in the tote w the soccer ball ⚽ crack side up lol
+< thx Morgan
+
+## S00913
+> got the laptop
+> replaced the screen, new panel
+> tested it, no dead pixels, no lines
+> boots fine
+> you can pick it up whenever
+< Wow already?? 😮 you're fast!!
+
+## S00914
+< Hey so, unrelated, we're thinking about buying a few more laptops
+< what do you recommend
+< dr nair wants to spend less 😅
+< something that wont die every 3 months haha
+< our front desk ones were like 400 each
+< and they've been through a lot 🙄
+> for office stuff, mid-range business models
+> not the cheapest ones, they cut corners on the boards
+> i'll send you two or three to look at
+< Perfect!! Thanks 🙌
+< and I'll tell Dr Nair you said no cheap ones 😂
+
+## S00916
+< grabbed it!!
+< thx again 🙏
+
+## S01009
+< The coffee machine in the break room is down, not your department haha but if you know anyone 😅
+
+## S01041
+< Merry early holidays Morgan!!! 🎄🎅 Thank you for everything this year 🙏🙏
+
+## S01145
+< Happy new year Morgan!! 🎉
+> happy new year tomás
+< how were the holidays
+> good, visited family. you
+< Great!! We stayed home, the kids got a bike each and Mateo has already crashed his twice 😂
+> ouch
+< He's fine haha
+< Lucia got a tiny soccer goal for the yard and now nobody can leave without being a goalie
+> sounds fun
+< it is!!
+< ok I should let you go
+< just wanted to say thanks again for the phone fix before the holidays
+> any time
+< 🙏
+
+## S01249
+< Hi Morgan, dr nair wants me and Keiko to be able to work from home some days
+< we need to get into the front desk pc from our houses
+< is that a thing u can set up
+< thx!!
+> yes. i can do it remotely, probably today
+
+## S01252
+> done
+> remote access is set up
+> tested from both your house and keiko's
+< 🎉 thanks!
+
+## S01268
+< morgan sorry!! the work from home thing stopped working
+< says "cannot connect to computer" 🙈
+< it worked yesterday
+< what do i do
+> i'm away until monday, skiing. check the front desk pc is still on at the office, it might be asleep
+< ohhhh the cleaner switched it off lol 😅 turned it back on, connected!!
+< enjoy the skiing!!! ⛷️
+
+## S01288
+< hi morgan sorry for the evening text
+< the website still has our old hours on it
+< we close at 4 on fridays now
+< and the staff page still shows maribel and she left in december lol
+< can u update both
+> yes. send me the new hours and who to add and i'll do it this week
+
+## S01296
+< Morgan!!!! 😱
+< the website looks weird, it shows a page in another language with a casino
+< 🎰
+< is that normal??? 😭
+< Dr Nair is not happy
+< can you check?
+> yeah that looks hacked. i can look tonight or tmrw
+
+## S01312
+> tomorrow 10:44am for the hours and staff page, remotely
+> the casino page after that, probably next week
+< 🙌🙌🙌
+< thank you!! ⭐ talk tomorrow 😂
+
+## S01315
+> finished the website update
+> hours are right and maribel is off the staff page
+> let me know if anything looks off
+< looks perfect!! 🎉 thank you
+
+## S01334
+> thursday 7:38pm for the site, remotely
+> do you need me earlier
+> tmrw is fine
+< no that's perfect!!
+< thanks!! 🙌
+
+## S01339
+> site is back
+> removed the injected files and changed every password
+< You're amazing!!
+< Thank you so much!!!
+< 🎉
+
+## S01514
+< Hi Morgan! The backup program has been sending us failure emails all week 😬
+< "backup failed" every night since last monday
+< Dr Nair just noticed lol
+< is that bad?? the drive in the closet has a yellow light now
+< can you come look
+< sorry!!
+
+## S01515
+> can do tmrw morning
+> 10:21am, on site
+< Perfect!!
+< please bring coffee lol
+< I'm kidding!!
+< it's been that kind of day
+< see you tmrw 🙏
+
+## S01518
+> both new laptops are ready
+> accounts and email working, set up for the new hires
+> left the passwords on a sticky note at the desk, change them
+< Thanks Morgan!! 🙌
+
+## S01535
+> on site tmrw 8:10 for the backup drive
+< ok!! see u then 👍
+
+## S01543
+> done. the backup drive was failing so i replaced it
+> ran a full backup, it finished clean
+> you'll get a green email tonight
+< Amazing, thank you!! 🎉
+
+## S01636
+< Hi Morgan! Just wanted to say thank you for always being so quick with us 🙏
+< We tell everyone about you haha
+> thanks tomás. appreciate it
+< Mateo wants to know what you do for fun
+< I said computers lol
+> and a dog
+< He says the dog is cooler 😂
+
+## S01671
+< Morgan sorry for the Sunday text!!
+< Dr Nair changed her password and now she is locked out of email 🙈
+< it keeps asking for a code
+< we do not have the code!!
+
+## S01673
+> done. reset the password and set the authenticator up again
+> new codes go to her phone now
+< phew!! thank you 🙏
+
+## S01823
+< Morgan, a patient got this text message today, "your account has been suspended, call 303-555-0148"? is that us?? 😬
+
+## S01980
+< Hi Morgan!! sorry for the saturday text 🙈
+< dr nair finally approved a new front desk compter
+< the old one takes 5 minutes to start lol
+< can you set it up and move evrything over
+< the files and the pritner
+< its in a box in the closet
+< we kinda need it this week
+> i can do tuesday morning
+
+## S01993
+> tmrw 8:39am on site for the new front desk pc
+< 🙌🙌
+< ill clear the desk 🧹
+< ☕🙏
+
+## S01995
+> running about 5 late, sorry
+< no worries!!
+
+## S01996
+> new pc is in and on the network
+> files copied over, printer moved to it
+< perfect!! thx morgan 🙌
+
+## S02188
+< Hi Morgan!
+< unrelated to the printer
+< we're thinking of getting a new card reader
+< the old one is so slow haha
+< what do we buy
+< something that works with our software
+< ill send the model
+> send the model and i'll check
+
+## S02208
+< Morgan hi
+< soz saturday
+< the new card reader
+< arrived
+< can u set it up
+< we have patients paying wed
+< plz!!
+> probably wednesday morning
+
+## S02232
+> heading over
+> there in 15
+
+## S02234
+> reader needs the wifi password for the clinic network
+< Oh ok! I think it's on the board in the back??
+> found it
+> also it wants the merchant login
+< Dr Nair has it hold on
+< she's coming
+> thanks
+
+## S02235
+> card reader is paired
+> made a test sale and refunded it
+< Perfect!! Thank you 🙌
+
+## S02324
+< Morgan!!
+< sorry
+< it's a monday
+< ok so
+< thanks again for the card reader
+< it works so well
+< patients love it
+< they tap and go
+< dr nair says its the best thing we bought this year
+< lol
+< and the kids say hi
+< Lucia says you should come to a game
+< sat at 10
+< no pressure
+< lol
+< I told her you work too much
+< but she insisted
+< ok bye!!
+< 😊
+
+## S02328
+< Morgan hi
+< we got an email from the domain company
+< says our domain expires soon
+< the one for the website and email
+< I dont know how to renew it
+< dr nair says dont let it go
+> ok, that matters. i can look this week
+
+## S02362
+> tomorrow 3:49pm
+> i'll renew the domain remotely
+< ok
+< thx!!
+
+## S02366
+> done
+> domain's renewed, three years
+> set to renew itself too
+< great, thanks!!
+
+## S02439
+< Hi Morgan
+< the guest wifi password needs changing
+< everybody and their cousin has it now lol
+> will look at it
+> not sure when yet
+
+## S02463
+< Hi Morgan!
+< we bought a label printer
+< for the lab labels and the patient files
+< it came today
+< can u install it
+< not sure what day works for u
+< maybe thursday??
+< thx!! 🙏
+
+## S02466
+> thursday 1:44pm, on site
+> i'll install it and print some test labels
+< Perfect!!! 🙌
+< I'll leave the box at the front desk
+
+## S02470
+> the printer box has no usb cable. ok to buy one at circuit barn, about $9
+< yes go ahead!!
+> thanks. should it hook up to the front desk pc
+< yes front desk please
+
+## S02472
+> done
+> label printer's installed
+> test labels printed fine
+
+## S02493
+> sorry i missed your call
+> what was it about
+< oh nothing urgent!!
+
+## S02522
+< Hi Morgan!
+< the old network switch in the back room is acting up
+< it's really hot and some ports dropped out yesterday
+< dr nair wants it replaced before it dies on us
+< when can you come
+> i can do monday
+
+## S02545
+> back room done
+> new switch in, tested every port
+> old one's in a box by the door
+< thx!!
+
+## S02575
+< Morning Morgan 😅
+< the main inbox is flooded with spam
+< like 200 since friday
+< can you look
+> yeah
+
+## S02586
+> fri 8:52am, remote
+> for the spam filter
+< ok thanks!!
+< ill leave the pc on 👍
+
+## S02587
+> spam filter's tightened and i blocked the worst senders
+> should calm down by tonight, tell me if real mail goes missing
+< Thank you!!

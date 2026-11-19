@@ -1,0 +1,48 @@
+# --- Personal data never belongs in this repo. -------------------------------
+# The vault and warehouse live in $FACTORY_HOME (outside the repo) by default.
+# These patterns are a second line of defence in case something is dropped here.
+data/
+vault/
+exports/
+backups/
+*.duckdb
+*.duckdb.wal
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlitedb
+*.xml
+*.vcf
+*.ndjson
+*.jsonl
+*.parquet
+*.csv
+*.plist
+*.mbdb
+
+# --- Python -----------------------------------------------------------------
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# --- Editors / OS -----------------------------------------------------------
+.DS_Store
+.idea/
+.vscode/
+
+# Model exam reports (invented data; regenerate with `factory ai exam --report`)
+reports/
+
+# Writing briefs for the demo world's corpus: rebuilt from the plan by `scripts/demo_world.py --plan`
+scripts/demoworld/briefs/
+
+# The demo factory built by scripts/demo.sh, if you point it inside the repo's parent
+demo-data/
+.env

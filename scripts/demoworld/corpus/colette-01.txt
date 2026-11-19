@@ -1,0 +1,630 @@
+## S00005
+< Morgan sorry to bother you on a saturday
+< i got a text from a number i dont know
+< it says my juniper and rye account has been SUSPENDED and i have to click a link to fix it
+< is that real
+< its got a little lock emoji
+> not real. don't tap the link
+< ok good i didnt
+< i almost did im in the middle of 40 croissants
+> delete it and block the number. if something from your processor looks odd call them on the number on your statement
+< will do
+< thankyou. blocking now
+
+## S00052
+< Morgan the secuirty cameras stopped recording
+< the little red light is on but when i go back to look theres nothing since april
+< we have a delivery guy who keeps taking extra crates and i wanted proof
+> ok. can i come by this week to look at the recorder
+> thursday or friday probably
+
+## S00073
+> done
+> swapped the drive in the recorder, old one was dying
+> cameras are recording again
+> checked playback, you have today so far
+< oh thank god. THANK YOU
+
+## S00086
+> invoice for the camera work: $500. emailing it too
+> [pdf] invoice-security-cameras.pdf
+< got it thanks Morgan, ill get it paid this week
+
+## S00147
+< check went in the mail yesterday for the 500
+< sorry its late ive been a mess
+
+## S00262
+< hi!!
+< quick thanks
+< i finally got to go through the camera footage
+< Morgan it was a raccoon
+< not the delivery guy
+< a RACCOON
+< he opens the crate lid and pulls out a whole baguette
+< and walks off like he pays rent
+< i have it on video 11 times
+< my husband wants to put it on the wall
+< anyway sorry i accused the delivery guy
+< i gave him a free scone
+< he said it was fine but he looked at me weird
+< so thanks for the cameras
+< i would never have known
+< name of the raccoon is Gerard now
+< ok back to the ovens
+> that's great. glad it was a raccoon
+> latch on the crate might help
+< we bought a bungee
+< hes smart though
+< ill report back
+
+## S00277
+< Morgan we are getting a new card reader
+< the old one keeps saying declined for good cards
+< and the girl at the counter is crying
+< can you set it up when it arrives
+< the company says it ships tuesday*
+< next tuesday
+> sure. let me know when it arrives and we'll find a time
+
+## S00316
+> hi colette, confirming tomorrow wed at 2:16 pm to set up the card reader
+> i'll be at the bakery
+< perfect see you then
+
+## S00319
+> reader's paired and working
+> did a test sale and refunded it
+< thanks! the girl stopped crying 😂
+
+## S00342
+> invoice for the card reader setup: $210
+> [pdf] invoice-card-reader.pdf
+< recieved thankyou
+
+## S00364
+< MORGAN
+< someone just clicked on a link in an email
+< i dont know who it was
+< it said invoice and then the computer got weird
+< what do we do
+> unplug it from the network if it's still doing things and don't log in to anything on it
+> which computer
+
+## S00386
+< hi morgan never mind about the email thing
+< the computer has been fine since
+< i think Leo from the shop next door looked at it
+< or maybe it fixed itself
+< sorry i panicked
+
+## S00471
+< the receipt printer is feeding out an inch of blank paper after every receipt
+< its not urgent
+< just wasting paper
+< and it makes a sound like a cat
+> i'm away till monday, redrock bend
+> can look at it after
+< oh no no enjoy
+< we can live with the cat noise
+< ill tell the staff to rip it off
+< have fun!
+< bring back a rock
+
+## S00555
+< hi
+< the wifi is slow again
+< the music in the shop keeps stopping
+< every saturday and sunday
+< it is not urgent but customers keep asking if the song is broken
+< i cant tell if its the wifi or the speaker
+< or the universe
+> could be the wifi. i'll look next time i'm in
+
+## S00559
+> just confirming after our call
+> internet is down for the whole bakery. i'll come tomorrow or thursday and look at the modem
+< ok thankyou!!!! we are using hotspots on our phones
+
+## S00580
+> modem was dead
+> swapped it
+> reset the firewall
+> you're back online
+< you are a LIFESAVER
+
+## S00585
+> invoice for the internet outage: $140
+> [pdf] invoice-internet.pdf
+< thanks, got it. will pay next week
+
+## S00604
+< ok so
+< this is not important
+< the tablet at the front that shows online orders
+< it makes a sound when we are closed
+< every night at 3am the baker alarm sound
+< i dont even know how i know this
+< but yesterday the neighbour texted me about the noise
+< can you turn it off
+< nothing urgent
+> i can mute it remotely
+> will do when i'm back at my desk
+
+## S00635
+< i paid the 140 online today
+< hope it went through
+
+## S00776
+< hey!
+< thanks again for everything this month
+< come by saturday morning ill have a loaf for you and jules
+< its the rye with the carraway
+< not the sunflower one thats for the men from the bank
+> will do
+> thank you
+< 👍
+
+## S00872
+< MORGAN
+< the website is showing a strange page
+< it says something in another language and a casino
+< someone sent me a screenshot
+< is it hacked
+< im with customers
+< i cant look right now
+< please help
+
+## S00881
+> website's fixed
+> removed the injected files, changed every password (site, hosting, email)
+> you'll get a text with the new ones, put them in a safe place
+< thank you so much
+
+## S00889
+> invoice for the website cleanup: $240
+> [pdf] invoice-website.pdf
+> sorry it's a sunday thing, sent it tuesday so it doesn't look like a nag
+< thanks Morgan. got it
+
+## S00906
+< the 240 went through i think
+< bank transfer from this morning
+
+## S00964
+< hi sorry
+< just wanted to say thanks
+< since the website thing i have been using the password you gave me
+< and i wrote it all down in the back of my recipe book
+< is that ok
+> not great. the recipe book gets flour on it
+> better to use a password manager, i'll set one up
+< what is that
+> an app that remembers them all, you only need one
+< ok yes
+< my husband says i should have done this years ago
+< and also thank you for always answering
+< even on a sunday
+< its really nice
+> np
+> that's the job
+< 😊
+
+## S00985
+< Morgan sorry its black friday weekend
+< we want to move everyones email to a new provider
+< the old one keeps losing messages and it costs more
+< can you do it
+> i'm at my parents' till saturday. can start next week
+
+## S00999
+> confirming tomorrow wed 9:04 am for the email move
+> it's all remote, you don't need to do anything
+< ok i will try to not touch anything
+< no promises
+
+## S01001
+> email's moved
+> mailboxes migrated over the weekend, everyone's on the new provider
+> let me know if anyone can't get in
+< cant see any problems so far
+< thank you!!
+
+## S01004
+> invoice for the email move: $285
+> [pdf] invoice-email-move.pdf
+< got it thanks
+
+## S01045
+< Morgan we are putting a new desk in the back office
+< for the girl who does the holiday orders
+< theres no internet plug anywhere near it
+< can you run a cable
+< its by the flour room wall, maybe 25 feet*
+< PLEASE before the christmas rush
+> sure. i'll come next week. wed probably
+
+## S01064
+> cabel's run and terminated
+> tested the prot, its live
+< oh my gosh thankyou the desk is perfecr*
+
+## S01084
+> [pdf] invoice for the cable run to the new desk: $405
+< got it, thank you
+
+## S01161
+< hi morgan i mailed the check for the cable thing yesterday*
+< the 405. should come monday
+
+## S01165
+> confirming from our call: you want an online contact form on the website. i'll sort a day and text you
+< thanks
+
+## S01166
+< hi
+< never mind about the contact form
+< my husband found a free one that just goes into the website and he put it in last night
+
+## S01234
+< Morgan one of the laptops wont turn on
+< its the one in the back office
+< the green light doesnt even come on
+< can you look at it
+> sure. when can you bring it in, or should i come to you
+< whenever
+< maybe this week
+< or next
+< im not sure
+> ok. tell me what's easiest
+
+## S01324
+< hi morgan
+< we want to buy some new equipment
+< new laptop maybe a new printer
+< but i dont know what we actually need
+< can you walk through the office first
+> yes. i can do monday or tuesday next week
+> i'll check what you've got and give you a list
+
+## S01332
+< thanks for the call on monday
+< i know i asked a million questions
+< like the one about the cloud
+< where is the cloud
+< my husband said it was in the sky
+< you said it was someone elses computer
+< which is the best explanation anyone has ever given me
+< i wrote that on a sticky note
+< and its on the oven now
+< also thank you for saying not to buy the expensive laptop
+< i would have bought the shiny one
+< the one in the ad
+< it had a pink case
+< and the staff want it too
+< but i listened
+< so thank you
+< anyway i have 80 baguettes
+< bye
+< ❤️
+> haha np
+
+## S01335
+> printer's online again
+> restarted the print service remotely and pinned its address so it stops dropping
+< great thanks
+
+## S01346
+> invoice for the printer going offline again: $179
+> [pdf] invoice-printer.pdf
+< got it, thankyou
+
+## S01352
+> confirming tomorrow mon 2:21 pm at the bakery for the office walk-through
+< ok ill be there. ill bring cinnamon rolls
+
+## S01356
+> where do you keep the router login
+> the sticker on the box is peeled off
+< i think its in the red folder in the office
+< or the drawer under the register
+< wait no its taped inside the cabinet door
+> found it
+
+## S01358
+> walk-through done
+> sent you a shopping list by email, nothing's urgent
+< thanks! ill show it to my husband
+
+## S01377
+> invoice for the office walk-through: $140
+> [pdf] invoice-walkthrough.pdf
+< got it. thanks
+
+## S01476
+< morgan quick question
+< can i make one of those squares you scan with a phone
+< for the menu in the window
+< so people can see it at night
+< like a QR
+> yes. free ones are fine, any generator works
+> point it at a page on your site so you can change the menu without reprinting
+< so not the pdf
+< ok
+> pdf works but you'd have to reprint if it changes
+< ok so a page
+< can you make it
+> i can send you a link and an image. i'll do that this week
+< thank you!!
+< ill put it on the window with the croissant sticker
+< 🥐
+
+## S01499
+< the website is down
+< it says not secure
+< big red warning
+< customers are calling
+
+## S01521
+> cert expired
+> renewed it and fixed the auto-renewal so it doesn't repeat
+< you rock
+
+## S01570
+> invoice for the certificate fix: $184
+> [pdf] invoice-cert.pdf
+> thanks
+< got it. thank you
+
+## S01590
+< are you still in the mountains
+< you said farhaven
+> highpass today
+> back friday
+< oh nice
+< i love highpass
+< they have a bakery there that does a plum thing
+< you have to try it
+< bring me one
+< or take a picture
+< or just eat it
+< we got a new starter
+< named Dolores
+< shes feisty
+< she tripled overnight
+< no one can control her
+< we have to feed her twice a day
+< like a baby
+< ok going
+
+## S01606
+< hi!
+< update
+< we have a cat now
+< it sits at the back door
+< it came with the spring
+< nobody owns it
+< it has one eye closed
+< my husband calls it Captain
+< the staff keep feeding it
+< Captain is now fat
+< im going to need a vet
+< just saying
+< you dont know a vet
+< ok bye
+> sorry no vet
+
+## S01682
+> confirming from our call, you want the hours and the staff page updated on the website. text me the new hours and photos
+< yes thankyou. new hours are 6 to 3*, and two new girls on the staff page
+
+## S01716
+> tomorrow thu 3:31 pm for the hours and staff page
+> all remote
+
+## S01717
+< also what should we buy for the label printer
+< the one on the pastry boxes is dying
+
+## S01721
+> hours are updated
+> staff page too, have a look
+
+## S01724
+> invoice for the website update: $165
+> [pdf] invoice-website-update.pdf
+< got it thanks
+
+## S01746
+< i paid the 165
+< bank tranfer this morning, sorry it was late
+
+## S01763
+< Morgan its saturday morning and the little black box under the register is beeping
+< it has beeped since yesterday afternoon
+< all day
+< i cant think
+< it goes beep every 30 seconds
+< my husband wanted to throw it out the window
+< can you come
+> i can come tuesday
+> dont unplug it, its holding the register up. if it's the battery inside i'll bring one
+
+## S01781
+> the battery in the backup box is dead. circuit barn has the same one. ok to buy it and put it on the invoice
+< yes yes
+< do the registers have to go off
+> just for 5 min while i swap it. when's quiet
+< 2 to 3 is dead* quiet
+
+## S01782
+> new battery in
+> pulled the plug to test a power cut
+> registers stayed up
+> beeping stopped
+
+## S01803
+> invoice for the battery backup: $335
+> [pdf] invoice-battery.pdf
+< got it thanks
+
+## S01813
+< Morgan the backups have been failing for a week
+< i get an email every morning that says failed
+< i keep deleting it
+< is that bad
+< it feels bad
+< can you look
+> yes that's bad. can you forward me one of those emails
+> when are you in, i could look remotely
+
+## S01843
+< paid the 335
+< online, tell me if you dont see it
+
+## S01848
+< the wifi keeps dropping
+< in the back rooms
+< the kitchen and the office
+< the tablet for online orders loses it
+< and the music stops
+< sorry
+
+## S01866
+> confirming tomorrow thu 8:11 am at the bakery for the wifi
+< ok. we open at 6 so come through the back door by the dumpster
+> will do
+
+## S01871
+> sorry, running 10 min late
+
+## S01873
+< also
+< the shared drive
+< its saying full
+< red bar
+< maya cant save the orders spreadsheet
+< is that a lot
+< can you look
+> ok. i'll look once i'm done with the router
+
+## S01874
+> rotuer replaced
+> access point added by the ovens, checked every room
+< morgan THANK YOU
+
+## S01884
+> [pdf] invoice for the wifi in the back rooms: $260
+< got it thanks
+
+## S01903
+< hi
+< not urgent
+< theres a popup that keeps askinng me to update the computer every morning
+< i click later
+< it comes back
+< i click later
+< its 11 times a day
+< i hate it
+< can you make it stop
+> it's a windows update. i'll set a time for it
+< ok thank you
+
+## S01908
+> tomorrow fri 9:09 am for the shared drive
+> remote, you don't need to do anything
+
+## S01910
+> shard drive is cleared, old backups were most of it
+> and i set a warning at 80 percent so it tells you before it fills up
+< thank god
+
+## S01916
+< the wifi in the back is dropping again
+< THE WHOLE KITCHEN
+< thought you said the new stuff fixed it
+> try unplugging the white disc on the ceiling by the ovens for 30 seconds
+> plug it back in, wait for the light to go solid blue
+
+## S01930
+> [pdf] invoice for the shared drive: $95
+< got it thanks
+
+## S01938
+< paid the 260
+< online
+
+## S01955
+< Morgan
+< i dropped a tray on the laptop
+< screen is cracked
+< right across
+< i can see half of it
+< can you fix it
+< or do i have to buy a new one
+< its the one for the till
+< ugh
+> can you send me a photo
+> i can probably replace the screen
+
+## S01959
+< the 95 went out* this afternoon
+< bank tranfer
+
+## S01991
+> ok, tomorrow tue 2:21 pm at my place for the laptop
+> drop it off whenever before then
+< ill bring it in the morning
+
+## S01992
+< hi
+< thanks
+< for the laptop
+< and for always
+< being so quick
+< i told my friend about you
+< the one with the cafe in northgate
+< she has a printer problem
+< i said you were a wizard
+< so she might call
+< hope thats ok
+< is that ok
+> sure. happy to
+< she is very polite
+< compared to me
+< she doesnt do voice to text
+< so you will understand her
+< ok i will leave you alone
+< see you tomorrow
+< 🥖
+
+## S01999
+< dropped it
+< its on your porch
+< in the box with the sticker
+
+## S02000
+> screen's replaced
+> works fine
+> tested it for an hour
+> it can be picked up any time
+< thank you!!!
+
+## S02002
+> invoice for the laptop screen: $360
+> [pdf] invoice-laptop-screen.pdf
+< got it, thanks
+
+## S02003
+< picked it up
+< its on the counter
+< thanks again
+< ill pay by friday
+
+## S02048
+< also what should we buy for the backup battery thing
+< the one under the register keeps beeping
+
+## S02089
+< paid the 360
+< transfer from the bank
