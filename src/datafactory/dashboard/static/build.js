@@ -199,7 +199,7 @@ export async function buildView(ctx, kit) {
     },
 
     about(step) {
-      const input = h('input', { type: 'text', class: 'build-input', 'data-first': '', maxlength: '600', value: answers.about || '', placeholder: 'For example: my oldest friend; we met at school.', 'aria-label': step.ask });
+      const input = h('input', { type: 'text', class: 'build-input', 'data-first': '', maxlength: '600', value: answers.about || '', placeholder: step.example || 'For example: my oldest friend; we met at school.', 'aria-label': step.ask });
       const done = () => { answers.about = input.value.trim(); advance(); };
       input.addEventListener('keydown', (event) => { if (event.key === 'Enter') done(); });
       return [question(step.ask, step.hint), input, actions(h('button', { type: 'button', class: 'build-skip', onclick: () => { answers.about = ''; advance(); } }, 'Skip'), goButton('Continue', done))];

@@ -967,7 +967,10 @@ def make(seed: int = 7) -> dict:
     w.plan_autos()
     vary_jobs(w)
     stays, moves = w.itinerary()
-    at_home = lambda a, b: all(not (s["start"] < b and s["end"] > a) or s["place"] == "home" for s in stays)  # noqa: E731
+    def at_home(a: datetime, b: datetime) -> bool:
+        """Home for the whole of [a, b]: no stay elsewhere and no journey under way overlaps it."""
+        away = [s for s in stays if s["place"] != "home"] + moves
+        return not any(s["start"] < b and s["end"] > a for s in away)
     loops = [x for x in w.plan_outdoors() if at_home(x["start"] - timedelta(minutes=5), x["start"] + timedelta(minutes=x["minutes"] + 5))]
     photos = [p for p in w.photos if p["why"] != "at home" or at_home(p["at"], p["at"])]   # no pictures of the sofa from a campsite
 

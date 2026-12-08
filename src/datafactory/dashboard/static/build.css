@@ -2,7 +2,7 @@
 
 .story.build { touch-action: auto; user-select: auto; --tint: #ffd89a; }
 .story.build::after { background: radial-gradient(ellipse at 50% 50%, rgba(0, 0, 4, 0.34) 0%, rgba(0, 0, 4, 0.1) 46%, rgba(0, 0, 0, 0.66) 100%), linear-gradient(rgba(0, 0, 0, 0.5), transparent 26%); }
-.build-hud { z-index: 6; }
+.build-hud { z-index: 6; padding-bottom: 16px; background: linear-gradient(180deg, rgba(0, 0, 4, 0.9) 50%, transparent); }   /* cards scrolled up pass under it, not through it */
 .build-trail { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 0; padding: 0; list-style: none; min-height: 30px; }
 .build-trail button {
   min-height: 28px; padding: 2px 12px; border-radius: 999px; font: 400 0.9rem var(--display); color: var(--ink-2); white-space: nowrap;

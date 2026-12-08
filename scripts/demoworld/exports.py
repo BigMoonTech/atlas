@@ -16,7 +16,11 @@ import json
 import math
 import os
 import plistlib
+import re
+import shutil
 import sqlite3
+import subprocess
+import tempfile
 import zipfile
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -107,6 +111,31 @@ def card(kind: str, title: str, caption: str, size=(320, 240), fmt="JPEG", taken
         gps[1], gps[2], gps[3], gps[4] = "N" if where[0] >= 0 else "S", dms(where[0]), "E" if where[1] >= 0 else "W", dms(where[1])
     image.save(buffer, "JPEG", quality=78, exif=exif)
     return buffer.getvalue()
+
+
+def headline(why: str) -> str:
+    """What a photo is of, without the plan's own reference ("T03: Aspen Lake" -> "Aspen Lake")."""
+    return re.sub(r"^[A-Z]\d+:\s*", "", why)
+
+
+def clip(kind: str, title: str, caption: str, seconds: float, stand_in: bytes) -> bytes:
+    """A short real video when ffmpeg is installed: the photo card held still for `seconds`.
+
+    Without ffmpeg the stand-in (a header and nothing playable) is used, and the app shows "no preview" for it.
+    """
+    binary = shutil.which("ffmpeg")
+    if not binary:
+        return stand_in
+    with tempfile.TemporaryDirectory() as tmp:
+        still, out = Path(tmp) / "still.png", Path(tmp) / "clip.mp4"
+        still.write_bytes(card(kind, title, caption, (480, 270), fmt="PNG"))
+        for codec in (["-c:v", "libx264", "-preset", "veryfast", "-tune", "stillimage", "-pix_fmt", "yuv420p"], ["-c:v", "mpeg4", "-q:v", "6"]):
+            done = subprocess.run([binary, "-hide_banner", "-loglevel", "error", "-y", "-loop", "1", "-framerate", "2", "-i", str(still),
+                                   "-t", f"{seconds:.2f}", *codec, "-fflags", "+bitexact", "-movflags", "+faststart", str(out)],
+                                  capture_output=True, timeout=60)
+            if done.returncode == 0 and out.exists():
+                return out.read_bytes()
+    return stand_in
 
 
 def attachment(kit: Kit, msg: dict) -> tuple[bytes, str, str]:
@@ -259,11 +288,12 @@ def android_storage(kit: Kit, root: Path, captions: dict) -> None:
         if p["video"]:
             path = root / "DCIM" / "Camera" / f"{name}.mp4"
             path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_bytes(b"\x00\x00\x00\x18ftypmp42\x00\x00\x00\x00mp42isom" + bytes(r.randint(2000, 6000)))
+            stub = b"\x00\x00\x00\x18ftypmp42\x00\x00\x00\x00mp42isom" + bytes(r.randint(2000, 6000))
+            path.write_bytes(clip(p["kind"], headline(p["why"]), _caption(captions, p["kind"], r), r.uniform(3, 20), stub))
         else:
             path = root / "DCIM" / "Camera" / f"{name}.jpg"
             path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_bytes(card(p["kind"], p["why"], _caption(captions, p["kind"], r), taken=when, offset=kit.offset(when),
+            path.write_bytes(card(p["kind"], headline(p["why"]), _caption(captions, p["kind"], r), taken=when, offset=kit.offset(when),
                                   where=(p["lat"], p["lon"]) if p["gps"] else None))
         stamp(path, kit, when)
     start, days = datetime.fromisoformat(kit.plan["meta"]["start"]), (kit.switch - datetime.fromisoformat(kit.plan["meta"]["start"])).days
@@ -695,18 +725,20 @@ def _ios_photos(kit: Kit, path: Path, captions: dict, put) -> None:
         uuid = f"{r.getrandbits(32):08X}-{r.getrandbits(16):04X}-{r.getrandbits(16):04X}-{r.getrandbits(16):04X}-{r.getrandbits(48):012X}"
         folder, name = f"DCIM/{100 + pk // 1000}APPLE", f"IMG_{pk % 10000:04d}.{'MOV' if p['video'] else 'JPG'}"
         cloud = r.random() < 0.05   # an "optimised" phone holds only a pointer: a row with no file
+        seconds = round(r.uniform(3, 40), 2) if p["video"] else 0.0
         if cloud:
             folder = "PhotoData/CPLAssets/group1"
         elif p["video"]:
-            put("CameraRollDomain", f"Media/{folder}/{name}", b"\x00\x00\x00\x14ftypqt  " + bytes(r.randint(2000, 6000)), when)
+            stub = b"\x00\x00\x00\x14ftypqt  " + bytes(r.randint(2000, 6000))
+            put("CameraRollDomain", f"Media/{folder}/{name}", clip(p["kind"], headline(p["why"]), _caption(captions, p["kind"], r), seconds, stub), when)
         else:
-            put("CameraRollDomain", f"Media/{folder}/{name}", card(p["kind"], p["why"], _caption(captions, p["kind"], r), taken=when,
+            put("CameraRollDomain", f"Media/{folder}/{name}", card(p["kind"], headline(p["why"]), _caption(captions, p["kind"], r), taken=when,
                                                                     offset=kit.offset(when), where=(p["lat"], p["lon"]) if p["gps"] else None), when)
         lat, lon = (p["lat"], p["lon"]) if p["gps"] else (-180.0, -180.0)
         wide = r.random() < 0.7
         con.execute("INSERT INTO ZASSET VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
                     (pk, uuid, apple(kit, when), int(p["video"]), folder, name, lat, lon, 1920 if p["video"] else 4032 if wide else 3024,
-                     1080 if p["video"] else 3024 if wide else 4032, round(r.uniform(3, 40), 2) if p["video"] else 0.0,
+                     1080 if p["video"] else 3024 if wide else 4032, seconds,
                      int(p["favorite"]), int(r.random() < 0.01), int(r.random() < 0.02)))
     con.commit()
     con.close()

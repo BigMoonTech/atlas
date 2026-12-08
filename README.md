@@ -63,8 +63,9 @@ ingested on.
 You do not need a phone to try Atlas. The repo can build a complete,
 **entirely fictional** life and open the app on it.
 
-You need Python 3.11 or newer and a browser. `ffmpeg` is optional (it lets the
-app play voicemail audio).
+You need Python 3.11 or newer and a browser. `ffmpeg` is optional: with it the
+app plays voicemail audio, and the demo's videos are real short clips instead
+of placeholders.
 
 ```bash
 git clone https://github.com/<you>/atlas.git

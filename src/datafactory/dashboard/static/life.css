@@ -77,7 +77,10 @@ h2 { letter-spacing: 0.16em; font-size: 0.7rem; font-weight: 600; color: var(--i
 #nav a[aria-current="page"]::before { background: var(--accent); box-shadow: 0 0 14px var(--accent-glow); }
 #nav a[aria-current="page"] .ic { filter: drop-shadow(0 0 6px var(--accent-glow)); }
 #nav .nav-gap { height: 1px; background: var(--line); margin: 10px 8px; }
-.topbar { background: linear-gradient(180deg, rgba(0, 0, 0, 0.7), transparent); border-bottom: 0; backdrop-filter: none; }
+.topbar { background: linear-gradient(180deg, rgba(0, 0, 0, 0.7), transparent); border-bottom: 0; backdrop-filter: none;
+  transition: background 220ms var(--ease), box-shadow 220ms var(--ease); }
+html.scrolled .topbar { background: rgba(4, 5, 10, 0.72); backdrop-filter: blur(14px) saturate(1.2); -webkit-backdrop-filter: blur(14px) saturate(1.2);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.06), 0 12px 30px -18px rgba(0, 0, 0, 0.9); }
 .jump { background: var(--surface); border-color: var(--line); border-radius: 999px; transition: border-color 200ms var(--ease), box-shadow 200ms var(--ease), background 200ms var(--ease); }
 .jump:hover { border-color: var(--line-strong); background: var(--surface-2); box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.03); }
 .privacy { border-radius: 999px; background: var(--surface); border-color: var(--line); color: var(--ink-2); }
@@ -127,10 +130,11 @@ dialog { background: rgba(6, 7, 10, 0.92); backdrop-filter: blur(22px); -webkit-
 /* ------------------------------------------------------------------- home -- */
 .life-hero { position: relative; min-height: min(78vh, 760px); margin: -30px -34px 8px; display: grid; align-items: end; overflow: hidden; }
 .life-hero .earth { position: absolute; inset: 0; }
-.life-hero::after { content: ""; position: absolute; inset: auto 0 0 0; height: 46%; background: linear-gradient(180deg, transparent, #000 88%); pointer-events: none; }
+.life-hero .earth-map { -webkit-mask-image: linear-gradient(180deg, #000 58%, transparent); mask-image: linear-gradient(180deg, #000 58%, transparent); }
+.life-hero::after { content: ""; position: absolute; inset: auto 0 0 0; height: 46%; background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.55) 70%, transparent); pointer-events: none; }
 .life-words { position: relative; z-index: 3; padding: 0 34px 26px; max-width: 900px; pointer-events: none; }
 .life-words .eyebrow { letter-spacing: 0.3em; text-transform: uppercase; font-size: 0.68rem; color: var(--accent); margin-bottom: 14px; }
-.life-words h1 { font-size: clamp(2.4rem, 5.4vw, 4.6rem); line-height: 1.02; margin: 0 0 16px; text-shadow: 0 2px 40px #000; }
+.life-words h1 { text-wrap: balance; font-size: clamp(2.4rem, 5.4vw, 4.6rem); line-height: 1.02; margin: 0 0 16px; text-shadow: 0 2px 40px #000; }
 .life-words h1 em { font-style: italic; color: var(--accent-strong); }
 .life-words p { font-family: var(--display); font-size: 1.18rem; color: var(--ink-2); max-width: 60ch; margin: 0; text-shadow: 0 1px 20px #000; }
 .life-count { position: relative; z-index: 3; display: flex; flex-wrap: wrap; gap: 10px 40px; padding: 0 34px 34px; }
@@ -149,6 +153,7 @@ dialog { background: rgba(6, 7, 10, 0.92); backdrop-filter: blur(22px); -webkit-
 .journey-card .facts { display: flex; flex-wrap: wrap; gap: 6px 14px; font-family: var(--mono); font-size: 0.76rem; color: var(--ink-2); }
 .journey-card .facts b { color: var(--accent-strong); font-weight: 500; }
 .journey-card.trip { background: linear-gradient(160deg, rgba(143, 194, 255, 0.09), rgba(255, 255, 255, 0.02) 55%); }
+.journey-card.trip .date { padding-right: 64px; } .journey-card.glimpse .date { padding-right: 104px; }
 .journey-card .kind { position: absolute; top: 16px; right: 16px; font-size: 0.6rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--sky); }
 .year-mark { font: 400 2.6rem/1 var(--display); color: var(--ink); margin: 40px 0 6px; display: flex; align-items: baseline; gap: 16px; }
 .year-mark small { font: 400 0.74rem var(--mono); color: var(--ink-3); letter-spacing: 0.06em; }
@@ -174,6 +179,7 @@ dialog { background: rgba(6, 7, 10, 0.92); backdrop-filter: blur(22px); -webkit-
 .earth-readout { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 4; font-family: var(--mono); font-size: 0.78rem; color: var(--accent-strong);
   text-shadow: 0 1px 10px #000; pointer-events: none; white-space: nowrap; }
 .earth-life .earth-readout { bottom: auto; top: 84px; }
+.earth-palace .earth-readout { bottom: 30px; }   /* clear of the imagery credit under it */
 .earth-hud { position: absolute; inset: 18px 18px auto 18px; z-index: 4; display: flex; justify-content: space-between; gap: 16px; pointer-events: none; }
 .hud-block { padding: 12px 16px; border-radius: 14px; background: rgba(0, 0, 0, 0.42); border: 1px solid rgba(255, 255, 255, 0.1); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
 .hud-block.right { text-align: right; align-self: flex-start; font-family: var(--mono); font-size: 0.8rem; color: var(--ink-2); }
@@ -212,6 +218,7 @@ dialog { background: rgba(6, 7, 10, 0.92); backdrop-filter: blur(22px); -webkit-
 .earth-now i:last-child { border: 1px solid rgba(255, 226, 176, 0.9); animation: ping 2.2s ease-out infinite; }
 @keyframes ping { from { transform: scale(0.5); opacity: 1; } to { transform: scale(3.2); opacity: 0; } }
 .earth-stop { display: flex; align-items: center; gap: 8px; pointer-events: none; white-space: nowrap; }
+.earth-stop.maplibregl-marker { z-index: 3; }   /* a stop's name stays readable over the photos taken there */
 .earth-stop i { width: 11px; height: 11px; border-radius: 50%; border: 2px solid var(--accent); background: rgba(0, 0, 0, 0.6); box-shadow: 0 0 14px var(--accent-glow); flex: none; }
 .earth-stop span { display: grid; padding: 4px 9px; border-radius: 9px; background: rgba(0, 0, 0, 0.5); border: 1px solid rgba(255, 255, 255, 0.1); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
 .earth-stop b { font-weight: 600; font-size: 0.78rem; color: var(--ink); }
@@ -219,7 +226,7 @@ dialog { background: rgba(6, 7, 10, 0.92); backdrop-filter: blur(22px); -webkit-
 .earth-home { font-size: 1.05rem; color: var(--sky); text-shadow: 0 0 14px rgba(143, 194, 255, 0.9); pointer-events: none; }
 /* A photo, standing where it was taken. */
 .memory { width: 54px; height: 54px; padding: 0; border-radius: 12px; border: 1.5px solid rgba(255, 255, 255, 0.75); background: #000; overflow: visible; cursor: pointer;
-  box-shadow: 0 10px 30px -6px rgba(0, 0, 0, 0.9); opacity: 0.38; filter: saturate(0.5) brightness(0.8); transform-origin: 50% 100%;
+  box-shadow: 0 6px 14px -6px rgba(0, 0, 0, 0.75); opacity: 0.38; filter: saturate(0.5) brightness(0.8); transform-origin: 50% 100%;   /* light: twenty photos in one place must not pool into a black hole */
   transition: transform 300ms var(--ease), opacity 500ms var(--ease), filter 500ms var(--ease), border-color 300ms var(--ease), box-shadow 300ms var(--ease); }
 .memory img { width: 100%; height: 100%; object-fit: cover; border-radius: 10px; display: block; }
 .memory i { position: absolute; left: 50%; bottom: -9px; width: 1px; height: 9px; background: linear-gradient(180deg, rgba(255, 255, 255, 0.8), transparent); }
@@ -290,9 +297,11 @@ a.person-card:hover .orb, a.row-card:hover .orb { transform: scale(1.08); box-sh
 .row-card.call:hover { border-color: color-mix(in srgb, var(--tone) 45%, transparent); background: linear-gradient(180deg, rgba(255, 255, 255, 0.065), rgba(255, 255, 255, 0.02)); }
 .row-card.call .presence { margin: 4px 0 0; }
 form.filters { background: transparent; border: 0; box-shadow: none; padding: 0; margin-bottom: 18px; }
-.msg { border-radius: 18px; transition: transform 200ms var(--ease), box-shadow 200ms var(--ease); }
-.msg:hover { transform: translateY(-1px); box-shadow: 0 10px 30px -16px rgba(0, 0, 0, 0.9); }
-.msg.out { background: linear-gradient(160deg, rgba(255, 216, 154, 0.2), rgba(255, 216, 154, 0.08)); border-color: rgba(255, 216, 154, 0.28); }
+.msg { transition: transform 200ms var(--ease); }
+.msg .bubble { transition: box-shadow 200ms var(--ease); }
+.msg:hover { transform: translateY(-1px); }
+.msg:hover .bubble { box-shadow: 0 10px 30px -16px rgba(0, 0, 0, 0.9); }
+.msg.out .bubble { background: linear-gradient(160deg, rgba(255, 216, 154, 0.2), rgba(255, 216, 154, 0.08)); border-color: rgba(255, 216, 154, 0.28); }
 .hero { border-radius: 22px; border: 1px solid var(--line); background: linear-gradient(140deg, rgba(143, 194, 255, 0.08), rgba(255, 255, 255, 0.02) 60%); }
 .avatar { background: radial-gradient(circle at 32% 28%, #fff 0, #ffd89a 38%, #6b4d1c 100%); color: #0a0a0a; font-family: var(--display); box-shadow: 0 0 30px -4px var(--accent-glow); }
 .justified { gap: 6px; }
@@ -312,7 +321,8 @@ form.filters { background: transparent; border: 0; box-shadow: none; padding: 0;
   .hud-clock { font-size: 1.35rem; }
   .hud-where { font-size: 0.78rem; }
   .earth-views { top: 92px; bottom: auto; right: 10px; flex-direction: column; }
-  .earth-options { left: 10px; right: 10px; bottom: 66px; flex-wrap: wrap; }
+  .earth-options { left: 10px; right: 10px; bottom: 86px; flex-wrap: wrap; }
+  .earth-journey .earth-credit { bottom: 70px; left: 10px; right: 10px; text-align: right; }   /* above the play bar, not under it */
   .earth-toggle { padding: 4px 10px; font-size: 0.7rem; }
   .earth-toasts { top: 96px; left: 10px; max-width: 62%; }
   .earth-credit { font-size: 0.5rem; }

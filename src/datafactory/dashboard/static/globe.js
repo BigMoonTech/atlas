@@ -123,7 +123,8 @@ export function lifeGlobe(data, { onPlace } = {}) {
 
   const start = () => {
     if (disposed || map) return;
-    map = planet(mapBox, { night: true, terrain: false, center: [top ? top.lon : -98, top ? clamp(top.lat, -50, 55) : 30], zoom: 2.05 });
+    // A phone is too narrow for the close-up: show the whole Earth behind the words instead.
+    map = planet(mapBox, { night: true, terrain: false, center: [top ? top.lon : -98, top ? clamp(top.lat, -50, 55) : 30], zoom: window.innerWidth < 760 ? 1.05 : 2.05 });
     // The planet sits to the right, large, leaving the dark for the words.
     const place = () => { const wide = mapBox.clientWidth; map.setPadding({ left: wide > 900 ? wide * 0.42 : 0, top: 0, right: 0, bottom: wide > 900 ? 40 : 220 }); };
     map.on('resize', place);
@@ -151,7 +152,12 @@ export function lifeGlobe(data, { onPlace } = {}) {
         if (onPlace) onPlace(f.properties);
       });
     });
-    for (const name of ['mousedown', 'touchstart', 'wheel']) map.on(name, () => { held = true; });
+    // The globe is the top of a page that scrolls: the wheel scrolls the page until the globe is clicked,
+    // and goes back to scrolling once the pointer leaves it.
+    map.scrollZoom.disable();
+    map.getCanvas().addEventListener('pointerdown', () => map.scrollZoom.enable());
+    mapBox.addEventListener('pointerleave', () => map.scrollZoom.disable());
+    for (const name of ['mousedown', 'touchstart']) map.on(name, () => { held = true; });
     const spin = (now) => {
       if (disposed) return;
       frame = requestAnimationFrame(spin);
@@ -330,10 +336,27 @@ export function journeyScene(doc, kit) {
           paint: { 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 1.6, 14, 4], 'line-gradient': gradient(0) } });
       }
       const shown = [...away].sort((a, b) => (b.to - b.from) - (a.to - a.from)).slice(0, 24);
+      const tags = [];   // longest stay first: it keeps its label when two would overlap
       for (const s of shown) {
-        const el = h('div', { class: 'earth-stop' }, h('i'), h('span', null, h('b', null, s.place || 'Stop'), h('em', null, `${clock(s.from)} · ${fmtDuration(s.to - s.from)}`)));
+        const tag = h('span', null, h('b', null, s.place || 'Stop'), h('em', null, `${clock(s.from)} · ${fmtDuration(s.to - s.from)}`));
+        const el = h('div', { class: 'earth-stop' }, h('i'), tag);
+        tags.push(tag);
         made.push(new ml.Marker({ element: el, anchor: 'left', offset: [-6, 0] }).setLngLat([s.lon, s.lat]).addTo(map));
       }
+      // Stops close together on screen keep their dots; only the label of the longer stay is shown.
+      const declutter = () => {
+        const placed = [];
+        for (const tag of tags) {
+          tag.style.visibility = '';
+          const r = tag.getBoundingClientRect();
+          if (!r.width) continue;
+          if (placed.some((q) => r.left < q.right + 4 && r.right + 4 > q.left && r.top < q.bottom + 2 && r.bottom + 2 > q.top)) tag.style.visibility = 'hidden';
+          else placed.push(r);
+        }
+      };
+      let tidy = 0;
+      map.on('move', () => { if (!tidy) tidy = requestAnimationFrame(() => { tidy = 0; if (!disposed) declutter(); }); });
+      declutter();
       if (doc.home) made.push(new ml.Marker({ element: h('div', { class: 'earth-home', title: 'Home' }, '⌂') }).setLngLat([doc.home.lon, doc.home.lat]).addTo(map));
       const step = Math.max(1, Math.ceil(photos.length / 140));
       const gallery = photos.map((p) => ({ path: p.path, kind: p.kind, caption: `${dayLabel(p.t)}, ${clock(p.t)}` }));

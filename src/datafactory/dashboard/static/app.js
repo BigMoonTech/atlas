@@ -117,7 +117,9 @@ function pager(page, makeHref, noun) {
     ] : null);
 }
 
-const personLink = (id, name) => (id ? h('a', { href: href('person', id) }, name) : h('span', null, name || '(unknown)'));
+// +16175550163 reads as (617) 555-0163; anything else is left as it is.
+const fmtPhone = (text) => (text == null ? text : String(text).replace(/\+1(\d{3})(\d{3})(\d{4})\b/g, '($1) $2-$3'));
+const personLink = (id, name) => (id ? h('a', { href: href('person', id) }, fmtPhone(name)) : h('span', null, fmtPhone(name) || '(unknown)'));
 
 function tile(label, value, note, to, cls) {
   const text = typeof value === 'string';
@@ -542,7 +544,8 @@ async function overviewView(ctx) {
     if (!t.first_at) {
       return emptyState('The warehouse is empty', 'Ingest an export with `factory ingest`, then reload this page.', 'inbox');
     }
-    const years = Math.max(1, Math.round((new Date(t.last_at.replace(' ', 'T')) - new Date(t.first_at.replace(' ', 'T'))) / 31557600000));
+    const months = Math.max(1, Math.round((new Date(t.last_at.replace(' ', 'T')) - new Date(t.first_at.replace(' ', 'T'))) / 2629800000));
+    const span = months < 24 ? `${months} month${months === 1 ? '' : 's'}` : `${Math.round(months / 12)} years`;
     const lt = life.totals || {};
     let globe = null;
     if (life.map_online && life.places.length) { globe = lifeGlobe(life); ctx.onDispose(() => globe.destroy()); }
@@ -550,7 +553,7 @@ async function overviewView(ctx) {
     const hero = h('section', { class: 'life-hero' }, globe ? globe.node : null,
       h('div', null,
         h('div', { class: 'life-words' }, h('div', { class: 'eyebrow' }, `${fmtDate(t.first_at)} — ${fmtDate(t.last_at)}`),
-          h('h1', null, `${years} year${years === 1 ? '' : 's'} of your life, `, h('em', null, 'in one place.')),
+          h('h1', null, `${span} of your life, `, h('em', null, 'in one place.')),
           h('p', null, 'Every light is somewhere you have been. Everything here was gathered from your own phones and is kept on this machine.')),
         h('div', { class: 'life-count' }, count(t.people, 'people'), count(t.messages, 'messages'), count(t.calls, 'calls'), count(t.photos, 'photos & videos'),
           count(lt.towns, 'towns'), count(lt.states, 'states'), count(lt.countries > 1 ? lt.countries : 0, 'countries'), count(trips.journeys.filter((j) => j.kind === 'trip').length, 'trips'))));
@@ -641,7 +644,7 @@ async function dayView(ctx) {
           placeName(p), ' ', h('span', { class: 'num' }, p.first_at === p.last_at ? fmtTime(p.first_at) : `${fmtTime(p.first_at)} – ${fmtTime(p.last_at)}`))))) : null,
       d.threads.length ? h('section', { class: 'card' }, h('div', { class: 'card-head' }, h('h2', null, 'Who you were talking to')),
         h('ul', { class: 'chips' }, d.threads.map((c) => h('li', { class: 'chip' },
-          h('a', { href: href('conversation', c.key, { date }) }, c.title), ' ', h('span', { class: 'num' }, fmtNum(c.n)))))) : null,
+          h('a', { href: href('conversation', c.key, { date }) }, fmtPhone(c.title)), ' ', h('span', { class: 'num' }, fmtNum(c.n)))))) : null,
       pages(),
       timelineNodes(d.items, { showWho: true, message: () => ({ showSender: true, conversation: true }) }),
       pages(),
@@ -668,7 +671,7 @@ async function peopleView(ctx) {
           share.style.width = `${Math.max(3, Math.round((p.n_messages / most) * 100))}%`;
           return h('a', { class: `person-card tone-${tone(p.name)}`, href: href('person', p.id) },
             h('span', { class: 'orb', 'aria-hidden': 'true' }, initials(p.name)),
-            h('span', { class: 'who' }, h('b', null, p.name), p.you ? h('em', { class: 'is-you' }, 'you') : p.in_contacts ? null : h('em', null, 'not in contacts')),
+            h('span', { class: 'who' }, h('b', null, fmtPhone(p.name)), p.you ? h('em', { class: 'is-you' }, 'you') : p.in_contacts ? null : h('em', null, 'not in contacts')),
             h('span', { class: 'meta' }, [p.n_messages ? plural(p.n_messages, 'message') : null, p.n_calls ? plural(p.n_calls, 'call') : null,
               p.n_voicemails ? plural(p.n_voicemails, 'voicemail') : null, p.n_groups ? plural(p.n_groups, 'group chat') : null].filter(Boolean).join(' · ') || 'groups only'),
             h('span', { class: 'presence', 'aria-hidden': 'true' }, share),
@@ -694,7 +697,7 @@ async function peopleView(ctx) {
 const tone = (name) => [...String(name || '')].reduce((sum, ch) => (sum * 31 + ch.codePointAt(0)) % 997, 7) % 4;
 
 function initials(name) {
-  const words = String(name || '').replace(/[^\p{L}\p{N} ]/gu, ' ').trim().split(/\s+/).filter(Boolean);
+  const words = String(name || '').replace(/[^\p{L}\p{N} ]/gu, ' ').trim().split(/\s+/).filter((w) => /^\p{L}/u.test(w));
   if (!words.length) return '#';
   return (words[0][0] + (words.length > 1 ? words[words.length - 1][0] : '')).toUpperCase();
 }
@@ -711,7 +714,7 @@ async function personView(ctx) {
   const filtered = Boolean(p.since || p.until || p.types || p.order || p.offset);
   const headReady = load(ctx, head, async () => {
     const [d, daily] = await Promise.all([api('person', { id, groups }), api('activity/daily', { id, groups })]);
-    setTitle(d.name);
+    setTitle(fmtPhone(d.name));
     const t = d.totals;
     const heatHost = h('div'), chartHost = h('div');
     const range = filters.since && filters.until ? [filters.since, filters.until] : null;
@@ -735,10 +738,10 @@ async function personView(ctx) {
     return [
       h('section', { class: 'hero' },
         h('div', { class: 'avatar', 'aria-hidden': 'true' }, initials(d.name)),
-        h('div', { class: 'who' }, h('h1', null, d.name),
+        h('div', { class: 'who' }, h('h1', null, fmtPhone(d.name)),
           h('div', { class: 'span' }, t.first_at ? `${fmtDate(t.first_at)}  →  ${fmtDate(t.last_at)}` : 'No one-to-one contact recorded'),
           h('ul', { class: 'chips', 'aria-label': 'Numbers and addresses' }, d.you ? h('li', { class: 'chip you-chip' }, 'This is you') : null,
-            d.handles.map((x) => h('li', { class: 'chip' }, x)),
+            d.handles.map((x) => h('li', { class: 'chip' }, fmtPhone(x))),
             d.in_contacts ? null : h('li', { class: 'chip' }, 'not in contacts'))),
         h('div', { class: 'hero-stats' }, stat(t.msg_in, 'Received'), stat(t.msg_out, 'Sent'), stat(t.calls, 'Calls'), stat(t.voicemails, 'Voicemails'))),
       d.you ? h('section', { class: 'card you-card' },
@@ -759,7 +762,7 @@ async function personView(ctx) {
         h('div', { class: 'table-wrap' }, h('table', null,
           h('thead', null, h('tr', null, h('th', null, 'Conversation'), h('th', null, 'Kind'), h('th', { class: 'num' }, 'Messages'), h('th', null, 'First'), h('th', null, 'Last'))),
           h('tbody', null, d.conversations.map((c) => h('tr', null,
-            h('td', { class: 'name' }, h('a', { href: href('conversation', c.key) }, c.title)), h('td', null, c.kind === 'direct' ? 'one-to-one' : c.kind),
+            h('td', { class: 'name' }, h('a', { href: href('conversation', c.key) }, fmtPhone(c.title))), h('td', null, c.kind === 'direct' ? 'one-to-one' : c.kind),
             h('td', { class: 'num' }, fmtNum(c.n_messages)), h('td', { class: 'nowrap' }, h('time', null, fmtDate(c.first_at))), h('td', { class: 'nowrap' }, h('time', null, fmtDate(c.last_at))))))))),
     ];
   }, 'tiles');
@@ -846,7 +849,7 @@ async function conversationsView(ctx) {
     const pages = () => pager(d, (o) => href('conversations', '', { q: p.q, kind: p.kind, offset: o || '' }), 'conversations');
     return [pages(), h('div', { class: 'rows' }, d.items.map((c) => h('a', { class: `row-card tone-${tone(c.title)}`, href: href('conversation', c.key) },
       h('span', { class: `orb ${c.kind === 'group' ? 'group' : ''}`, 'aria-hidden': 'true' }, c.kind === 'group' ? '⁂' : initials(c.title)),
-      h('span', { class: 'who' }, h('b', null, c.title), h('em', null, c.kind === 'direct' ? 'one to one' : c.kind)),
+      h('span', { class: 'who' }, h('b', null, fmtPhone(c.title)), h('em', null, c.kind === 'direct' ? 'one to one' : c.kind)),
       h('span', { class: 'span' }, h('time', null, fmtDate(c.first_at)), ' → ', h('time', null, fmtDate(c.last_at))),
       h('span', { class: 'count' }, h('b', null, fmtNum(c.n_messages)), ' messages')))), pages()];
   });
@@ -861,7 +864,7 @@ async function conversationView(ctx) {
     const d = await api('conversation', { key, limit: 100, around: p.at, date: p.date, offset: p.offset,
       end: !p.at && !p.date && p.offset == null });
     const c = d.conversation;
-    setTitle(c.title);
+    setTitle(fmtPhone(c.title));
     const lastStart = d.total ? Math.floor((d.total - 1) / d.limit) * d.limit : 0;
     const link = (text, params, enabled) => h('a', { class: 'button', href: enabled ? href('conversation', key, params) : null, 'aria-disabled': enabled ? null : 'true' }, text);
     const pages = () => h('nav', { class: 'pager', 'aria-label': 'Pages' },
@@ -879,7 +882,7 @@ async function conversationView(ctx) {
     return [
       h('section', { class: 'hero' },
         h('div', { class: 'avatar', 'aria-hidden': 'true' }, c.kind === 'group' ? icon('people') : initials(c.title)),
-        h('div', { class: 'who' }, h('h1', null, c.title),
+        h('div', { class: 'who' }, h('h1', null, fmtPhone(c.title)),
           h('div', { class: 'span' }, `${fmtDate(c.first_at)}  →  ${fmtDate(c.last_at)}`),
           h('ul', { class: 'chips', 'aria-label': 'People in this conversation' }, c.parties.map((x) => h('li', { class: 'chip' }, personLink(x.id, x.name))))),
         h('div', { class: 'hero-stats' }, h('div', null, h('b', null, fmtNum(d.total)), h('span', null, `${kind} messages`)))),
@@ -917,7 +920,7 @@ async function callsView(ctx) {
         const word = (CALL_WORDS[c.direction] || 'Call').replace(/ call$/, '').replace(/^Call sent to /, 'To ');
         return h('div', { class: `row-card call ${c.direction}` },
           h('span', { class: 'orb glyph', 'aria-hidden': 'true' }, { in: '↙', out: '↗', missed: '✕', rejected: '✕', blocked: '⦸', voicemail: '◉' }[c.direction] || '•'),
-          h('span', { class: 'who' }, h('b', null, personLink(c.person, c.party_name)), h('em', null, word, c.handle && c.handle !== c.party_name ? ` · ${c.handle}` : '')),
+          h('span', { class: 'who' }, h('b', null, personLink(c.person, c.party_name)), h('em', null, word, c.handle && c.handle !== c.party_name ? ` · ${fmtPhone(c.handle)}` : '')),
           h('span', { class: 'span' }, h('a', { href: href('day', dayOf(c.at)), title: 'Everything on this day' }, h('time', null, fmtDateTime(c.at)))),
           h('span', { class: 'count' }, c.duration_s ? h('b', null, fmtDuration(c.duration_s)) : h('em', null, 'no answer'), h('span', { class: 'presence', 'aria-hidden': 'true' }, length)));
       })), pages()];
@@ -1190,7 +1193,9 @@ async function askView(ctx) {
     const d = await api('ask/status');
     if (!ctx.alive()) return;
     status.replaceChildren(h('span', { class: `dot ${d.available ? 'ok' : 'bad'}` }),
-      d.available ? `local model ready${d.models && d.models.length ? `: ${d.models.join(', ')}` : ''}` : `local model not available. ${d.error || ''}`);
+      d.available ? `local model ready${d.models && d.models.length ? `: ${d.models.join(', ')}` : ''}`
+        : h('span', { title: d.error || '' }, 'No local model is answering yet. Ask needs an OpenAI-compatible server on this machine (for example ',
+          h('code', null, 'scripts/local-ai.sh up'), '). Everything else in Atlas works without one.'));
   } catch (error) {
     if (ctx.alive()) status.replaceChildren(h('span', { class: 'dot bad' }), error.message);
   }
@@ -1348,6 +1353,7 @@ async function render() {
     if (link.dataset.view.split(' ').includes(route.name)) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   }
+  showCurrentTab();
   main.replaceChildren();
   window.scrollTo(0, 0);
   const view = VIEWS[route.name];
@@ -1365,7 +1371,32 @@ async function render() {
   }
 }
 
+// On a phone the views are one row of tabs that scrolls sideways: keep the current one in sight,
+// and fade whichever edge has more tabs beyond it.
+const navRow = document.getElementById('nav');
+function markNavEdges() {
+  // Full-screen views (the story builder, a storyline) end above the phone's tab bar, however tall it is.
+  const rail = navRow.closest('.rail');
+  document.documentElement.style.setProperty('--tabbar', rail && getComputedStyle(rail).position === 'fixed' ? `${rail.offsetHeight}px` : '0px');
+  const more = navRow.scrollWidth - navRow.clientWidth;
+  navRow.classList.toggle('more-right', more > 2 && navRow.scrollLeft < more - 2);
+  navRow.classList.toggle('more-left', more > 2 && navRow.scrollLeft > 2);
+}
+function showCurrentTab() {
+  const link = navRow.querySelector('a[aria-current="page"]');
+  if (link && navRow.scrollWidth > navRow.clientWidth) {
+    const a = link.getBoundingClientRect(), n = navRow.getBoundingClientRect();
+    if (a.left < n.left || a.right > n.right) navRow.scrollBy({ left: a.left - n.left - (n.width - a.width) / 2, behavior: 'smooth' });
+  }
+  markNavEdges();
+}
+navRow.addEventListener('scroll', markNavEdges, { passive: true });
+window.addEventListener('resize', markNavEdges);
+
 window.addEventListener('hashchange', render);
+const markScrolled = () => document.documentElement.classList.toggle('scrolled', window.scrollY > 8);
+window.addEventListener('scroll', markScrolled, { passive: true });
+markScrolled();
 
 api('settings').then((d) => configureMap(d.map)).catch(() => {});
 api('meta').then((meta) => {

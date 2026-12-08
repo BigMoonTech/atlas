@@ -28,6 +28,7 @@ KINDS: dict[str, dict] = {
         "name": "Work", "line": "Jobs you did for someone, dated and graded, ready to bill.", "lens": "work",
         "who": "Who was the work for?", "who_hint": "The client, their office, the people you dealt with.",
         "about": "What do you do for them?", "title": "Work for {names}",
+        "about_example": "For example: I look after their office computers as a contractor.",
     },
     "life": {
         "name": "Life", "line": "Everything that happened between you and someone.", "lens": "life",
@@ -191,6 +192,7 @@ def steps(answers: dict) -> list[dict]:
     if not (solo or everyone):      # nobody in particular to describe
         out.append({"key": "about", "type": "text", "ask": spec["about"], "optional": True,
                     "hint": "One plain sentence. It helps the reader tell a client from a cousin.",
+                    "example": spec.get("about_example", "For example: my oldest friend; we met at school."),
                     "done": "about" in answers})
     want = WANTS.get(kind)
     if want:

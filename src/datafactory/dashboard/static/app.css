@@ -151,6 +151,7 @@ kbd {
 .zone { font-family: var(--mono); font-size: 0.72rem; margin-top: 4px; }
 
 /* -------------------------------------------------------------- top bar -- */
+html { scrollbar-gutter: stable; }
 .shell { min-width: 0; display: flex; flex-direction: column; min-height: 100vh; }
 .topbar {
   position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 10px; padding: 10px 28px;
@@ -541,10 +542,14 @@ details.more > summary { color: var(--link); margin-bottom: 10px; }
   .topbar, main { padding-left: 20px; padding-right: 20px; }
 }
 @media (max-width: 720px) {
-  body { display: block; padding-bottom: 66px; }
+  body { display: block; padding-bottom: var(--tabbar, 66px); }
   .rail { position: fixed; top: auto; bottom: 0; left: 0; right: 0; height: auto; flex-direction: row; padding: 5px 6px; border-right: none; border-top: 1px solid var(--line); background: var(--surface); }
   .brand { display: none; }
   #nav { flex-direction: row; overflow-x: auto; width: 100%; scrollbar-width: none; gap: 0; }
+  #nav::-webkit-scrollbar { display: none; }
+  #nav.more-right { -webkit-mask-image: linear-gradient(90deg, #000 82%, transparent); mask-image: linear-gradient(90deg, #000 82%, transparent); }
+  #nav.more-left { -webkit-mask-image: linear-gradient(90deg, transparent, #000 18%); mask-image: linear-gradient(90deg, transparent, #000 18%); }
+  #nav.more-left.more-right { -webkit-mask-image: linear-gradient(90deg, transparent, #000 18%, #000 82%, transparent); mask-image: linear-gradient(90deg, transparent, #000 18%, #000 82%, transparent); }
   #nav a { flex-direction: column; gap: 2px; padding: 6px 11px; font-size: 0.66rem; flex: 1 0 auto; }
   #nav a span { display: block; }
   #nav a[aria-current="page"]::before { display: none; }
