@@ -68,7 +68,7 @@ app plays voicemail audio, and the demo's videos are real short clips instead
 of placeholders.
 
 ```bash
-git clone https://github.com/<you>/atlas.git
+git clone https://github.com/BigMoonTech/atlas.git
 cd atlas
 scripts/demo.sh
 ```
